@@ -4,11 +4,11 @@ meta:
   flowId: lamf_credit_line_foreclosure_with_mfc_single_redirection
   config_version: 0.0.0001
   description: A borrower completes the LAMF credit line MFC single redirection
-    journey and then forecloses the active credit line. After the lender confirms
-    the credit line order (on_confirm), the borrower requests foreclosure on the
-    order id (update), the lender returns the foreclosure quote with a payment
-    link (on_update) and then confirms the foreclosure payment success and
-    completes the order (on_update).
+    journey and then forecloses the active credit line. After the lender
+    confirms the credit line order (on_confirm), the borrower requests
+    foreclosure on the order id (update), the lender returns the foreclosure
+    quote with a payment link (on_update) and then confirms the foreclosure
+    payment success and completes the order (on_update).
   use_case_id: ""
 transaction_data:
   transaction_id: c751921f-ca28-4de5-b4e9-192cf3a38e43
@@ -23,7 +23,8 @@ steps:
     owner: BAP
     responseFor: null
     unsolicited: false
-    description: The LSP sends the borrower's applicant details and MF portfolio data to participating lenders.
+    description: The LSP sends the borrower's applicant details and MF portfolio
+      data to participating lenders.
     mock:
       generate: LyoqCiAqIEdlbmVyYXRlcyB0aGUgbW9jayBwYXlsb2FkIGZvciBhbiBBUEkgY2FsbCBpbiB0aGUgdHJhbnNhY3Rpb24gZmxvdy4KICogVGhpcyBmdW5jdGlvbiBhbGxvd3MgY3VzdG9taXphdGlvbiBvZiB0aGUgZGVmYXVsdCBwYXlsb2FkIHVzaW5nIHNlc3Npb24gZGF0YQogKiBmcm9tIHByZXZpb3VzIHN0ZXBzIGFuZCB1c2VyIGlucHV0cy4KICogCiAqIEBwYXJhbSB7T2JqZWN0fSBkZWZhdWx0UGF5bG9hZCAtIFRoZSBiYXNlIHBheWxvYWQgb2JqZWN0IHdpdGggY29udGV4dCBhbHJlYWR5IHBvcHVsYXRlZC4KICogQHBhcmFtIHtPYmplY3R9IHNlc3Npb25EYXRhIC0gRGF0YSBjb2xsZWN0ZWQgZnJvbSBwcmV2aW91cyB0cmFuc2FjdGlvbiBzdGVwcy4KICogQHBhcmFtIHtPYmplY3R9IHNlc3Npb25EYXRhLnVzZXJfaW5wdXRzIC0gVXNlci1wcm92aWRlZCBpbnB1dCB2YWx1ZXMgZm9yIHRoaXMgc3RlcC4KICogQHBhcmFtIHsqfSBzZXNzaW9uRGF0YS5ba2V5XSAtIEFueSBzYXZlZCBkYXRhIGZyb20gcHJldmlvdXMgc3RlcHMgKGRlZmluZWQgaW4gc2F2ZURhdGEgY29uZmlnKS4KICogCiAqIEByZXR1cm5zIHtPYmplY3R9IFRoZSBnZW5lcmF0ZWQgcGF5bG9hZCBvYmplY3QgdG8gYmUgc2VudCBpbiB0aGUgQVBJIHJlcXVlc3QuCiAqLwphc3luYyBmdW5jdGlvbiBnZW5lcmF0ZShkZWZhdWx0UGF5bG9hZCwgc2Vzc2lvbkRhdGEpIHsKICBhd2FpdCBnZW5lcmF0ZVBheWxvYWQoZGVmYXVsdFBheWxvYWQsIHNlc3Npb25EYXRhKTsKICByZXR1cm4gZGVmYXVsdFBheWxvYWQ7Cn0KCgphc3luYyBmdW5jdGlvbiBnZW5lcmF0ZVBheWxvYWQoZGVmYXVsdFBheWxvYWQsIHNlc3Npb25EYXRhKSB7CiAgdHJ5IHsKICAgIGNvbnN0IHVzZXJJbnB1dHMgPSBzZXNzaW9uRGF0YS51c2VyX2lucHV0cyB8fCB7fTsKCiAgICAvLyBIZWxwZXIgdG8gd3JhcCB2YWx1ZXMKICAgIGNvbnN0IHdyYXAgPSAodmFsKSA9PiAoeyB2YWx1ZTogU3RyaW5nKHZhbCA/PyAiIikgfSk7CgogICAgLy8gQnVpbGQgZm9ybSBkYXRhCiAgICBjb25zdCBmb3JtRGF0YSA9IHsKICAgICAgdXNlclR5cGU6IHdyYXAodXNlcklucHV0cy51c2VyVHlwZSksCiAgICAgIHBhbjogd3JhcCh1c2VySW5wdXRzLnBhbiksCiAgICAgIGZ1bGxOYW1lOiB3cmFwKHVzZXJJbnB1dHMuZnVsbE5hbWUpLAogICAgICBjb25zdGl0dXRpb246IHdyYXAodXNlcklucHV0cy5jb25zdGl0dXRpb24pLAogICAgICBnZW5kZXI6IHdyYXAodXNlcklucHV0cy5nZW5kZXIpLAogICAgICBlbXBsb3ltZW50VHlwZTogd3JhcCh1c2VySW5wdXRzLmVtcGxveW1lbnRUeXBlKSwKICAgICAgZG9iOiB3cmFwKHVzZXJJbnB1dHMuZG9iKSwKICAgICAgYW5udWFsSW5jb21lOiB3cmFwKHVzZXJJbnB1dHMuYW5udWFsSW5jb21lKSwKICAgICAgbW9iaWxlTnVtYmVyOiB3cmFwKHVzZXJJbnB1dHMubW9iaWxlTnVtYmVyKSwKICAgICAgZW1haWxJZDogd3JhcCh1c2VySW5wdXRzLmVtYWlsSWQpLAogICAgICBhZGRyZXNzTDE6IHdyYXAodXNlcklucHV0cy5hZGRyZXNzTDEpLAogICAgICBhZGRyZXNzTDI6IHdyYXAodXNlcklucHV0cy5hZGRyZXNzTDIpLAogICAgICBwaW5jb2RlOiB3cmFwKHVzZXJJbnB1dHMucGluY29kZSksCiAgICAgIGNpdHk6IHdyYXAodXNlcklucHV0cy5jaXR5KSwKICAgICAgc3RhdGU6IHdyYXAodXNlcklucHV0cy5zdGF0ZSksCiAgICAgIGVuZFVzZTogd3JhcCh1c2VySW5wdXRzLmVuZFVzZSksCiAgICAgIGJ1cmVhdUNvbnNlbnQ6IHdyYXAodXNlcklucHV0cy5idXJlYXVDb25zZW50KSwKICAgICAgc3RhdGVtZW50VXBsb2FkOiB7CiAgICAgICAgZm9ybWF0OiAiLmpzb24iLAogICAgICAgIHZhbGlkaXR5OiAiUDVEIiwKICAgICAgICB2YWx1ZToKICAgICAgICAgICJodHRwczovL2JhcC5jcmVkaXQuYmVja25wcm90b2NvbC5pby91cGxvYWRzL3N0YXRlbWVudFVwbG9hZCIKICAgICAgfQogICAgfTsKCiAgICAvLyBCdWlsZCBwYXlsb2FkCiAgICBkZWZhdWx0UGF5bG9hZC5tZXNzYWdlID0gewogICAgICBpbnRlbnQ6IHsKICAgICAgICBwcm92aWRlcjogewogICAgICAgICAgaWQ6IHVzZXJJbnB1dHM/LnByb3ZpZGVyX2lkLCAvLyByZXBsYWNlIGlmIGR5bmFtaWMKICAgICAgICAgIGl0ZW1zOiBbCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICBpZDogdXNlcklucHV0cz8uaXRlbV9pZCwgLy8gcmVwbGFjZSBpZiBkeW5hbWljCiAgICAgICAgICAgICAgeGlucHV0OiB7CiAgICAgICAgICAgICAgICBoZWFkOiB7CiAgICAgICAgICAgICAgICAgIGRlc2NyaXB0b3I6IHsKICAgICAgICAgICAgICAgICAgICBuYW1lOiAicGVyc29uYWwgaW5mb3JtYXRpb24iLAogICAgICAgICAgICAgICAgICAgIGNvZGU6ICJQRVJTT05BTF9JTkZPUk1BVElPTl9MQU1GIgogICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgZm9ybTogewogICAgICAgICAgICAgICAgICBpZDogdXNlcklucHV0cz8uZm9ybV9pZCB8fCAiRjAxIiwKICAgICAgICAgICAgICAgICAgZGF0YTogZm9ybURhdGEKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgIF0KICAgICAgICB9LAogICAgICAgIHBheW1lbnQ6IHsKICAgICAgICAgIGNvbGxlY3RlZF9ieTogIkJQUCIKICAgICAgICB9LAogICAgICAgIHRhZ3M6IFsKICAgICAgICAgIHsKICAgICAgICAgICAgZGlzcGxheTogZmFsc2UsCiAgICAgICAgICAgIGRlc2NyaXB0b3I6IHsKICAgICAgICAgICAgICBuYW1lOiAiQkFQIFRlcm1zIG9mIEVuZ2FnZW1lbnQiLAogICAgICAgICAgICAgIGNvZGU6ICJCQVBfVEVSTVMiCiAgICAgICAgICAgIH0sCiAgICAgICAgICAgIGxpc3Q6IFsKICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICBkZXNjcmlwdG9yOiB7CiAgICAgICAgICAgICAgICAgIGNvZGU6ICJTVEFUSUNfVEVSTVMiCiAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgdmFsdWU6CiAgICAgICAgICAgICAgICAgICJodHRwczovL2JhcC5jcmVkaXQuYmVja25wcm90b2NvbC5pby93b3JraW5nLWNhcGl0YWwvbG9hbnMvd29ya2luZy1jYXBpdGFsIgogICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgZGVzY3JpcHRvcjogewogICAgICAgICAgICAgICAgICBjb2RlOiAiT0ZGTElORV9DT05UUkFDVCIKICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICB2YWx1ZTogInRydWUiCiAgICAgICAgICAgICAgfQogICAgICAgICAgICBdCiAgICAgICAgICB9CiAgICAgICAgXQogICAgICB9CiAgICB9OwoKICAgIC8vIEVuc3VyZSBjb250ZXh0IGV4aXN0cwogICAgZGVmYXVsdFBheWxvYWQuY29udGV4dCA9IGRlZmF1bHRQYXlsb2FkLmNvbnRleHQgfHwge307CgogICAgLy8gRXh0cmFjdCB2YWx1ZXMgZnJvbSB1c2VyX2lucHV0cwogICAgY29uc3QgYnBwSWQgPSB1c2VySW5wdXRzPy5icHBfaWQ7CiAgICBjb25zdCBicHBVcmkgPSB1c2VySW5wdXRzPy5icHBfdXJpOwoKICAgIC8vIFZhbGlkYXRlIHJlcXVpcmVkIGZpZWxkcwogICAgaWYgKCFicHBJZCB8fCAhYnBwVXJpKSB7CiAgICAgIGNvbnNvbGUubG9nKCJicHBfaWQgb3IgYnBwX3VyaSBtaXNzaW5nIGluIHVzZXJfaW5wdXRzIik7CiAgICAgIHJldHVybiBkZWZhdWx0UGF5bG9hZDsKICAgIH0KCiAgICBkZWZhdWx0UGF5bG9hZC5jb250ZXh0LmJwcF9pZCA9IGJwcElkOwogICAgZGVmYXVsdFBheWxvYWQuY29udGV4dC5icHBfdXJpID0gYnBwVXJpOwoKICAgIHJldHVybiBkZWZhdWx0UGF5bG9hZDsKICB9IGNhdGNoIChlcnJvcikgewogICAgY29uc29sZS5lcnJvcigiRXJyb3IgYnVpbGRpbmcgcGF5bG9hZDoiLCBlcnJvcik7CiAgICByZXR1cm4gZGVmYXVsdFBheWxvYWQ7CiAgfQp9Cgo=
       validate: LyoqCiAqIFZhbGlkYXRlcyB0aGUgaW5jb21pbmcgcmVxdWVzdCBwYXlsb2FkIGZvciBhbiBBUEkgY2FsbCBpbiB0aGUgdHJhbnNhY3Rpb24gZmxvdy4KICogCiAqIEBwYXJhbSB7T2JqZWN0fSB0YXJnZXRQYXlsb2FkIC0gVGhlIGluY29taW5nIHJlcXVlc3QgcGF5bG9hZCB0byB2YWxpZGF0ZS4KICogQHBhcmFtIHtPYmplY3R9IHNlc3Npb25EYXRhIC0gRGF0YSBjb2xsZWN0ZWQgZnJvbSBwcmV2aW91cyB0cmFuc2FjdGlvbiBzdGVwcy4KICogCiAqIEByZXR1cm5zIHtPYmplY3R9IHsgdmFsaWQ6IGJvb2xlYW4sIGNvZGU6IG51bWJlciwgZGVzY3JpcHRpb246IHN0cmluZyB9CiAqLwoKZnVuY3Rpb24gdmFsaWRhdGUodGFyZ2V0UGF5bG9hZCwgc2Vzc2lvbkRhdGEpIHsKICB0cnkgewogICAgY29uc3QgaXRlbSA9CiAgICAgIHRhcmdldFBheWxvYWQ/Lm1lc3NhZ2U/LmludGVudD8ucHJvdmlkZXI/Lml0ZW1zPy5bMF07CgogICAgY29uc3QgZm9ybURhdGEgPSBpdGVtPy54aW5wdXQ/LmZvcm0/LmRhdGE7CgogICAgaWYgKCFmb3JtRGF0YSkgewogICAgICByZXR1cm4gewogICAgICAgIHZhbGlkOiBmYWxzZSwKICAgICAgICBjb2RlOiA0MDAsCiAgICAgICAgZGVzY3JpcHRpb246ICJGb3JtIGRhdGEgbWlzc2luZyIKICAgICAgfTsKICAgIH0KCiAgICAvLyBSZXF1aXJlZCBmaWVsZHMKICAgIGNvbnN0IHJlcXVpcmVkRmllbGRzID0gWwogICAgICAicGFuIiwKICAgICAgImZ1bGxOYW1lIiwKICAgICAgImNvbnN0aXR1dGlvbiIsCiAgICAgICJnZW5kZXIiLAogICAgICAiZW1wbG95bWVudFR5cGUiLAogICAgICAiZG9iIiwKICAgICAgImFubnVhbEluY29tZSIsCiAgICAgICJtb2JpbGVOdW1iZXIiLAogICAgICAiZW1haWxJZCIsCiAgICAgICJidXJlYXVDb25zZW50IgogICAgXTsKCiAgICAvLyBWYWxpZGF0ZSByZXF1aXJlZCBmaWVsZHMKICAgIGZvciAoY29uc3QgZmllbGQgb2YgcmVxdWlyZWRGaWVsZHMpIHsKICAgICAgaWYgKAogICAgICAgICFmb3JtRGF0YVtmaWVsZF0gfHwKICAgICAgICAhZm9ybURhdGFbZmllbGRdLnZhbHVlIHx8CiAgICAgICAgU3RyaW5nKGZvcm1EYXRhW2ZpZWxkXS52YWx1ZSkudHJpbSgpID09PSAiIgogICAgICApIHsKICAgICAgICByZXR1cm4gewogICAgICAgICAgdmFsaWQ6IGZhbHNlLAogICAgICAgICAgY29kZTogNDAwLAogICAgICAgICAgZGVzY3JpcHRpb246IGAke2ZpZWxkfSBpcyBtaXNzaW5nIG9yIGVtcHR5YAogICAgICAgIH07CiAgICAgIH0KICAgIH0KCiAgICAvLyAgQWxsIHZhbGlkYXRpb25zIHBhc3NlZAogICAgcmV0dXJuIHsKICAgICAgdmFsaWQ6IHRydWUsCiAgICAgIGNvZGU6IDIwMCwKICAgICAgZGVzY3JpcHRpb246ICJWYWxpZCByZXF1ZXN0IgogICAgfTsKCiAgfSBjYXRjaCAoZXJyb3IpIHsKICAgIGNvbnNvbGUuZXJyb3IoIlZhbGlkYXRpb24gZXJyb3I6IiwgZXJyb3IpOwogICAgcmV0dXJuIHsKICAgICAgdmFsaWQ6IGZhbHNlLAogICAgICBjb2RlOiA1MDAsCiAgICAgIGRlc2NyaXB0aW9uOiAiSW50ZXJuYWwgdmFsaWRhdGlvbiBlcnJvciIKICAgIH07CiAgfQp9
@@ -182,9 +183,9 @@ steps:
           context:
             domain: ONDC:FIS12:SL
             action: search
-            timestamp: 2026-09-02T10:38:15.075Z
+            timestamp: 2026-12-03T06:49:10.860Z
             transaction_id: c751921f-ca28-4de5-b4e9-192cf3a38e43
-            message_id: 92dd2ac3-5073-43ab-a4ce-79a5d3c30c82
+            message_id: f6ae9052-b097-4117-a888-b4e600ac75d7
             bap_id: bap.example.com
             bap_uri: https://bap.example.com
             ttl: PT30S
@@ -194,8 +195,8 @@ steps:
                 code: IND
               city:
                 code: "*"
-            bpp_id: dev-workbench.ondc.tech
-            bpp_uri: https://dev-workbench.ondc.tech/api-service/ONDC:FIS12:SL/2.3.0/seller
+            bpp_id: workbench.ondc.tech
+            bpp_uri: https://workbench.ondc.tech/api-service/ONDC:FIS12:SL/2.3.0/seller
           message:
             intent:
               provider:
@@ -263,13 +264,16 @@ steps:
                         code: OFFLINE_CONTRACT
                       value: "true"
         type: request
-        description: The LSP sends the borrower's applicant details and MF portfolio data to participating lenders.
+        description: The LSP sends the borrower's applicant details and MF portfolio
+          data to participating lenders.
   - api: on_search
     action_id: on_search_1
     owner: BPP
     responseFor: search_1
     unsolicited: false
-    description: Participating lenders respond with their available LAMF products for this portfolio, including supported AMCs/schemes, eligible units, loan type, and pricing.
+    description: Participating lenders respond with their available LAMF products
+      for this portfolio, including supported AMCs/schemes, eligible units, loan
+      type, and pricing.
     mock:
       generate: LyoqCiAqIEdlbmVyYXRlcyB0aGUgbW9jayBwYXlsb2FkIGZvciBhbiBBUEkgY2FsbCBpbiB0aGUgdHJhbnNhY3Rpb24gZmxvdy4KICogVGhpcyBmdW5jdGlvbiBhbGxvd3MgY3VzdG9taXphdGlvbiBvZiB0aGUgZGVmYXVsdCBwYXlsb2FkIHVzaW5nIHNlc3Npb24gZGF0YQogKiBmcm9tIHByZXZpb3VzIHN0ZXBzIGFuZCB1c2VyIGlucHV0cy4KICogCiAqIEBwYXJhbSB7T2JqZWN0fSBkZWZhdWx0UGF5bG9hZCAtIFRoZSBiYXNlIHBheWxvYWQgb2JqZWN0IHdpdGggY29udGV4dCBhbHJlYWR5IHBvcHVsYXRlZC4KICogQHBhcmFtIHtPYmplY3R9IHNlc3Npb25EYXRhIC0gRGF0YSBjb2xsZWN0ZWQgZnJvbSBwcmV2aW91cyB0cmFuc2FjdGlvbiBzdGVwcy4KICogQHBhcmFtIHtPYmplY3R9IHNlc3Npb25EYXRhLnVzZXJfaW5wdXRzIC0gVXNlci1wcm92aWRlZCBpbnB1dCB2YWx1ZXMgZm9yIHRoaXMgc3RlcC4KICogQHBhcmFtIHsqfSBzZXNzaW9uRGF0YS5ba2V5XSAtIEFueSBzYXZlZCBkYXRhIGZyb20gcHJldmlvdXMgc3RlcHMgKGRlZmluZWQgaW4gc2F2ZURhdGEgY29uZmlnKS4KICogCiAqIEByZXR1cm5zIHtPYmplY3R9IFRoZSBnZW5lcmF0ZWQgcGF5bG9hZCBvYmplY3QgdG8gYmUgc2VudCBpbiB0aGUgQVBJIHJlcXVlc3QuCiAqLwphc3luYyBmdW5jdGlvbiBnZW5lcmF0ZShkZWZhdWx0UGF5bG9hZCwgc2Vzc2lvbkRhdGEpIHsKICBjb25zdCBpdGVtX2lkPSBzZXNzaW9uRGF0YS5pdGVtX2lkWzBdOwogICAgZGVmYXVsdFBheWxvYWQubWVzc2FnZS5jYXRhbG9nLnByb3ZpZGVyc1swXT8uaXRlbXMuZm9yRWFjaChpdGVtPT57CiAgICAgICAgIGlmKCFpdGVtPy5wYXJlbnRfaXRlbV9pZCl7CiAgICAgICAgICAgICBpdGVtLmlkPWl0ZW1faWQ7CiAgICAgICAgIH1lbHNlewogICAgICAgICAgaXRlbS5wYXJlbnRfaXRlbV9pZD1pdGVtX2lkOwogICAgICAgICB9CiAgICB9KQogICAgZGVmYXVsdFBheWxvYWQubWVzc2FnZS5jYXRhbG9nLnByb3ZpZGVyc1swXS5pZD0gc2Vzc2lvbkRhdGEucHJvdmlkZXJfaWRbMF07CiAgcmV0dXJuIGRlZmF1bHRQYXlsb2FkOwp9
       validate: LyoqCiAqIFZhbGlkYXRlcyB0aGUgaW5jb21pbmcgcmVxdWVzdCBwYXlsb2FkIGZvciBhbiBBUEkgY2FsbCBpbiB0aGUgdHJhbnNhY3Rpb24gZmxvdy4KICogCiAqIEBwYXJhbSB7T2JqZWN0fSB0YXJnZXRQYXlsb2FkIC0gVGhlIGluY29taW5nIHJlcXVlc3QgcGF5bG9hZCB0byB2YWxpZGF0ZS4KICogQHBhcmFtIHtPYmplY3R9IHNlc3Npb25EYXRhIC0gRGF0YSBjb2xsZWN0ZWQgZnJvbSBwcmV2aW91cyB0cmFuc2FjdGlvbiBzdGVwcy4KICogCiAqIEByZXR1cm5zIHtPYmplY3R9IHsgdmFsaWQ6IGJvb2xlYW4sIGNvZGU6IG51bWJlciwgZGVzY3JpcHRpb246IHN0cmluZyB9CiAqLwpmdW5jdGlvbiB2YWxpZGF0ZSh0YXJnZXRQYXlsb2FkLCBzZXNzaW9uRGF0YSkgewogIHJldHVybiB7IHZhbGlkOiB0cnVlLCBjb2RlOiAyMDAsIGRlc2NyaXB0aW9uOiAiVmFsaWQgcmVxdWVzdCIgfTsKfQ==
@@ -657,9 +661,9 @@ steps:
           context:
             domain: ONDC:FIS12:SL
             action: on_search
-            timestamp: 2026-09-02T10:38:15.119Z
+            timestamp: 2026-12-03T06:49:10.883Z
             transaction_id: c751921f-ca28-4de5-b4e9-192cf3a38e43
-            message_id: 92dd2ac3-5073-43ab-a4ce-79a5d3c30c82
+            message_id: f6ae9052-b097-4117-a888-b4e600ac75d7
             bap_id: bap.example.com
             bap_uri: https://bap.example.com
             ttl: PT30S
@@ -1019,14 +1023,16 @@ steps:
                         code: OFFLINE_CONTRACT
                       value: "true"
         type: request
-        description: Participating lenders respond with their available LAMF products for this portfolio, including supported AMCs/schemes, eligible units, loan type, and pricing.
+        description: Participating lenders respond with their available LAMF products
+          for this portfolio, including supported AMCs/schemes, eligible units,
+          loan type, and pricing.
   - api: select
     action_id: select_1
     owner: BAP
     responseFor: null
     unsolicited: false
-    description: LSP selects a credit product from the Lender's catalog, confirming the
-      customer's chosen offering and establishing the transaction parameters
+    description: LSP selects a credit product from the Lender's catalog, confirming
+      the customer's chosen offering and establishing the transaction parameters
       including location context for the credit line origination journey.
     mock:
       generate: YXN5bmMgZnVuY3Rpb24gZ2VuZXJhdGUoZGVmYXVsdFBheWxvYWQsIHNlc3Npb25EYXRhKSB7CiAgYXdhaXQgZ2VuZXJhdGVQYXlsb2FkKGRlZmF1bHRQYXlsb2FkLCBzZXNzaW9uRGF0YSk7CiAgcmV0dXJuIGRlZmF1bHRQYXlsb2FkOwp9Cgphc3luYyBmdW5jdGlvbiBnZW5lcmF0ZVBheWxvYWQoZGVmYXVsdFBheWxvYWQsIHNlc3Npb25EYXRhKSB7CiAgY29uc3QgeyB1c2VyX2lucHV0cywgY2F0YWxvZyB9ID0gc2Vzc2lvbkRhdGE7CgogIGlmICghdXNlcl9pbnB1dHM/Lml0ZW1faWQpIHsKICAgIHRocm93IG5ldyBFcnJvcigiaXRlbV9pZCBtaXNzaW5nIGluIHVzZXJfaW5wdXRzIik7CiAgfQoKICBpZiAoIXVzZXJfaW5wdXRzPy5mdWxmaWxsbWVudF9pZCkgewogICAgdGhyb3cgbmV3IEVycm9yKCJmdWxmaWxsbWVudF9pZCBtaXNzaW5nIGluIHVzZXJfaW5wdXRzIik7CiAgfQoKICBjb25zdCBpdGVtSWQgPSB1c2VyX2lucHV0cy5pdGVtX2lkOwogIGNvbnN0IGZ1bGZpbGxtZW50SWQgPSB1c2VyX2lucHV0cy5mdWxmaWxsbWVudF9pZDsKCiAgY29uc3QgY2F0YWxvZ0RhdGEgPSBjYXRhbG9nPy5bMF07CgogIGlmICghY2F0YWxvZ0RhdGE/LnByb3ZpZGVycz8ubGVuZ3RoKSB7CiAgICB0aHJvdyBuZXcgRXJyb3IoImNhdGFsb2cgcHJvdmlkZXJzIG1pc3NpbmciKTsKICB9CgogIGxldCBmb3VuZEl0ZW0gPSBudWxsOwogIGxldCBwcm92aWRlcklkID0gbnVsbDsKCiAgZm9yIChjb25zdCBwcm92aWRlciBvZiBjYXRhbG9nRGF0YS5wcm92aWRlcnMpIHsKICAgIGNvbnN0IGl0ZW0gPSBwcm92aWRlci5pdGVtcz8uZmluZCgoaSkgPT4gaS5pZCA9PT0gaXRlbUlkKTsKCiAgICBpZiAoaXRlbSkgewogICAgICBmb3VuZEl0ZW0gPSBpdGVtOwogICAgICBwcm92aWRlcklkID0gcHJvdmlkZXIuaWQ7CiAgICAgIGJyZWFrOwogICAgfQogIH0KCiAgaWYgKCFmb3VuZEl0ZW0pIHsKICAgIHRocm93IG5ldyBFcnJvcihgSXRlbSAke2l0ZW1JZH0gbm90IGZvdW5kIGluIGNhdGFsb2dgKTsKICB9CgogIGlmICghZm91bmRJdGVtLnBhcmVudF9pdGVtX2lkKSB7CiAgICB0aHJvdyBuZXcgRXJyb3IoYFBhcmVudCBpdGVtIGlkIG1pc3NpbmcgZm9yICR7aXRlbUlkfWApOwogIH0KCiAgaWYgKCFmb3VuZEl0ZW0uZnVsZmlsbG1lbnRfaWRzPy5pbmNsdWRlcyhmdWxmaWxsbWVudElkKSkgewogICAgdGhyb3cgbmV3IEVycm9yKAogICAgICBgRnVsZmlsbG1lbnQgJyR7ZnVsZmlsbG1lbnRJZH0nIGlzIG5vdCB2YWxpZCBmb3IgaXRlbSAnJHtpdGVtSWR9J2AKICAgICk7CiAgfQoKICBjb25zdCBwbGVkZ2VSZXF1aXJtZW50cyA9IHVzZXJfaW5wdXRzLnBsZWRnZV9yZXF1aXJlbWVudHMgPSBbCiAgICB7IHNjaGVtZV9jb2RlOiAiNDQxMjEiLCB1bml0c19wbGVkZ2VkOiAiMTAiIH0sCiAgICB7IHNjaGVtZV9jb2RlOiAiNTUyMjEiLCB1bml0c19wbGVkZ2VkOiAiMjAiIH0sCiAgICB7IHNjaGVtZV9jb2RlOiAiMzM0NDUiLCB1bml0c19wbGVkZ2VkOiAiMzAiIH0KICBdOwoKCiAgY29uc3QgcGxlZGdlVGFnID0gKHBsZWRnZVJlcXVpcm1lbnRzIHx8IFtdKS5tYXAoKHApID0+ICh7CiAgICBkZXNjcmlwdG9yOiB7CiAgICAgIGNvZGU6ICJQTEVER0VfUkVRVUlSRU1FTlRTIiwKICAgICAgbmFtZTogInBsZWRnZSByZXF1aXJlbWVudHMiCiAgICB9LAogICAgbGlzdDogWwogICAgICB7CiAgICAgICAgZGVzY3JpcHRvcjogewogICAgICAgICAgY29kZTogIlNDSEVNRV9DT0RFIiwKICAgICAgICAgIG5hbWU6ICJzY2hlbWVfY29kZSIKICAgICAgICB9LAogICAgICAgIHZhbHVlOiBTdHJpbmcocC5zY2hlbWVfY29kZSkKICAgICAgfSwKICAgICAgewogICAgICAgIGRlc2NyaXB0b3I6IHsKICAgICAgICAgIGNvZGU6ICJVTklUU19QTEVER0VEIiwKICAgICAgICAgIG5hbWU6ICJ1bml0c19wbGVkZ2VkIgogICAgICAgIH0sCiAgICAgICAgdmFsdWU6IFN0cmluZyhwLnVuaXRzX3BsZWRnZWQpCiAgICAgIH0KICAgIF0KCiAgfSkpOwoKICBjb25zdCBvcmRlclBheWxvYWQgPSB7CiAgICBwcm92aWRlcjogewogICAgICBpZDogcHJvdmlkZXJJZAogICAgfSwKICAgIGl0ZW1zOiBbCiAgICAgIHsKICAgICAgICBpZDogaXRlbUlkLAogICAgICAgIHBhcmVudF9pdGVtX2lkOiBmb3VuZEl0ZW0ucGFyZW50X2l0ZW1faWQsCiAgICAgICAgdGFnczogcGxlZGdlVGFnIC8vIAogICAgICB9CiAgICBdLAogICAgZnVsZmlsbG1lbnRzOiBbCiAgICAgIHsKICAgICAgICBpZDogZnVsZmlsbG1lbnRJZAogICAgICB9CiAgICBdCiAgfTsKCiAgLy8gVXBkYXRlIHBheWxvYWQKICBkZWZhdWx0UGF5bG9hZC5tZXNzYWdlID0gewogICAgb3JkZXI6IG9yZGVyUGF5bG9hZAogIH07CgogIHJldHVybiBkZWZhdWx0UGF5bG9hZDsKfQ==
@@ -1086,9 +1092,9 @@ steps:
           context:
             domain: ONDC:FIS12:SL
             action: select
-            timestamp: 2026-09-02T10:38:16.970Z
+            timestamp: 2026-12-03T06:49:12.530Z
             transaction_id: c751921f-ca28-4de5-b4e9-192cf3a38e43
-            message_id: 178eb9ee-cce6-4ad3-ba49-5b8d27d29f48
+            message_id: 08cfc98e-8e33-432b-b66b-dc880f140b9d
             bap_id: bap.example.com
             bap_uri: https://bap.example.com
             ttl: PT30S
@@ -1147,17 +1153,18 @@ steps:
               fulfillments:
                 - id: F18
         type: request
-        description: LSP selects a credit product from the Lender's catalog, confirming the
-          customer's chosen offering and establishing the transaction parameters
-          including location context for the credit line origination journey.
+        description: LSP selects a credit product from the Lender's catalog, confirming
+          the customer's chosen offering and establishing the transaction
+          parameters including location context for the credit line origination
+          journey.
   - api: on_select
     action_id: on_select_1
     owner: BPP
     responseFor: select_1
     unsolicited: false
-    description: Lender confirms the customer's selected credit product and furnishes
-      the order containing offer terms and application parameters for the
-      customer to review and confirm.
+    description: Lender confirms the customer's selected credit product and
+      furnishes the order containing offer terms and application parameters for
+      the customer to review and confirm.
     mock:
       generate: YXN5bmMgZnVuY3Rpb24gZ2VuZXJhdGUoZGVmYXVsdFBheWxvYWQsIHNlc3Npb25EYXRhKSB7CiAgY29uc29sZS5sb2coInNlc3Npb25EYXRhIiwgSlNPTi5zdHJpbmdpZnkoc2Vzc2lvbkRhdGEpKTsKICBhd2FpdCBnZW5lcmF0ZU9uU2VsZWN0KGRlZmF1bHRQYXlsb2FkLCBzZXNzaW9uRGF0YSk7CiAgcmV0dXJuIGRlZmF1bHRQYXlsb2FkOwp9Cgphc3luYyBmdW5jdGlvbiBnZW5lcmF0ZU9uU2VsZWN0KGRlZmF1bHRQYXlsb2FkLCBzZXNzaW9uRGF0YSkgewogIGNvbnN0IHsgY2F0YWxvZywgYWN0aW9uX29yZGVyLCBwbGVkZ2VfcmVxdWlyZW1lbnRzIH0gPSBzZXNzaW9uRGF0YTsKCiAgaWYgKCFjYXRhbG9nPy5sZW5ndGggfHwgIWFjdGlvbl9vcmRlcj8ubGVuZ3RoKSB7CiAgICB0aHJvdyBuZXcgRXJyb3IoImNhdGFsb2cgb3IgYWN0aW9uX29yZGVyIG1pc3NpbmciKTsKICB9CgogIGNvbnN0IG9yZGVyID0gYWN0aW9uX29yZGVyWzBdOwogIGNvbnN0IHByb3ZpZGVySWQgPSBvcmRlci5wcm92aWRlci5pZDsKICBjb25zdCBpdGVtSWQgPSBvcmRlci5pdGVtc1swXS5pZDsKICBjb25zdCBmdWxmaWxsbWVudElkID0gb3JkZXIuZnVsZmlsbG1lbnRzWzBdLmlkOwoKICBjb25zdCBwcm92aWRlcnMgPSBjYXRhbG9nWzBdLnByb3ZpZGVyczsKCiAgLy8gPT09PT09PT09PT09PT09PT09PT09PT09PQogIC8vIEZpbmQgcHJvdmlkZXIKICAvLyA9PT09PT09PT09PT09PT09PT09PT09PT09CiAgY29uc3QgcHJvdmlkZXIgPSBwcm92aWRlcnMuZmluZCgocCkgPT4gcC5pZCA9PT0gcHJvdmlkZXJJZCk7CiAgaWYgKCFwcm92aWRlcikgdGhyb3cgbmV3IEVycm9yKCJQcm92aWRlciBub3QgZm91bmQiKTsKCiAgLy8gPT09PT09PT09PT09PT09PT09PT09PT09PQogIC8vIEZpbmQgaXRlbQogIC8vID09PT09PT09PT09PT09PT09PT09PT09PT0KICBjb25zdCBpdGVtID0gcHJvdmlkZXIuaXRlbXMuZmluZCgoaSkgPT4gaS5pZCA9PT0gaXRlbUlkKTsKICBpZiAoIWl0ZW0pIHRocm93IG5ldyBFcnJvcigiSXRlbSBub3QgZm91bmQiKTsKCiAgLy8gPT09PT09PT09PT09PT09PT09PT09PT09PQogIC8vIEZpbmQgZnVsZmlsbG1lbnQKICAvLyA9PT09PT09PT09PT09PT09PT09PT09PT09CiAgY29uc3QgZnVsZmlsbG1lbnQgPSBwcm92aWRlci5mdWxmaWxsbWVudHMuZmluZCgKICAgIChmKSA9PiBmLmlkID09PSBmdWxmaWxsbWVudElkCiAgKTsKICBpZiAoIWZ1bGZpbGxtZW50KSB0aHJvdyBuZXcgRXJyb3IoIkZ1bGZpbGxtZW50IG5vdCBmb3VuZCIpOwoKICAvLyA9PT09PT09PT09PT09PT09PT09PT09PT09CiAgLy8gRmxhdHRlbiBwbGVkZ2UgcmVxdWlyZW1lbnRzCiAgLy8gPT09PT09PT09PT09PT09PT09PT09PT09PQogIGNvbnN0IHBsZWRnZVJlcXVpcmVtZW50cyA9CiAgICBwbGVkZ2VfcmVxdWlyZW1lbnRzPy5mbGF0KCkgfHwgW107CgogIC8vID09PT09PT09PT09PT09PT09PT09PT09PT0KICAvLyBVcGRhdGUgUExFREdFX1JFUVVJUkVNRU5UUyAoT05MWSB2YWx1ZSB1cGRhdGUpCiAgLy8gPT09PT09PT09PT09PT09PT09PT09PT09PQogIGxldCB1cGRhdGVkVGFncyA9IFtdOwoKICBpZiAoaXRlbS50YWdzKSB7CiAgICB1cGRhdGVkVGFncyA9IGl0ZW0udGFncy5tYXAoKHRhZykgPT4gewogICAgICBpZiAodGFnLmRlc2NyaXB0b3I/LmNvZGUgIT09ICJQTEVER0VfUkVRVUlSRU1FTlRTIikgewogICAgICAgIHJldHVybiB0YWc7CiAgICAgIH0KCiAgICAgIGNvbnN0IHNjaGVtZUVudHJ5ID0gdGFnLmxpc3Q/LmZpbmQoCiAgICAgICAgKGUpID0+IGUuZGVzY3JpcHRvcj8uY29kZSA9PT0gIlNDSEVNRV9DT0RFIgogICAgICApOwoKICAgICAgaWYgKCFzY2hlbWVFbnRyeSkgcmV0dXJuIHRhZzsKCiAgICAgIGNvbnN0IHNjaGVtZUNvZGUgPSBzY2hlbWVFbnRyeS52YWx1ZTsKCiAgICAgIC8vIG1hdGNoIGZyb20gc2Vzc2lvbgogICAgICBjb25zdCBtYXRjaGVkUmVxdWlyZW1lbnQgPSBwbGVkZ2VSZXF1aXJlbWVudHMuZmluZCgocHIpID0+IHsKICAgICAgICBjb25zdCBzYyA9IHByLmxpc3Q/LmZpbmQoCiAgICAgICAgICAoZSkgPT4gZS5kZXNjcmlwdG9yPy5jb2RlID09PSAiU0NIRU1FX0NPREUiCiAgICAgICAgKTsKICAgICAgICByZXR1cm4gc2M/LnZhbHVlID09PSBzY2hlbWVDb2RlOwogICAgICB9KTsKCiAgICAgIGlmICghbWF0Y2hlZFJlcXVpcmVtZW50KSByZXR1cm4gdGFnOwoKICAgICAgY29uc3Qgc2Vzc2lvblVuaXRzRW50cnkgPSBtYXRjaGVkUmVxdWlyZW1lbnQubGlzdD8uZmluZCgKICAgICAgICAoZSkgPT4gZS5kZXNjcmlwdG9yPy5jb2RlID09PSAiVU5JVFNfUExFREdFRCIKICAgICAgKTsKCiAgICAgIGlmICghc2Vzc2lvblVuaXRzRW50cnkpIHJldHVybiB0YWc7CgogICAgICBjb25zdCB1cGRhdGVkTGlzdCA9IHRhZy5saXN0Lm1hcCgoZW50cnkpID0+IHsKICAgICAgICBpZiAoZW50cnkuZGVzY3JpcHRvcj8uY29kZSA9PT0gIlVOSVRTX1JFUVVJUkVEIikgewogICAgICAgICAgcmV0dXJuIHsKICAgICAgICAgICAgLi4uZW50cnksCiAgICAgICAgICAgIHZhbHVlOiBzZXNzaW9uVW5pdHNFbnRyeS52YWx1ZQogICAgICAgICAgfTsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGVudHJ5OwogICAgICB9KTsKCiAgICAgIHJldHVybiB7CiAgICAgICAgLi4udGFnLAogICAgICAgIGxpc3Q6IHVwZGF0ZWRMaXN0CiAgICAgIH07CiAgICB9KTsKICB9CgogIC8vID09PT09PT09PT09PT09PT09PT09PT09PT0KICAvLyBLZWVwIExPQU5fSU5GTyArIHVwZGF0ZWQgUExFREdFX1JFUVVJUkVNRU5UUwogIC8vID09PT09PT09PT09PT09PT09PT09PT09PT0KICBjb25zdCBsb2FuSW5mb1RhZyA9CiAgICBpdGVtLnRhZ3M/LmZpbHRlcigKICAgICAgKHQpID0+IHQuZGVzY3JpcHRvcj8uY29kZSA9PT0gIkxPQU5fSU5GTyIKICAgICkgfHwgW107CgogIGNvbnN0IHBsZWRnZVRhZ3MgPSB1cGRhdGVkVGFncy5maWx0ZXIoCiAgICAodCkgPT4gdC5kZXNjcmlwdG9yPy5jb2RlID09PSAiUExFREdFX1JFUVVJUkVNRU5UUyIKICApOwoKICBjb25zdCBmaW5hbFRhZ3MgPSBbLi4ubG9hbkluZm9UYWcsIC4uLnBsZWRnZVRhZ3NdOwoKICAvLyA9PT09PT09PT09PT09PT09PT09PT09PT09CiAgLy8gT3B0aW9uYWwgYnJlYWt1cCAoTE9BTl9PRkZFUikKICAvLyA9PT09PT09PT09PT09PT09PT09PT09PT09CiAgY29uc3QgbG9hbk9mZmVyVGFnID0gaXRlbS50YWdzPy5maW5kKAogICAgKHQpID0+IHQuZGVzY3JpcHRvcj8uY29kZSA9PT0gIkxPQU5fT0ZGRVIiCiAgKTsKCiAgbGV0IGJyZWFrdXAgPSBbXTsKICBsZXQgdHRsID0gIlAxNUQiOwoKICBpZiAobG9hbk9mZmVyVGFnKSB7CiAgICBicmVha3VwID0gbG9hbk9mZmVyVGFnLmxpc3QKICAgICAgLmZpbHRlcigKICAgICAgICAoZW50cnkpID0+CiAgICAgICAgICBlbnRyeS5kZXNjcmlwdG9yLmNvZGUgIT09ICJPRkZFUl9WQUxJRElUWSIKICAgICAgKQogICAgICAubWFwKChlbnRyeSkgPT4gKHsKICAgICAgICB0aXRsZTogZW50cnkuZGVzY3JpcHRvci5jb2RlLAogICAgICAgIHByaWNlOiB7CiAgICAgICAgICB2YWx1ZTogZW50cnkudmFsdWUucmVwbGFjZSgiIElOUiIsICIiKSwKICAgICAgICAgIGN1cnJlbmN5OiAiSU5SIgogICAgICAgIH0KICAgICAgfSkpOwoKICAgIGNvbnN0IHZhbGlkaXR5ID0gbG9hbk9mZmVyVGFnLmxpc3QuZmluZCgKICAgICAgKHgpID0+IHguZGVzY3JpcHRvci5jb2RlID09PSAiT0ZGRVJfVkFMSURJVFkiCiAgICApOwoKICAgIGlmICh2YWxpZGl0eSkgewogICAgICB0dGwgPSB2YWxpZGl0eS52YWx1ZTsKICAgIH0KICB9CgogIC8vID09PT09PT09PT09PT09PT09PT09PT09PT0KICAvLyBRdW90ZSBmcm9tIGl0ZW0gcHJpY2UKICAvLyA9PT09PT09PT09PT09PT09PT09PT09PT09CiAgY29uc3QgaXRlbVByaWNlID0gaXRlbT8ucHJpY2U/LnZhbHVlOwogIGlmICghaXRlbVByaWNlKSB7CiAgICB0aHJvdyBuZXcgRXJyb3IoIkl0ZW0gcHJpY2UgbWlzc2luZyIpOwogIH0KCiAgLy8gPT09PT09PT09PT09PT09PT09PT09PT09PQogIC8vIEJ1aWxkIHBheWxvYWQKICAvLyA9PT09PT09PT09PT09PT09PT09PT09PT09CiAgZGVmYXVsdFBheWxvYWQubWVzc2FnZSA9IHsKICAgIG9yZGVyOiB7CiAgICAgIHByb3ZpZGVyOiB7CiAgICAgICAgaWQ6IHByb3ZpZGVyLmlkLAogICAgICAgIGRlc2NyaXB0b3I6IHByb3ZpZGVyLmRlc2NyaXB0b3IsCiAgICAgICAgdGFnczogcHJvdmlkZXIudGFncwogICAgICB9LAoKICAgICAgaXRlbXM6IFsKICAgICAgICB7CiAgICAgICAgICAuLi5pdGVtLAogICAgICAgICAgeGlucHV0OnsKICAgICAgICAgICAgaGVhZDogewogICAgICAgICAgICAgIGRlc2NyaXB0b3I6IHsKICAgICAgICAgICAgICAgIG5hbWU6ICJTaW5nbGUgUmVkaXJlY3Rpb24iLAogICAgICAgICAgICAgICAgY29kZTogIlNJTkdMRV9SRURJUkVDVElPTiIKICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgIGhlYWRpbmdzOiBbIlNJTkdMRV9SRURJUkVDVElPTiJdCiAgICAgICAgICAgIH0sCiAgICAgICAgICAgIGZvcm06IHsKICAgICAgICAgICAgICBpZDogJ3NpbmdsZV9yZWRpcmVjdGlvbicsCiAgICAgICAgICAgICAgbWltZV90eXBlOiAiYXBwbGljYXRpb24vaHRtbCIsCiAgICAgICAgICAgICAgdXJsOiBjcmVhdGVGb3JtVVJMKCdPTkRDOkZJUzEyOlNMJywgJ3NpbmdsZV9yZWRpcmVjdGlvbicsIHNlc3Npb25EYXRhKSArCiAgICAgICAgICAgICAgICAnJmJhcF91cmk9JyArIGVuY29kZVVSSUNvbXBvbmVudChkZWZhdWx0UGF5bG9hZC5jb250ZXh0LmJhcF91cmkpLC8vImh0dHBzOi8vYnBwLmNyZWRpdC5iZWNrbnByb3RvY29sLm9yZy94aW5wdXQvZm9ybWlkL0YwNCIsCiAgICAgICAgICAgICAgcmVzdWJtaXQ6IGZhbHNlLAogICAgICAgICAgICAgIG11bHRpcGxlX3N1bWJpc3Npb25zOiBmYWxzZQogICAgICAgICAgICB9LAogICAgICAgICAgICByZXF1aXJlZDogdHJ1ZQogICAgICAgICAgICB9LAogICAgICAgICAgdGFnczogZmluYWxUYWdzCiAgICAgICAgfQogICAgICBdLAoKICAgICAgZnVsZmlsbG1lbnRzOiBbCiAgICAgICAgewogICAgICAgICAgaWQ6IGZ1bGZpbGxtZW50LmlkLAogICAgICAgICAgdHlwZTogZnVsZmlsbG1lbnQudHlwZSwKICAgICAgICAgIHN0b3BzOiBmdWxmaWxsbWVudC5zdG9wcwogICAgICAgICAgLy8gdGFnczogZnVsZmlsbG1lbnQudGFncwogICAgICAgIH0KICAgICAgXSwKCiAgICAgIHF1b3RlOiB7CiAgICAgICAgaWQ6ICJMT0FOX0xFQURfSURfT1JfU0lNSUxBUiIsCiAgICAgICAgcHJpY2U6IHsKICAgICAgICAgIGN1cnJlbmN5OiAiSU5SIiwKICAgICAgICAgIHZhbHVlOiBTdHJpbmcoaXRlbVByaWNlKQogICAgICAgIH0sCiAgICAgICAgYnJlYWt1cCwKICAgICAgICB0dGwKICAgICAgfQogICAgfQogIH07CgogIHJldHVybiBkZWZhdWx0UGF5bG9hZDsKfQ==
       validate: LyoqCiAqIFZhbGlkYXRlcyB0aGUgaW5jb21pbmcgcmVxdWVzdCBwYXlsb2FkIGZvciBhbiBBUEkgY2FsbCBpbiB0aGUgdHJhbnNhY3Rpb24gZmxvdy4KICogCiAqIEBwYXJhbSB7T2JqZWN0fSB0YXJnZXRQYXlsb2FkIC0gVGhlIGluY29taW5nIHJlcXVlc3QgcGF5bG9hZCB0byB2YWxpZGF0ZS4KICogQHBhcmFtIHtPYmplY3R9IHNlc3Npb25EYXRhIC0gRGF0YSBjb2xsZWN0ZWQgZnJvbSBwcmV2aW91cyB0cmFuc2FjdGlvbiBzdGVwcy4KICogCiAqIEByZXR1cm5zIHtPYmplY3R9IHsgdmFsaWQ6IGJvb2xlYW4sIGNvZGU6IG51bWJlciwgZGVzY3JpcHRpb246IHN0cmluZyB9CiAqLwpmdW5jdGlvbiB2YWxpZGF0ZSh0YXJnZXRQYXlsb2FkLCBzZXNzaW9uRGF0YSkgewogIHJldHVybiB7IHZhbGlkOiB0cnVlLCBjb2RlOiAyMDAsIGRlc2NyaXB0aW9uOiAiVmFsaWQgcmVxdWVzdCIgfTsKfQ==
@@ -1200,9 +1207,9 @@ steps:
           context:
             domain: ONDC:FIS12:SL
             action: on_select
-            timestamp: 2026-09-02T10:38:16.997Z
+            timestamp: 2026-12-03T06:49:12.552Z
             transaction_id: c751921f-ca28-4de5-b4e9-192cf3a38e43
-            message_id: 178eb9ee-cce6-4ad3-ba49-5b8d27d29f48
+            message_id: 08cfc98e-8e33-432b-b66b-dc880f140b9d
             bap_id: bap.example.com
             bap_uri: https://bap.example.com
             ttl: PT30S
@@ -1541,9 +1548,9 @@ steps:
                       currency: INR
                 ttl: P15D
         type: request
-        description: Lender confirms the customer's selected credit product and furnishes
-          the order containing offer terms and application parameters for the
-          customer to review and confirm.
+        description: Lender confirms the customer's selected credit product and
+          furnishes the order containing offer terms and application parameters
+          for the customer to review and confirm.
   - api: on_status
     action_id: on_status_1
     owner: BPP
@@ -1626,9 +1633,9 @@ steps:
           context:
             domain: ONDC:FIS12:SL
             action: on_status
-            timestamp: 2026-09-02T10:38:17.093Z
+            timestamp: 2026-12-03T06:49:12.577Z
             transaction_id: c751921f-ca28-4de5-b4e9-192cf3a38e43
-            message_id: 6f251c07-1c13-4116-8891-4dde36dd0568
+            message_id: eca0bdaf-315a-4e2f-a3f0-c5e77872acdd
             bap_id: bap.example.com
             bap_uri: https://bap.example.com
             ttl: PT30S
@@ -1881,7 +1888,7 @@ steps:
                       id: single_redirection
                     form_response:
                       status: PENDING
-                      submission_id: 536c7acc-d756-4613-b6a8-f64ca87956af
+                      submission_id: 8d28fe5c-9bfd-4540-96ab-cf5330f7003c
               fulfillments:
                 - customer:
                     person:
@@ -2033,9 +2040,9 @@ steps:
           context:
             domain: ONDC:FIS12:SL
             action: on_status
-            timestamp: 2026-09-02T10:38:17.241Z
+            timestamp: 2026-12-03T06:49:12.629Z
             transaction_id: c751921f-ca28-4de5-b4e9-192cf3a38e43
-            message_id: 50d6409e-972e-4d5e-925a-69b5df62bbf9
+            message_id: 87625016-0b1a-43ff-8a80-e8ac453103ee
             bap_id: bap.example.com
             bap_uri: https://bap.example.com
             ttl: PT30S
@@ -2288,7 +2295,7 @@ steps:
                       id: single_redirection
                     form_response:
                       status: PENDING
-                      submission_id: 536c7acc-d756-4613-b6a8-f64ca87956af
+                      submission_id: 8d28fe5c-9bfd-4540-96ab-cf5330f7003c
               fulfillments:
                 - id: F18
                   type: ONLINE
@@ -2420,9 +2427,9 @@ steps:
           context:
             domain: ONDC:FIS12:SL
             action: on_status
-            timestamp: 2026-09-02T10:38:17.370Z
+            timestamp: 2026-12-03T06:49:12.657Z
             transaction_id: c751921f-ca28-4de5-b4e9-192cf3a38e43
-            message_id: 0471b6af-f18d-43eb-a951-94f55bf3858d
+            message_id: 2842bafd-7a5f-4da4-b0a2-3053dea2a37c
             bap_id: bap.example.com
             bap_uri: https://bap.example.com
             ttl: PT30S
@@ -2675,7 +2682,7 @@ steps:
                       id: single_redirection
                     form_response:
                       status: PENDING
-                      submission_id: 536c7acc-d756-4613-b6a8-f64ca87956af
+                      submission_id: 8d28fe5c-9bfd-4540-96ab-cf5330f7003c
               fulfillments:
                 - id: F18
                   type: ONLINE
@@ -2809,9 +2816,9 @@ steps:
           context:
             domain: ONDC:FIS12:SL
             action: on_status
-            timestamp: 2026-09-02T10:38:17.572Z
+            timestamp: 2026-12-03T06:49:12.695Z
             transaction_id: c751921f-ca28-4de5-b4e9-192cf3a38e43
-            message_id: f4c0f57c-e8cb-41ed-a4dc-e4b2d3d7b361
+            message_id: 7b4471b1-b7c9-4504-9156-e91fc74dfe21
             bap_id: bap.example.com
             bap_uri: https://bap.example.com
             ttl: PT30S
@@ -3064,7 +3071,7 @@ steps:
                       id: single_redirection
                     form_response:
                       status: COMPLETED
-                      submission_id: 536c7acc-d756-4613-b6a8-f64ca87956af
+                      submission_id: 8d28fe5c-9bfd-4540-96ab-cf5330f7003c
               fulfillments:
                 - id: F18
                   type: ONLINE
@@ -3230,9 +3237,9 @@ steps:
           context:
             domain: ONDC:FIS12:SL
             action: select
-            timestamp: 2026-09-02T10:38:29.100Z
+            timestamp: 2026-12-03T06:49:20.950Z
             transaction_id: c751921f-ca28-4de5-b4e9-192cf3a38e43
-            message_id: 7c2dca4f-1e68-4f73-9f56-63a79bb7b41f
+            message_id: d843c34a-7ef5-45a0-adae-351ef39394ef
             bap_id: bap.example.com
             bap_uri: https://bap.example.com
             ttl: PT30S
@@ -3260,7 +3267,7 @@ steps:
                       id: single_redirection
                     form_response:
                       status: SUCCESS
-                      submission_id: 536c7acc-d756-4613-b6a8-f64ca87956af
+                      submission_id: 8d28fe5c-9bfd-4540-96ab-cf5330f7003c
               fulfillments:
                 - id: F18
         type: request
@@ -3314,9 +3321,9 @@ steps:
           context:
             domain: ONDC:FIS12:SL
             action: on_select
-            timestamp: 2026-09-02T10:38:29.193Z
+            timestamp: 2026-12-03T06:49:20.968Z
             transaction_id: c751921f-ca28-4de5-b4e9-192cf3a38e43
-            message_id: 7c2dca4f-1e68-4f73-9f56-63a79bb7b41f
+            message_id: d843c34a-7ef5-45a0-adae-351ef39394ef
             bap_id: bap.example.com
             bap_uri: https://bap.example.com
             ttl: PT30S
@@ -3652,8 +3659,9 @@ steps:
     owner: BPP
     responseFor: null
     unsolicited: true
-    description: The Lender confirms the customer's credit line application and returns
-      the finalized transaction details and confirmation status to the LSP.
+    description: The Lender confirms the customer's credit line application and
+      returns the finalized transaction details and confirmation status to the
+      LSP.
     mock:
       generate: YXN5bmMgZnVuY3Rpb24gZ2VuZXJhdGUoZGVmYXVsdFBheWxvYWQsIHNlc3Npb25EYXRhKSB7CiAgdHJ5IHsKICAgIGNvbnN0IG9yZGVyUGF5bG9hZCA9IHNlc3Npb25EYXRhPy5vcmRlcl9wYXlsb2FkPy5bMF07CiAgICBjb25zdCBvcmRlciA9IGRlZmF1bHRQYXlsb2FkPy5tZXNzYWdlPy5vcmRlcjsKICAgIGlmICghb3JkZXJQYXlsb2FkKSB7CiAgICAgIHJldHVybiBkZWZhdWx0UGF5bG9hZDsKICAgIH0KCiAgICBjb25zdCBjbGVhbmVkT3JkZXIgPSBKU09OLnBhcnNlKEpTT04uc3RyaW5naWZ5KG9yZGVyUGF5bG9hZCkpOwoKICAgIC8vID09PT09PT09PT09PT09PT09PT09PT09PT0KICAgIC8vIFVwZGF0ZSBJdGVtcyAoeGlucHV0IG9ubHkpCiAgICAvLyA9PT09PT09PT09PT09PT09PT09PT09PT09CiAgICBpZiAoQXJyYXkuaXNBcnJheShjbGVhbmVkT3JkZXIuaXRlbXMpKSB7CiAgICAgIGNsZWFuZWRPcmRlci5pdGVtcyA9IGNsZWFuZWRPcmRlci5pdGVtcy5tYXAoKGl0ZW0pID0+IHsKICAgICAgICBjb25zdCBuZXdJdGVtID0geyAuLi5pdGVtIH07CgogICAgICAgIGRlbGV0ZSBuZXdJdGVtLnhpbnB1dDsKCiAgICAgICAgLy8gbmV3SXRlbS54aW5wdXQgPSB7CiAgICAgICAgLy8gICBmb3JtOiB7CiAgICAgICAgLy8gICAgIGlkOiBzZXNzaW9uRGF0YT8uam91cm5leV9vZmZsaW5lX2Zvcm1faWQ/LlswXSB8fCAiRjA1IgogICAgICAgIC8vICAgfSwKICAgICAgICAvLyAgIGZvcm1fcmVzcG9uc2U6IHsKICAgICAgICAvLyAgICAgc3RhdHVzOiAiU1VDQ0VTUyIsCiAgICAgICAgLy8gICAgIHN1Ym1pc3Npb25faWQ6IHV1aWR2NCgpCiAgICAgICAgLy8gICB9CiAgICAgICAgLy8gfTsKCiAgICAgICAgcmV0dXJuIG5ld0l0ZW07CiAgICAgIH0pOwogICAgfQoKICAgIC8vID09PT09PT09PT09PT09PT09PT09PT09PT0KICAgIC8vIEluamVjdCBQYXltZW50cwogICAgLy8gPT09PT09PT09PT09PT09PT09PT09PT09PQogICAgaWYgKAogICAgICBBcnJheS5pc0FycmF5KHNlc3Npb25EYXRhPy5wYXltZW50cykgJiYKICAgICAgc2Vzc2lvbkRhdGEucGF5bWVudHMubGVuZ3RoCiAgICApIHsKICAgICAgY2xlYW5lZE9yZGVyLnBheW1lbnRzID0gc2Vzc2lvbkRhdGEucGF5bWVudHNbMF07CiAgICB9CgogICAgLy8gPT09PT09PT09PT09PT09PT09PT09PT09PQogICAgLy8gQWRkIGNhbmNlbGxhdGlvbl90ZXJtcwogICAgLy8gPT09PT09PT09PT09PT09PT09PT09PT09PQogICAgY29uc3QgZGVmYXVsdENhbmNlbGxhdGlvblRlcm1zID0KICAgICAgZGVmYXVsdFBheWxvYWQ/Lm1lc3NhZ2U/Lm9yZGVyPy5jYW5jZWxsYXRpb25fdGVybXM7CgogICAgaWYgKEFycmF5LmlzQXJyYXkoZGVmYXVsdENhbmNlbGxhdGlvblRlcm1zKSkgewogICAgICBjbGVhbmVkT3JkZXIuY2FuY2VsbGF0aW9uX3Rlcm1zID0gZGVmYXVsdENhbmNlbGxhdGlvblRlcm1zOwogICAgfQoKICAgIGNvbnN0IGRlZmF1bHREb2N1bWVudHMgPQogICAgICBkZWZhdWx0UGF5bG9hZD8ubWVzc2FnZT8ub3JkZXI/LmRvY3VtZW50czsKCiAgICBpZiAoQXJyYXkuaXNBcnJheShkZWZhdWx0RG9jdW1lbnRzKSkgewogICAgICBjbGVhbmVkT3JkZXIuZG9jdW1lbnRzID0KICAgICAgICBkZWZhdWx0RG9jdW1lbnRzOwogICAgfSAKCiAgICAvLyA9PT09PT09PT09PT09PT09PT09PT09PT09CiAgICAvLyBVcGRhdGUgRnVsZmlsbG1lbnRzICsgQ2hlY2tsaXN0CiAgICAvLyA9PT09PT09PT09PT09PT09PT09PT09PT09CiAgICBjb25zdCBkZWZhdWx0RnVsZmlsbG1lbnRzID0KICAgICAgZGVmYXVsdFBheWxvYWQ/Lm1lc3NhZ2U/Lm9yZGVyPy5mdWxmaWxsbWVudHMgfHwgW107CgogICAgaWYgKEFycmF5LmlzQXJyYXkoY2xlYW5lZE9yZGVyLmZ1bGZpbGxtZW50cykpIHsKICAgICAgY2xlYW5lZE9yZGVyLmZ1bGZpbGxtZW50cyA9IGNsZWFuZWRPcmRlci5mdWxmaWxsbWVudHMubWFwKAogICAgICAgIChmdWxmaWxsbWVudCwgaW5kZXgpID0+IHsKICAgICAgICAgIGNvbnN0IGJhc2UgPSBkZWZhdWx0RnVsZmlsbG1lbnRzW2luZGV4XSB8fCB7fTsKCiAgICAgICAgICBjb25zdCB1cGRhdGVkRnVsZmlsbG1lbnQgPSB7CiAgICAgICAgICAgIC4uLmJhc2UsCiAgICAgICAgICAgIC4uLmZ1bGZpbGxtZW50LAogICAgICAgICAgICBzdGF0ZTogewogICAgICAgICAgICAgIGRlc2NyaXB0b3I6IHsKICAgICAgICAgICAgICAgIGNvZGU6ICJTQU5DVElPTkVEIgogICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgfTsKCiAgICAgICAgICAvLyBDaGVja2xpc3QgdXBkYXRlCiAgICAgICAgICAvLyBpZiAoQXJyYXkuaXNBcnJheSh1cGRhdGVkRnVsZmlsbG1lbnQudGFncykpIHsKICAgICAgICAgIC8vICAgdXBkYXRlZEZ1bGZpbGxtZW50LnRhZ3MuZm9yRWFjaCgodGFnKSA9PiB7CiAgICAgICAgICAvLyAgICAgaWYgKHRhZy5kZXNjcmlwdG9yPy5jb2RlID09PSAiQ0hFQ0tMSVNUUyIpIHsKICAgICAgICAgIC8vICAgICAgIHRhZy5saXN0Py5mb3JFYWNoKChlbnRyeSkgPT4gewogICAgICAgICAgLy8gICAgICAgICBjb25zdCBjaGVja2xpc3RDb2RlID0KICAgICAgICAgIC8vICAgICAgICAgICBlbnRyeT8uZGVzY3JpcHRvcj8uY29kZTsKCiAgICAgICAgICAvLyAgICAgICAgIC8vID09PT09PT09PT09PT09PT09PT09PT09PT0KICAgICAgICAgIC8vICAgICAgICAgLy8gVXBkYXRlIGNoZWNrbGlzdCBzdGF0dXNlcwogICAgICAgICAgLy8gICAgICAgICAvLyA9PT09PT09PT09PT09PT09PT09PT09PT09CiAgICAgICAgICAvLyAgICAgICAgIGlmICgKICAgICAgICAgIC8vICAgICAgICAgICBjaGVja2xpc3RDb2RlID09PQogICAgICAgICAgLy8gICAgICAgICAgICJQRVJTT05BTF9JTkZPUk1BVElPTl9MQU1GIgogICAgICAgICAgLy8gICAgICAgICApIHsKICAgICAgICAgIC8vICAgICAgICAgICBlbnRyeS52YWx1ZSA9ICJDT01QTEVURUQiOwogICAgICAgICAgLy8gICAgICAgICB9IGVsc2UgaWYgKAogICAgICAgICAgLy8gICAgICAgICAgIGNoZWNrbGlzdENvZGUgPT09CiAgICAgICAgICAvLyAgICAgICAgICAgIlNJTkdMRV9SRURJUkVDVElPTiIKICAgICAgICAgIC8vICAgICAgICAgKSB7CiAgICAgICAgICAvLyAgICAgICAgICAgZW50cnkudmFsdWUgPSAiQ09NUExFVEVEIjsKICAgICAgICAgIC8vICAgICAgICAgfSBlbHNlIGlmICgKICAgICAgICAgIC8vICAgICAgICAgICBjaGVja2xpc3RDb2RlID09PQogICAgICAgICAgLy8gICAgICAgICAgICJLWUMiIHx8IGNoZWNrbGlzdENvZGUgPT09CiAgICAgICAgICAvLyAgICAgICAgICAgIkxJRU5fTUFSS0lORyIgfHwgY2hlY2tsaXN0Q29kZSA9PT0gIkVNQU5EQVRFIgogICAgICAgICAgLy8gICAgICAgICApIHsKICAgICAgICAgIC8vICAgICAgICAgICBlbnRyeS52YWx1ZSA9ICJDT01QTEVURUQiOwogICAgICAgICAgLy8gICAgICAgICB9IGVsc2UgewogICAgICAgICAgLy8gICAgICAgICAgIGVudHJ5LnZhbHVlID0gIlBFTkRJTkciOwogICAgICAgICAgLy8gICAgICAgICB9CiAgICAgICAgICAvLyAgICAgICB9KTsKICAgICAgICAgIC8vICAgICB9CiAgICAgICAgICAvLyAgIH0pOwogICAgICAgICAgLy8gfQogICAgICAgICAgaWYgKEFycmF5LmlzQXJyYXkodXBkYXRlZEZ1bGZpbGxtZW50LnN0b3BzKSkgewogICAgICAgICAgICB1cGRhdGVkRnVsZmlsbG1lbnQuc3RvcHMuZm9yRWFjaCgoc3RvcCkgPT4gewogICAgICAgICAgICAgIGlmIChzdG9wLnR5cGUgPT09ICJLWUMiIHx8IHN0b3AudHlwZSA9PT0gIkVNQU5EQVRFIiB8fAogICAgICAgICAgICAgICAgc3RvcC50eXBlID09PSAiTElFTl9NQVJLSU5HIiB8fCBzdG9wLnR5cGUgPT09ICJFU0lHTiIgfHwKICAgICAgICAgICAgICAgIHN0b3AudHlwZSA9PT0gIlNJTkdMRV9SRURJUkVDVElPTiIpIHsKICAgICAgICAgICAgICAgIHN0b3AuaW5zdHJ1Y3Rpb25zID0gewogICAgICAgICAgICAgICAgICAuLi5zdG9wLmluc3RydWN0aW9ucywKICAgICAgICAgICAgICAgICAgY29kZTogIkNPTVBMRVRFRCIKICAgICAgICAgICAgICAgIH07CiAgICAgICAgICAgICAgfQogICAgICAgICAgICB9KTsKICAgICAgICAgIH0KCiAgICAgICAgICByZXR1cm4gdXBkYXRlZEZ1bGZpbGxtZW50OwogICAgICAgIH0KICAgICAgKTsKICAgIH0KCiAgICAvLyA9PT09PT09PT09PT09PT09PT09PT09PT09CiAgICAvLyBPcmRlciBsZXZlbCB0YWdzCiAgICAvLyA9PT09PT09PT09PT09PT09PT09PT09PT09CiAgICBjb25zdCBjYXRhbG9nVGFncyA9IHNlc3Npb25EYXRhPy5jYXRhbG9nPy5bMF0/LnRhZ3M7CiAgICBpZiAoQXJyYXkuaXNBcnJheShjYXRhbG9nVGFncykpIHsKICAgICAgY2xlYW5lZE9yZGVyLnRhZ3MgPSBjYXRhbG9nVGFnczsKICAgIH0KCiAgICBjb25zdCBub3cgPSBuZXcgRGF0ZSgpLnRvSVNPU3RyaW5nKCk7CiAgICBjbGVhbmVkT3JkZXIuc3RhdHVzID0gb3JkZXIuc3RhdHVzCiAgICBjbGVhbmVkT3JkZXIuaWQgPSBvcmRlci5pZAogICAgY2xlYW5lZE9yZGVyLmNyZWF0ZWRfYXQgPSBub3cKICAgIGNsZWFuZWRPcmRlci51cGRhdGVkX2F0ID0gbm93CgogICAgLy8gPT09PT09PT09PT09PT09PT09PT09PT09PQogICAgLy8gRmluYWwgYXNzaWdubWVudAogICAgLy8gPT09PT09PT09PT09PT09PT09PT09PT09PQogICAgZGVmYXVsdFBheWxvYWQubWVzc2FnZSA9IGRlZmF1bHRQYXlsb2FkLm1lc3NhZ2UgfHwge307CiAgICBkZWZhdWx0UGF5bG9hZC5tZXNzYWdlLm9yZGVyID0gY2xlYW5lZE9yZGVyOwoKICAgIHJldHVybiBkZWZhdWx0UGF5bG9hZDsKCiAgfSBjYXRjaCAoZXJyb3IpIHsKICAgIGNvbnNvbGUuZXJyb3IoIkVycm9yIGluIGdlbmVyYXRlKCk6IiwgZXJyb3IpOwogICAgcmV0dXJuIGRlZmF1bHRQYXlsb2FkOwogIH0KfQ==
       validate: LyoqCiAqIFZhbGlkYXRlcyB0aGUgaW5jb21pbmcgcmVxdWVzdCBwYXlsb2FkIGZvciBhbiBBUEkgY2FsbCBpbiB0aGUgdHJhbnNhY3Rpb24gZmxvdy4KICogCiAqIEBwYXJhbSB7T2JqZWN0fSB0YXJnZXRQYXlsb2FkIC0gVGhlIGluY29taW5nIHJlcXVlc3QgcGF5bG9hZCB0byB2YWxpZGF0ZS4KICogQHBhcmFtIHtPYmplY3R9IHNlc3Npb25EYXRhIC0gRGF0YSBjb2xsZWN0ZWQgZnJvbSBwcmV2aW91cyB0cmFuc2FjdGlvbiBzdGVwcy4KICogCiAqIEByZXR1cm5zIHtPYmplY3R9IHsgdmFsaWQ6IGJvb2xlYW4sIGNvZGU6IG51bWJlciwgZGVzY3JpcHRpb246IHN0cmluZyB9CiAqLwpmdW5jdGlvbiB2YWxpZGF0ZSh0YXJnZXRQYXlsb2FkLCBzZXNzaW9uRGF0YSkgewogIHJldHVybiB7IHZhbGlkOiB0cnVlLCBjb2RlOiAyMDAsIGRlc2NyaXB0aW9uOiAiVmFsaWQgcmVxdWVzdCIgfTsKfQ==
@@ -3720,19 +3728,19 @@ steps:
                 list:
                   - descriptor:
                       code: OVERDRAFT_LIMIT
-                    value: '1100000'
+                    value: "1100000"
                   - descriptor:
                       code: UTILISED_AMOUNT
-                    value: '0'
+                    value: "0"
                   - descriptor:
                       code: AVAILABLE_LIMIT
-                    value: '1100000'
+                    value: "1100000"
                   - descriptor:
                       code: OVERDUE_AMOUNT
-                    value: '0'
+                    value: "0"
                   - descriptor:
                       code: SHORTFALL_AMOUNT
-                    value: '0'
+                    value: "0"
                   - descriptor:
                       code: LTV_PERCENT
                       name: LTV Percent
@@ -3749,13 +3757,13 @@ steps:
                     value: ICICIPRU
                   - descriptor:
                       code: SCHEME_CODE
-                    value: '44121'
+                    value: "44121"
                   - descriptor:
                       code: FOLIO_ID
                     value: XTR98234
                   - descriptor:
                       code: UNITS_PLEDGED
-                    value: '10'
+                    value: "10"
               - display: false
                 descriptor:
                   name: BAP Terms of Engagement
@@ -3792,6 +3800,7 @@ steps:
         on_confirm_fulfillment: $.message.order.fulfillments[0]
         on_confirm_quote_price_value: $.message.order.quote.price.value
         on_confirm_orderId: $.message.order.id
+        on_confirm_order: $.message.order
       inputs: {}
     examples:
       - name: example for on_confirm
@@ -3799,9 +3808,9 @@ steps:
           context:
             domain: ONDC:FIS12:SL
             action: on_confirm
-            timestamp: 2026-09-02T10:38:29.392Z
+            timestamp: 2026-12-03T06:49:21.007Z
             transaction_id: c751921f-ca28-4de5-b4e9-192cf3a38e43
-            message_id: 8a4ddd04-4797-4a61-bc4a-645e8a8eec2a
+            message_id: edf96be2-e49f-472f-baeb-de2826c40237
             bap_id: bap.example.com
             bap_uri: https://bap.example.com
             ttl: PT30S
@@ -4160,48 +4169,6 @@ steps:
                   mime_type: application/pdf
                   url: https://lender.com/loan/loan-agreement/O1.pdf
               tags:
-                - descriptor:
-                    code: ACCOUNT_SUMMARY
-                    name: Account Summary
-                  list:
-                    - descriptor:
-                        code: OVERDRAFT_LIMIT
-                      value: '1100000'
-                    - descriptor:
-                        code: UTILISED_AMOUNT
-                      value: '0'
-                    - descriptor:
-                        code: AVAILABLE_LIMIT
-                      value: '1100000'
-                    - descriptor:
-                        code: OVERDUE_AMOUNT
-                      value: '0'
-                    - descriptor:
-                        code: SHORTFALL_AMOUNT
-                      value: '0'
-                    - descriptor:
-                        code: LTV_PERCENT
-                        name: LTV Percent
-                      value: 60 %
-                - descriptor:
-                    code: PLEDGED_PORTFOLIO
-                    name: Pledged Portfolio
-                  list:
-                    - descriptor:
-                        code: RTA
-                      value: KFIN
-                    - descriptor:
-                        code: AMC_CODE
-                      value: ICICIPRU
-                    - descriptor:
-                        code: SCHEME_CODE
-                      value: '44121'
-                    - descriptor:
-                        code: FOLIO_ID
-                      value: XTR98234
-                    - descriptor:
-                        code: UNITS_PLEDGED
-                      value: '10'
                 - display: false
                   descriptor:
                     name: BPP Terms of Engagement
@@ -4215,17 +4182,19 @@ steps:
                       value: "true"
               status: ACTIVE
               id: LOAN_LEAD_ID_OR_SIMILAR_ORDER_ID
-              created_at: 2026-09-02T10:38:29.398Z
-              updated_at: 2026-09-02T10:38:29.398Z
+              created_at: 2026-12-03T06:49:21.009Z
+              updated_at: 2026-12-03T06:49:21.009Z
         type: request
-        description: The Lender confirms the customer's credit line application and returns
-          the finalized transaction details and confirmation status to the LSP.
+        description: The Lender confirms the customer's credit line application and
+          returns the finalized transaction details and confirmation status to
+          the LSP.
   - api: update
     action_id: update_1
     owner: BAP
     responseFor: null
     unsolicited: false
-    description: The borrower requests foreclosure of the credit line on the confirmed order id.
+    description: The borrower requests foreclosure of the credit line on the
+      confirmed order id.
     mock:
       generate: LyoqCiAqIEdlbmVyYXRlcyB0aGUgbW9jayBwYXlsb2FkIGZvciB0aGUgZm9yZWNsb3N1cmUgdXBkYXRlIGNhbGwuCiAqIGRlZmF1bHRQYXlsb2FkLm1lc3NhZ2UgaXMge30gLSB0aGUgb3JkZXIgaWQgaXMgdGhlIGJhc2UgY3JlZGl0IGxpbmUgb3JkZXIKICogY29uZmlybWVkIGluIG9uX2NvbmZpcm1fMSAob25fY29uZmlybV9vcmRlcklkKS4gVGhlIG9ubHkgbmV3IGNvbnRlbnQgaXMgdGhlCiAqIEZPUkVDTE9TVVJFIHBheW1lbnQgcmVxdWVzdC4KICoKICogQHBhcmFtIHtPYmplY3R9IGRlZmF1bHRQYXlsb2FkIC0gVGhlIGJhc2UgcGF5bG9hZCBvYmplY3Qgd2l0aCBjb250ZXh0IGFscmVhZHkgcG9wdWxhdGVkLgogKiBAcGFyYW0ge09iamVjdH0gc2Vzc2lvbkRhdGEgLSBEYXRhIGNvbGxlY3RlZCBmcm9tIHByZXZpb3VzIHRyYW5zYWN0aW9uIHN0ZXBzLgogKgogKiBAcmV0dXJucyB7T2JqZWN0fSBUaGUgZ2VuZXJhdGVkIHBheWxvYWQgb2JqZWN0IHRvIGJlIHNlbnQgaW4gdGhlIEFQSSByZXF1ZXN0LgogKi8KYXN5bmMgZnVuY3Rpb24gZ2VuZXJhdGUoZGVmYXVsdFBheWxvYWQsIHNlc3Npb25EYXRhKSB7CiAgdHJ5IHsKICAgIGNvbnN0IG9yZGVySWQgPSBzZXNzaW9uRGF0YS5vbl9jb25maXJtX29yZGVySWQ/LlswXTsKCiAgICBkZWZhdWx0UGF5bG9hZC5tZXNzYWdlID0gewogICAgICB1cGRhdGVfdGFyZ2V0OiAicGF5bWVudHMiLAogICAgICBvcmRlcjogewogICAgICAgIGlkOiBvcmRlcklkLAogICAgICAgIHBheW1lbnRzOiBbCiAgICAgICAgICB7CiAgICAgICAgICAgIHRpbWU6IHsgbGFiZWw6ICJGT1JFQ0xPU1VSRSIgfQogICAgICAgICAgfQogICAgICAgIF0KICAgICAgfQogICAgfTsKCiAgICByZXR1cm4gZGVmYXVsdFBheWxvYWQ7CiAgfSBjYXRjaCAoZXJyb3IpIHsKICAgIGNvbnNvbGUuZXJyb3IoIkVycm9yIGluIGdlbmVyYXRlKCk6IiwgZXJyb3IpOwogICAgcmV0dXJuIGRlZmF1bHRQYXlsb2FkOwogIH0KfQo=
       validate: ZnVuY3Rpb24gdmFsaWRhdGUodGFyZ2V0UGF5bG9hZCwgc2Vzc2lvbkRhdGEpIHsKICBjb25zdCBFWFBFQ1RFRF9QQVlNRU5UX0xBQkVMID0gIkZPUkVDTE9TVVJFIjsKCiAgY29uc3QgbWVzc2FnZSA9IHRhcmdldFBheWxvYWQubWVzc2FnZTsKICBpZiAoIW1lc3NhZ2UgfHwgIW1lc3NhZ2Uub3JkZXIpIHsKICAgIHJldHVybiB7IHZhbGlkOiBmYWxzZSwgY29kZTogNDAwLCBkZXNjcmlwdGlvbjogIk1pc3NpbmcgbWVzc2FnZSBvciBvcmRlciBvYmplY3QgaW4gcGF5bG9hZCIgfTsKICB9CgogIGlmIChtZXNzYWdlLnVwZGF0ZV90YXJnZXQgIT09ICJwYXltZW50cyIpIHsKICAgIHJldHVybiB7IHZhbGlkOiBmYWxzZSwgY29kZTogNDAwLCBkZXNjcmlwdGlvbjogInVwZGF0ZV90YXJnZXQgc2hvdWxkIGJlIHBheW1lbnRzLCBidXQgZ290ICIgKyBtZXNzYWdlLnVwZGF0ZV90YXJnZXQgfTsKICB9CgogIGNvbnN0IG9yZGVyID0gbWVzc2FnZS5vcmRlcjsKICBjb25zdCBwYXltZW50ID0gb3JkZXIucGF5bWVudHM/LlswXTsKICBjb25zdCBsYWJlbCA9IHBheW1lbnQgJiYgcGF5bWVudC50aW1lICYmIHR5cGVvZiBwYXltZW50LnRpbWUubGFiZWwgPT09ICJzdHJpbmciID8gcGF5bWVudC50aW1lLmxhYmVsLnRyaW0oKSA6IHVuZGVmaW5lZDsKICBpZiAobGFiZWwgIT09IEVYUEVDVEVEX1BBWU1FTlRfTEFCRUwpIHsKICAgIHJldHVybiB7IHZhbGlkOiBmYWxzZSwgY29kZTogNDAwLCBkZXNjcmlwdGlvbjogInBheW1lbnRzWzBdLnRpbWUubGFiZWwgc2hvdWxkIGJlICIgKyBFWFBFQ1RFRF9QQVlNRU5UX0xBQkVMICsgIiwgYnV0IGdvdCAiICsgbGFiZWwgfTsKICB9CgogIC8vIENyb3NzLXN0ZXAgdmVyaWZpY2F0aW9uIChza2lwcGVkIHdoZW4gdGhlIHBheWxvYWQgYmVsb25ncyB0byBhbm90aGVyIHRyYW5zYWN0aW9uKQogIGNvbnN0IGFjdGl2ZVR4SWQgPSBzZXNzaW9uRGF0YS50cmFuc2FjdGlvbklkPy5bMF07CiAgY29uc3Qgc2tpcENyb3NzU3RlcCA9IEJvb2xlYW4oYWN0aXZlVHhJZCkgJiYgdGFyZ2V0UGF5bG9hZD8uY29udGV4dD8udHJhbnNhY3Rpb25faWQgIT09IGFjdGl2ZVR4SWQ7CgogIGlmICghc2tpcENyb3NzU3RlcCkgewogICAgY29uc3QgZXhwZWN0ZWRPcmRlcklkID0gc2Vzc2lvbkRhdGEub25fY29uZmlybV9vcmRlcklkPy5bMF07CiAgICBpZiAoZXhwZWN0ZWRPcmRlcklkICYmIG9yZGVyLmlkICE9PSBleHBlY3RlZE9yZGVySWQpIHsKICAgICAgcmV0dXJuIHsgdmFsaWQ6IGZhbHNlLCBjb2RlOiA0MDAsIGRlc2NyaXB0aW9uOiAiT3JkZXIgSUQgZG9lcyBub3QgbWF0Y2ggdGhlIG9yZGVyIHJldHVybmVkIGluIG9uX2NvbmZpcm0iIH07CiAgICB9CiAgfQoKICByZXR1cm4geyB2YWxpZDogdHJ1ZSwgY29kZTogMjAwLCBkZXNjcmlwdGlvbjogIlZhbGlkIHJlcXVlc3QiIH07Cn0K
@@ -4237,7 +4206,7 @@ steps:
             country:
               code: IND
             city:
-              code: '*'
+              code: "*"
           version: 2.3.0
           action: update
           bap_id: bap.credit.becknprotocol.io
@@ -4246,7 +4215,7 @@ steps:
           bpp_uri: https://bpp.credit.becknprotocol.org
           transaction_id: c751921f-ca28-4de5-b4e9-192cf3a38e43
           message_id: b7777887-8185-451e-b362-2a14a0a570c4
-          timestamp: '2026-06-28T10:35:00.000Z'
+          timestamp: 2026-06-28T10:35:00.000Z
           ttl: PT30M
         message: {}
       saveData:
@@ -4260,40 +4229,42 @@ steps:
         city_code: $.context.location.city.code
       inputs: {}
     examples:
-    - name: example for update
-      payload:
-        context:
-          domain: ONDC:FIS12:SL
-          location:
-            country:
-              code: IND
-            city:
-              code: '*'
-          version: 2.3.0
-          action: update
-          bap_id: bap.credit.becknprotocol.io
-          bap_uri: https://bap.credit.becknprotocol.io/
-          bpp_id: bpp.credit.becknprotocol.org
-          bpp_uri: https://bpp.credit.becknprotocol.org
-          transaction_id: c751921f-ca28-4de5-b4e9-192cf3a38e43
-          message_id: b7777887-8185-451e-b362-2a14a0a570c4
-          timestamp: '2026-06-28T10:35:00.000Z'
-          ttl: PT30M
-        message:
-          update_target: payments
-          order:
-            id: LOAN_LEAD_ID_OR_SIMILAR_ORDER_ID
-            payments:
-            - time:
-                label: FORECLOSURE
-      type: request
-      description: The borrower requests foreclosure of the credit line on the confirmed order id.
+      - name: example for update
+        payload:
+          context:
+            domain: ONDC:FIS12:SL
+            action: update
+            timestamp: 2026-12-03T06:49:21.054Z
+            transaction_id: c751921f-ca28-4de5-b4e9-192cf3a38e43
+            message_id: 1a4ca7d1-5110-4a5b-b217-5d0f9b734f88
+            bap_id: bap.example.com
+            bap_uri: https://bap.example.com
+            ttl: PT30S
+            bpp_id: bpp.example.com
+            bpp_uri: https://bpp.example.com
+            version: 2.3.0
+            location:
+              country:
+                code: IND
+              city:
+                code: "*"
+          message:
+            update_target: payments
+            order:
+              id: LOAN_LEAD_ID_OR_SIMILAR_ORDER_ID
+              payments:
+                - time:
+                    label: FORECLOSURE
+        type: request
+        description: The borrower requests foreclosure of the credit line on the
+          confirmed order id.
   - api: on_update
     action_id: on_update_1
     owner: BPP
     responseFor: update_1
     unsolicited: false
-    description: The lender returns the foreclosure quote with the payment link and amount breakup.
+    description: The lender returns the foreclosure quote with the payment link and
+      amount breakup.
     mock:
       generate: LyoqCiAqIEdlbmVyYXRlcyB0aGUgbW9jayBwYXlsb2FkIGZvciB0aGUgb25fdXBkYXRlIGNhbGwgdGhhdCByZXR1cm5zIHRoZQogKiBmb3JlY2xvc3VyZSBxdW90ZS4KICogVGhlIG9yZGVyIGlzIGVjaG9lZCBmcm9tIHRoZSBiYXNlIG9yZGVyIHNhdmVkIGF0IG9uX2NvbmZpcm1fMQogKiAob25fY29uZmlybV9vcmRlcikuIE5ldyBhdCB0aGlzIHN0ZXA6IHRoZSBJTlRFUkVTVF9BTU9VTlQgYW5kCiAqIEZPUkVDTE9TVVJFX0NIQVJHRVMgcXVvdGUgYnJlYWt1cHMsIGFuZCB0aGUgRk9SRUNMT1NVUkUgcGF5bWVudCAoTk9ULVBBSUQsCiAqIHBheW1lbnQgbGluaywgQlJFQUtVUCB0YWcpLiBUaGUgcGF5YWJsZSBhbW91bnQgaXMgdGhlIG91dHN0YW5kaW5nIHByaW5jaXBhbAogKiAoQ1VSUkVOVF9VVElMSVpBVElPTikgcGx1cyBpbnRlcmVzdCwgZm9yZWNsb3N1cmUgY2hhcmdlcyBhbmQgdGhlIGJhc2UKICogb3JkZXIncyBwcm9jZXNzaW5nIGZlZSwgaW5zdXJhbmNlIGFuZCBvdGhlciBjaGFyZ2VzLgogKgogKiBAcGFyYW0ge09iamVjdH0gZGVmYXVsdFBheWxvYWQgLSBUaGUgYmFzZSBwYXlsb2FkIG9iamVjdCB3aXRoIGNvbnRleHQgYWxyZWFkeSBwb3B1bGF0ZWQuCiAqIEBwYXJhbSB7T2JqZWN0fSBzZXNzaW9uRGF0YSAtIERhdGEgY29sbGVjdGVkIGZyb20gcHJldmlvdXMgdHJhbnNhY3Rpb24gc3RlcHMuCiAqCiAqIEByZXR1cm5zIHtPYmplY3R9IFRoZSBnZW5lcmF0ZWQgcGF5bG9hZCBvYmplY3QgdG8gYmUgc2VudCBpbiB0aGUgQVBJIHJlcXVlc3QuCiAqLwphc3luYyBmdW5jdGlvbiBnZW5lcmF0ZShkZWZhdWx0UGF5bG9hZCwgc2Vzc2lvbkRhdGEpIHsKICB0cnkgewogICAgY29uc3Qgb3JkZXIgPSBKU09OLnBhcnNlKEpTT04uc3RyaW5naWZ5KHNlc3Npb25EYXRhLm9uX2NvbmZpcm1fb3JkZXI/LlswXSkpOwogICAgY29uc3QgYnJlYWt1cFZhbHVlID0gKHRpdGxlKSA9PgogICAgICBOdW1iZXIob3JkZXIucXVvdGUuYnJlYWt1cC5maW5kKChlbnRyeSkgPT4gZW50cnk/LnRpdGxlID09PSB0aXRsZSk/LnByaWNlPy52YWx1ZSA/PyAwKTsKCiAgICBjb25zdCBwcmluY2lwYWwgPSBicmVha3VwVmFsdWUoIkNVUlJFTlRfVVRJTElaQVRJT04iKTsKICAgIGNvbnN0IGludGVyZXN0ID0gMTAwMDsKICAgIGNvbnN0IGZvcmVjbG9zdXJlQ2hhcmdlcyA9IDA7CiAgICBjb25zdCBwcm9jZXNzaW5nRmVlID0gYnJlYWt1cFZhbHVlKCJQUk9DRVNTSU5HX0ZFRSIpOwogICAgY29uc3QgaW5zdXJhbmNlQ2hhcmdlcyA9IGJyZWFrdXBWYWx1ZSgiSU5TVVJBTkNFX0NIQVJHRVMiKTsKICAgIGNvbnN0IG90aGVyQ2hhcmdlcyA9IGJyZWFrdXBWYWx1ZSgiT1RIRVJfQ0hBUkdFUyIpOwogICAgY29uc3QgYW1vdW50ID0gU3RyaW5nKHByaW5jaXBhbCArIGludGVyZXN0ICsgZm9yZWNsb3N1cmVDaGFyZ2VzICsgcHJvY2Vzc2luZ0ZlZSArIGluc3VyYW5jZUNoYXJnZXMgKyBvdGhlckNoYXJnZXMpOwoKICAgIG9yZGVyLnF1b3RlLnByaWNlLnZhbHVlID0gYW1vdW50OwogICAgb3JkZXIucXVvdGUuYnJlYWt1cCA9IFsKICAgICAgLi4ub3JkZXIucXVvdGUuYnJlYWt1cCwKICAgICAgeyB0aXRsZTogIklOVEVSRVNUX0FNT1VOVCIsIHByaWNlOiB7IHZhbHVlOiBTdHJpbmcoaW50ZXJlc3QpLCBjdXJyZW5jeTogIklOUiIgfSB9LAogICAgICB7IHRpdGxlOiAiRk9SRUNMT1NVUkVfQ0hBUkdFUyIsIHByaWNlOiB7IHZhbHVlOiBTdHJpbmcoZm9yZWNsb3N1cmVDaGFyZ2VzKSwgY3VycmVuY3k6ICJJTlIiIH0gfQogICAgXTsKCiAgICBjb25zdCBicmVha3VwRW50cnkgPSAoY29kZSwgbmFtZSwgc2hvcnREZXNjLCB2YWx1ZSkgPT4gKHsKICAgICAgZGVzY3JpcHRvcjogeyBjb2RlLCBuYW1lLCBzaG9ydF9kZXNjOiBzaG9ydERlc2MgfSwKICAgICAgdmFsdWU6IGAke3ZhbHVlfSBJTlJgCiAgICB9KTsKCiAgICBvcmRlci5wYXltZW50cyA9IFsKICAgICAgewogICAgICAgIGlkOiAiUEFZTUVOVF9JRF9GT1JFQ0xPU1VSRV9QQVlNRU5UIiwKICAgICAgICB1cmw6IGNyZWF0ZUZvcm1VUkwoIk9OREM6RklTMTI6U0wiLCAicGF5bWVudF91cmxfZm9ybSIsIHNlc3Npb25EYXRhKSArCiAgICAgICAgIiZiYXBfdXJpPSIgKyBlbmNvZGVVUklDb21wb25lbnQoZGVmYXVsdFBheWxvYWQuY29udGV4dC5iYXBfdXJpID8/ICIiKSwKICAgICAgICB0eXBlOiAiUE9TVF9GVUxGSUxMTUVOVCIsCiAgICAgICAgc3RhdHVzOiAiTk9ULVBBSUQiLAogICAgICAgIHRpbWU6IHsgbGFiZWw6ICJGT1JFQ0xPU1VSRSIsIGR1cmF0aW9uOiAiUDE1RCIgfSwKICAgICAgICBwYXJhbXM6IHsgYW1vdW50LCBjdXJyZW5jeTogIklOUiIgfSwKICAgICAgICB0YWdzOiBbCiAgICAgICAgICB7CiAgICAgICAgICAgIGRpc3BsYXk6IGZhbHNlLAogICAgICAgICAgICBkZXNjcmlwdG9yOiB7IG5hbWU6ICJQYXltZW50IEJyZWFrdXAiLCBjb2RlOiAiQlJFQUtVUCIgfSwKICAgICAgICAgICAgbGlzdDogWwogICAgICAgICAgICAgIGJyZWFrdXBFbnRyeSgiUFJJTkNJUEFMX0FNT1VOVCIsICJQcmluY2lwYWwiLCAiTG9hbiBQcmluY2lwYWwiLCBwcmluY2lwYWwpLAogICAgICAgICAgICAgIGJyZWFrdXBFbnRyeSgiSU5URVJFU1RfQU1PVU5UIiwgIkludGVyZXN0IiwgIkludGVyZXN0IEFtb3VudCIsIGludGVyZXN0KSwKICAgICAgICAgICAgICBicmVha3VwRW50cnkoIkZPUkVDTE9TVVJFX0NIQVJHRVMiLCAiSW50ZXJlc3QiLCAiSW50ZXJlc3QgQW1vdW50IiwgZm9yZWNsb3N1cmVDaGFyZ2VzKSwKICAgICAgICAgICAgICBicmVha3VwRW50cnkoIlBST0NFU1NJTkdfRkVFIiwgIlByb2Nlc3NpbmcgRmVlIiwgIlNob3J0IERlc2MgYWJvdXQgUHJvY2Vzc2luZyBGZWUiLCBwcm9jZXNzaW5nRmVlKSwKICAgICAgICAgICAgICBicmVha3VwRW50cnkoIklOU1VSQU5DRV9DSEFSR0VTIiwgIkluc3VyYW5jZSBDaGFyZ2VzIiwgIlNob3J0IERlc2MgYWJvdXQgSW5zdXJhbmNlIENoYXJnZXMiLCBpbnN1cmFuY2VDaGFyZ2VzKSwKICAgICAgICAgICAgICBicmVha3VwRW50cnkoIk9USEVSX0NIQVJHRVMiLCAiT3RoZXIgQ2hhcmdlcyIsICJTaG9ydCBEZXNjIGFib3V0IG90aGVyIENoYXJnZXMiLCBvdGhlckNoYXJnZXMpCiAgICAgICAgICAgIF0KICAgICAgICAgIH0KICAgICAgICBdCiAgICAgIH0KICAgIF07CiAgICBvcmRlci51cGRhdGVkX2F0ID0gY3VycmVudFRpbWVzdGFtcCgpOwoKICAgIGRlZmF1bHRQYXlsb2FkLm1lc3NhZ2UgPSB7IG9yZGVyIH07CiAgICByZXR1cm4gZGVmYXVsdFBheWxvYWQ7CiAgfSBjYXRjaCAoZXJyb3IpIHsKICAgIGNvbnNvbGUuZXJyb3IoIkVycm9yIGluIGdlbmVyYXRlKCk6IiwgZXJyb3IpOwogICAgcmV0dXJuIGRlZmF1bHRQYXlsb2FkOwogIH0KfQo=
       validate: ZnVuY3Rpb24gdmFsaWRhdGUodGFyZ2V0UGF5bG9hZCwgc2Vzc2lvbkRhdGEpIHsKCiAgY29uc3QgbWVzc2FnZSA9IHRhcmdldFBheWxvYWQubWVzc2FnZTsKICBpZiAoIW1lc3NhZ2UgfHwgIW1lc3NhZ2Uub3JkZXIpIHsKICAgIHJldHVybiB7IHZhbGlkOiBmYWxzZSwgY29kZTogNDAwLCBkZXNjcmlwdGlvbjogIk1pc3NpbmcgbWVzc2FnZSBvciBvcmRlciBvYmplY3QgaW4gcGF5bG9hZCIgfTsKICB9CgogIGNvbnN0IG9yZGVyID0gbWVzc2FnZS5vcmRlcjsKICBjb25zdCBwYXltZW50ID0gb3JkZXIucGF5bWVudHM/LmZpbmQocCA9PiBwICYmIHAudGltZSAmJiBwLnRpbWUubGFiZWwgPT09ICJGT1JFQ0xPU1VSRSIpOwogIGlmICghcGF5bWVudCkgewogICAgcmV0dXJuIHsgdmFsaWQ6IGZhbHNlLCBjb2RlOiA0MDAsIGRlc2NyaXB0aW9uOiAiTWlzc2luZyBGT1JFQ0xPU1VSRSBwYXltZW50IiB9OwogIH0KICBpZiAocGF5bWVudC5zdGF0dXMgIT09ICJOT1QtUEFJRCIpIHsKICAgIHJldHVybiB7IHZhbGlkOiBmYWxzZSwgY29kZTogNDAwLCBkZXNjcmlwdGlvbjogImZvcmVjbG9zdXJlIHF1b3RlIHBheW1lbnQgc3RhdHVzIHNob3VsZCBiZSBOT1QtUEFJRCwgYnV0IGdvdCAiICsgcGF5bWVudC5zdGF0dXMgfTsKICB9CiAgaWYgKCFwYXltZW50LnVybCkgewogICAgcmV0dXJuIHsgdmFsaWQ6IGZhbHNlLCBjb2RlOiA0MDAsIGRlc2NyaXB0aW9uOiAiTWlzc2luZyBmb3JlY2xvc3VyZSBwYXltZW50IHVybCIgfTsKICB9CiAgaWYgKCFvcmRlci5xdW90ZSB8fCAhb3JkZXIucXVvdGUucHJpY2UgfHwgcGF5bWVudC5wYXJhbXMuYW1vdW50ICE9PSBvcmRlci5xdW90ZS5wcmljZS52YWx1ZSkgewogICAgcmV0dXJuIHsgdmFsaWQ6IGZhbHNlLCBjb2RlOiA0MDAsIGRlc2NyaXB0aW9uOiAiRm9yZWNsb3N1cmUgcGF5bWVudCBhbW91bnQgZG9lcyBub3QgbWF0Y2ggdGhlIHF1b3RlIHByaWNlIiB9OwogIH0KCiAgLy8gQ3Jvc3Mtc3RlcCB2ZXJpZmljYXRpb24gKHNraXBwZWQgd2hlbiB0aGUgcGF5bG9hZCBiZWxvbmdzIHRvIGFub3RoZXIgdHJhbnNhY3Rpb24pCiAgY29uc3QgYWN0aXZlVHhJZCA9IHNlc3Npb25EYXRhLnRyYW5zYWN0aW9uSWQ/LlswXTsKICBjb25zdCBza2lwQ3Jvc3NTdGVwID0gQm9vbGVhbihhY3RpdmVUeElkKSAmJiB0YXJnZXRQYXlsb2FkPy5jb250ZXh0Py50cmFuc2FjdGlvbl9pZCAhPT0gYWN0aXZlVHhJZDsKCiAgaWYgKCFza2lwQ3Jvc3NTdGVwKSB7CiAgICBjb25zdCBleHBlY3RlZE9yZGVySWQgPSBzZXNzaW9uRGF0YS5vbl9jb25maXJtX29yZGVySWQ/LlswXTsKICAgIGlmIChleHBlY3RlZE9yZGVySWQgJiYgb3JkZXIuaWQgIT09IGV4cGVjdGVkT3JkZXJJZCkgewogICAgICByZXR1cm4geyB2YWxpZDogZmFsc2UsIGNvZGU6IDQwMCwgZGVzY3JpcHRpb246ICJPcmRlciBJRCBkb2VzIG5vdCBtYXRjaCB0aGUgb3JkZXIgcmV0dXJuZWQgaW4gb25fY29uZmlybSIgfTsKICAgIH0KCiAgICBjb25zdCBleHBlY3RlZFByb3ZpZGVySWQgPSBzZXNzaW9uRGF0YS5vbl9jb25maXJtX3Byb3ZpZGVyX2lkPy5bMF07CiAgICBpZiAoZXhwZWN0ZWRQcm92aWRlcklkICYmIG9yZGVyLnByb3ZpZGVyLmlkICE9PSBleHBlY3RlZFByb3ZpZGVySWQpIHsKICAgICAgcmV0dXJuIHsgdmFsaWQ6IGZhbHNlLCBjb2RlOiA0MDAsIGRlc2NyaXB0aW9uOiAiUHJvdmlkZXIgSUQgZG9lcyBub3QgbWF0Y2ggdGhlIHByb3ZpZGVyIHJldHVybmVkIGluIG9uX2NvbmZpcm0iIH07CiAgICB9CiAgfQoKICByZXR1cm4geyB2YWxpZDogdHJ1ZSwgY29kZTogMjAwLCBkZXNjcmlwdGlvbjogIlZhbGlkIHJlcXVlc3QiIH07Cn0K
@@ -4302,7 +4273,7 @@ steps:
         context:
           domain: ONDC:FIS12:SL
           action: on_update
-          timestamp: '2026-06-05T10:24:46.090Z'
+          timestamp: 2026-06-05T10:24:46.090Z
           transaction_id: c751921f-ca28-4de5-b4e9-192cf3a38e43
           message_id: c3fdcefb-dce2-4a41-8db7-b7bf7219743c
           bap_id: bap.example.com
@@ -4315,7 +4286,7 @@ steps:
             country:
               code: IND
             city:
-              code: '*'
+              code: "*"
         message: {}
       saveData:
         transactionId: $.context.transaction_id
@@ -4331,447 +4302,453 @@ steps:
         payment_url_form: $.message.order.payments[0].url
       inputs: {}
     examples:
-    - name: example for on_update
-      payload:
-        context:
-          domain: ONDC:FIS12:SL
-          action: on_update
-          timestamp: '2026-06-05T10:24:46.090Z'
-          transaction_id: c751921f-ca28-4de5-b4e9-192cf3a38e43
-          message_id: c3fdcefb-dce2-4a41-8db7-b7bf7219743c
-          bap_id: bap.example.com
-          bap_uri: https://bap.example.com
-          ttl: PT30S
-          bpp_id: bpp.example.com
-          bpp_uri: https://bpp.example.com
-          version: 2.3.0
-          location:
-            country:
-              code: IND
-            city:
-              code: '*'
-        message:
-          order:
-            provider:
-              id: PROVIDER_ID
-              descriptor:
-                images:
-                - url: https://www.icicibank.com/content/dam/icicibank/india/assets/images/header/logo.png
-                  size_type: sm
-                name: ICICI Bank
-                short_desc: ICICI Bank Ltd
-                long_desc: ICICI Bank Ltd, India.
+      - name: example for on_update
+        payload:
+          context:
+            domain: ONDC:FIS12:SL
+            action: on_update
+            timestamp: 2026-12-03T06:49:21.171Z
+            transaction_id: c751921f-ca28-4de5-b4e9-192cf3a38e43
+            message_id: 1a4ca7d1-5110-4a5b-b217-5d0f9b734f88
+            bap_id: bap.example.com
+            bap_uri: https://bap.example.com
+            ttl: PT30S
+            bpp_id: bpp.example.com
+            bpp_uri: https://bpp.example.com
+            version: 2.3.0
+            location:
+              country:
+                code: IND
+              city:
+                code: "*"
+          message:
+            order:
+              provider:
+                id: P1
+                descriptor:
+                  images:
+                    - url: https://www.icicibank.com/content/dam/icicibank/india/assets/images/header/logo.png
+                      size_type: sm
+                  name: ICICI Bank
+                  short_desc: ICICI Bank Ltd
+                  long_desc: ICICI Bank Ltd, India.
+                tags:
+                  - descriptor:
+                      code: CONTACT_INFO
+                      name: Contact Info
+                    list:
+                      - descriptor:
+                          code: GRO_NAME
+                          name: Gro name
+                        value: ICICI
+                      - descriptor:
+                          code: GRO_EMAIL
+                          name: Gro email
+                        value: lifeline@iciciprulife.com
+                      - descriptor:
+                          code: GRO_CONTACT_NUMBER
+                          name: Gro contact number
+                        value: 1860 266 7766
+                      - descriptor:
+                          code: CUSTOMER_SUPPORT_LINK
+                          name: Customer support link
+                        value: https://buy.iciciprulife.com/buy/GrievanceRedStep.htm?execution=e1s1
+                      - descriptor:
+                          code: CUSTOMER_SUPPORT_CONTACT_NUMBER
+                          name: Customer support contact number
+                        value: 1800 INR 1080
+                      - descriptor:
+                          code: CUSTOMER_SUPPORT_EMAIL
+                          name: Customer support email
+                        value: customer.care@icicibank.com
+                  - descriptor:
+                      code: LSP_INFO
+                      name: Lsp Info
+                    list:
+                      - descriptor:
+                          code: LSP_NAME
+                          name: Lsp name
+                        value: ICICI_LSP
+                      - descriptor:
+                          code: LSP_EMAIL
+                          name: Lsp email
+                        value: lsp@iciciprulife.com
+                      - descriptor:
+                          code: LSP_CONTACT_NUMBER
+                          name: Lsp contact number
+                        value: 1860 266 7766
+                      - descriptor:
+                          code: LSP_ADDRESS
+                          name: Lsp Address
+                        value: One Indiabulls centre, Tower 1, 18th Floor Jupiter mill compound 841,
+                          Senapati Bapat Marg, Elphinstone Road, Mumbai 400013
+              items:
+                - id: CHILD_ITEM_ID_LAMF_1
+                  parent_item_id: ITEM_ID_LAMF_5
+                  descriptor:
+                    code: LOAN
+                    name: LAMF - Single Redirection
+                  category_ids:
+                    - "101118"
+                    - "104127"
+                    - "101119"
+                  fulfillment_ids:
+                    - F18
+                  price:
+                    currency: INR
+                    value: "2792"
+                  tags:
+                    - descriptor:
+                        code: LOAN_INFO
+                        name: Information
+                      list:
+                        - descriptor:
+                            code: INTEREST_RATE
+                            name: Margin Call
+                            short_desc: Margin call
+                          value: 12 %
+                        - descriptor:
+                            code: TERM
+                            name: Loan Term
+                            short_desc: Loans Duration 5 months
+                          value: P5M
+                        - descriptor:
+                            code: INTEREST_RATE_TYPE
+                            name: Interest rate type
+                            short_desc: Fixed Interest type
+                          value: FIXED
+                        - descriptor:
+                            code: APPLICATION_FEE
+                            name: Application Fees
+                            short_desc: Application Fees
+                          value: 1000 INR
+                        - descriptor:
+                            code: FORECLOSURE_FEE
+                            name: Foreclosure Penalty
+                            short_desc: Loan Foreclosure Penalty
+                          value: 0.5 %
+                        - descriptor:
+                            code: INTEREST_RATE_CONVERSION_CHARGE
+                            name: interest rate conversion charges
+                            short_desc: Interest rate conversion charges
+                          value: 1000 INR
+                        - descriptor:
+                            code: DELAY_PENALTY_FEE
+                            name: Delayed payments penalty
+                            short_desc: Delayed payments penalty
+                          value: 5 %
+                        - descriptor:
+                            code: OTHER_PENALTY_FEE
+                            name: Other Penal Charges
+                            short_desc: Other Penal Charges
+                          value: 1 %
+                        - descriptor:
+                            code: ANNUAL_PERCENTAGE_RATE
+                            name: Annual Percentage Rate
+                            short_desc: Effective annualized interest rate in percentage computed on net
+                              disbursed amount using IRR approach and reducing
+                              balance method
+                          value: 5 %
+                        - descriptor:
+                            code: REPAYMENT_FREQUENCY
+                            name: Repayment Frequency
+                            short_desc: Repayment Frequency by borrower
+                          value: P1M
+                        - descriptor:
+                            code: RATE_ANNUALISED_PENAL_CHARGES
+                            name: Rate Annualised penal charges
+                          value: 2 %
+                        - descriptor:
+                            code: TNC_LINK
+                            name: Terms & Conditions
+                            short_desc: Terms and Conditions
+                          value: https://icicibank.com/loan/tnc.html
+                        - descriptor:
+                            code: COOL_OFF_PERIOD
+                            name: cool off period
+                            short_desc: Cooling off/look-up period during which borrower shall not be
+                              charged any penalty
+                          value: P30D
+                        - descriptor:
+                            code: KFS_LINK
+                            name: Key Facts Statement Link
+                            short_desc: A link provided by the BPP points to a Key Fact Statement (KFS)
+                              document related to a loan. When accessed, the
+                              document is returned in text/html format, with the
+                              loan details organized in a standard HTML table.
+                              This format makes it easy for the buyer's app to
+                              read and reformat the information as needed. For
+                              more details, refer to the \"KFS_LINK format\"
+                              document in the \"feature-ui\" section.
+                          value: https://icicibank.com/loan/kfs-terms
+                        - descriptor:
+                            code: LTV_PERCENT
+                            name: ltv_percent
+                          value: 60 %
+                    - descriptor:
+                        code: PLEDGE_REQUIREMENTS
+                        name: pledge requirements
+                      list:
+                        - descriptor:
+                            code: RTA
+                            name: rta
+                          value: KFIN
+                        - descriptor:
+                            code: AMC_CODE
+                            name: amc code
+                          value: ICICIPRU
+                        - descriptor:
+                            code: SCHEME_CODE
+                            name: scheme_code
+                          value: "44121"
+                        - descriptor:
+                            code: FOLIO_ID
+                            name: folio_id
+                          value: XTR98234
+                        - descriptor:
+                            code: UNITS_REQUIRED
+                            name: units_required
+                          value: "10"
+                    - descriptor:
+                        code: PLEDGE_REQUIREMENTS
+                        name: pledge requirements
+                      list:
+                        - descriptor:
+                            code: RTA
+                            name: rta
+                          value: CAMS
+                        - descriptor:
+                            code: AMC_CODE
+                            name: amc code
+                          value: SBIMF
+                        - descriptor:
+                            code: SCHEME_CODE
+                            name: scheme_code
+                          value: "55221"
+                        - descriptor:
+                            code: FOLIO_ID
+                            name: folio_id
+                          value: LMN33455
+                        - descriptor:
+                            code: UNITS_REQUIRED
+                            name: units_required
+                          value: "20"
+                    - descriptor:
+                        code: PLEDGE_REQUIREMENTS
+                        name: pledge requirements
+                      list:
+                        - descriptor:
+                            code: RTA
+                            name: rta
+                          value: KFIN
+                        - descriptor:
+                            code: AMC_CODE
+                            name: amc code
+                          value: AXISMF
+                        - descriptor:
+                            code: SCHEME_CODE
+                            name: scheme_code
+                          value: "33445"
+                        - descriptor:
+                            code: FOLIO_ID
+                            name: folio_id
+                          value: AXS88213
+                        - descriptor:
+                            code: UNITS_REQUIRED
+                            name: units_required
+                          value: "30"
+              fulfillments:
+                - type: ONLINE
+                  customer:
+                    person:
+                      name: John Doe
+                    contact:
+                      phone: +91-9999999999
+                      email: john.doe@example.com
+                  id: F18
+                  stops:
+                    - id: "1"
+                      type: PERSONAL_INFORMATION_LAMF
+                      instructions:
+                        name: Personal Information
+                        code: COMPLETED
+                        short_desc: Short desc about personal info checklist
+                    - id: "2"
+                      parent_stop_id: "1"
+                      type: SINGLE_REDIRECTION
+                      instructions:
+                        name: Single Redirection
+                        code: COMPLETED
+                        short_desc: Short desc about Single Redirection checklist
+                    - id: "3"
+                      parent_stop_id: "2"
+                      type: KYC
+                      instructions:
+                        name: kyc
+                        code: COMPLETED
+                        short_desc: Short desc about kyc checklist
+                    - id: "4"
+                      parent_stop_id: "3"
+                      type: EMANDATE
+                      instructions:
+                        name: Emandate
+                        code: COMPLETED
+                        short_desc: Short desc about Emandate checklist
+                    - id: "5"
+                      parent_stop_id: "4"
+                      type: LIEN_MARKING
+                      instructions:
+                        name: Lien Marking
+                        code: COMPLETED
+                        short_desc: Short desc about Lien Marking checklist
+                    - id: "6"
+                      parent_stop_id: "5"
+                      type: ESIGN
+                      instructions:
+                        name: esign
+                        code: COMPLETED
+                        short_desc: Short desc about Esign checklist
+                  state:
+                    descriptor:
+                      code: SANCTIONED
+              quote:
+                id: LOAN_LEAD_ID_OR_SIMILAR
+                price:
+                  currency: INR
+                  value: "2600"
+                breakup:
+                  - title: OVERDRAFT_LIMIT
+                    price:
+                      value: "1100000"
+                      currency: INR
+                  - title: CURRENT_UTILIZATION
+                    price:
+                      value: "0"
+                      currency: INR
+                  - title: PROCESSING_FEE
+                    price:
+                      value: "1100"
+                      currency: INR
+                  - title: OTHER_UPFRONT_CHARGES
+                    price:
+                      value: "0"
+                      currency: INR
+                  - title: INSURANCE_CHARGES
+                    price:
+                      value: "500"
+                      currency: INR
+                  - title: OTHER_CHARGES
+                    price:
+                      value: "0"
+                      currency: INR
+                  - title: INTEREST_AMOUNT
+                    price:
+                      value: "1000"
+                      currency: INR
+                  - title: FORECLOSURE_CHARGES
+                    price:
+                      value: "0"
+                      currency: INR
+                ttl: P15D
+              cancellation_terms:
+                - fulfillment_state:
+                    descriptor:
+                      code: SANCTIONED
+                  cancellation_fee:
+                    percentage: 3%
+                - external_ref:
+                    mimetype: text/html
+                    url: https://bpp.credit.becknprotocol.org/tnc.html
+                - fulfillment_state:
+                    descriptor:
+                      code: DISBURSED
+                  cancellation_fee:
+                    percentage: 5%
+              documents:
+                - descriptor:
+                    code: LOAN_AGREEMENT
+                    name: Loan Agreement Document
+                    short_desc: Download your Loan Agreement document here,
+                    long_desc: A Loan Agreement Document is a legal contract outlining terms such as
+                      loan amount, interest rate, repayment schedule, and
+                      collateral, binding a lender and borrower in a formal
+                      financial arrangement.
+                  mime_type: application/pdf
+                  url: https://lender.com/loan/loan-agreement/O1.pdf
               tags:
-              - descriptor:
-                  code: CONTACT_INFO
-                  name: Contact Info
-                list:
-                - descriptor:
-                    code: GRO_NAME
-                    name: Gro name
-                  value: ICICI
-                - descriptor:
-                    code: GRO_EMAIL
-                    name: Gro email
-                  value: lifeline@iciciprulife.com
-                - descriptor:
-                    code: GRO_CONTACT_NUMBER
-                    name: Gro contact number
-                  value: 1860 266 7766
-                - descriptor:
-                    code: CUSTOMER_SUPPORT_LINK
-                    name: Customer support link
-                  value: https://buy.iciciprulife.com/buy/GrievanceRedStep.htm?execution=e1s1
-                - descriptor:
-                    code: CUSTOMER_SUPPORT_CONTACT_NUMBER
-                    name: Customer support contact number
-                  value: 1800 INR 1080
-                - descriptor:
-                    code: CUSTOMER_SUPPORT_EMAIL
-                    name: Customer support email
-                  value: customer.care@icicibank.com
-              - descriptor:
-                  code: LSP_INFO
-                  name: Lsp Info
-                list:
-                - descriptor:
-                    code: LSP_NAME
-                    name: Lsp name
-                  value: ICICI_LSP
-                - descriptor:
-                    code: LSP_EMAIL
-                    name: Lsp email
-                  value: lsp@iciciprulife.com
-                - descriptor:
-                    code: LSP_CONTACT_NUMBER
-                    name: Lsp contact number
-                  value: 1860 266 7766
-                - descriptor:
-                    code: LSP_ADDRESS
-                    name: Lsp Address
-                  value: One Indiabulls centre, Tower 1, 18th Floor Jupiter mill compound 841, Senapati Bapat Marg, Elphinstone Road, Mumbai 400013
-            items:
-            - id: CHILD_ITEM_ID_LAMF_1
-              parent_item_id: ITEM_ID_LAMF_5
-              descriptor:
-                code: LOAN
-                name: LAMF - Single Redirection
-              category_ids:
-              - '101118'
-              - '104127'
-              - '101119'
-              fulfillment_ids:
-              - F18
-              price:
-                currency: INR
-                value: '2792'
-              tags:
-              - descriptor:
-                  code: LOAN_INFO
-                  name: Information
-                list:
-                - descriptor:
-                    code: INTEREST_RATE
-                    name: Margin Call
-                    short_desc: Margin call
-                  value: 12 %
-                - descriptor:
-                    code: TERM
-                    name: Loan Term
-                    short_desc: Loans Duration 5 months
-                  value: P5M
-                - descriptor:
-                    code: INTEREST_RATE_TYPE
-                    name: Interest rate type
-                    short_desc: Fixed Interest type
-                  value: FIXED
-                - descriptor:
-                    code: APPLICATION_FEE
-                    name: Application Fees
-                    short_desc: Application Fees
-                  value: 1000 INR
-                - descriptor:
-                    code: FORECLOSURE_FEE
-                    name: Foreclosure Penalty
-                    short_desc: Loan Foreclosure Penalty
-                  value: 0.5 %
-                - descriptor:
-                    code: INTEREST_RATE_CONVERSION_CHARGE
-                    name: interest rate conversion charges
-                    short_desc: Interest rate conversion charges
-                  value: 1000 INR
-                - descriptor:
-                    code: DELAY_PENALTY_FEE
-                    name: Delayed payments penalty
-                    short_desc: Delayed payments penalty
-                  value: 5 %
-                - descriptor:
-                    code: OTHER_PENALTY_FEE
-                    name: Other Penal Charges
-                    short_desc: Other Penal Charges
-                  value: 1 %
-                - descriptor:
-                    code: ANNUAL_PERCENTAGE_RATE
-                    name: Annual Percentage Rate
-                    short_desc: Effective annualized interest rate in percentage computed on net disbursed amount using IRR approach and reducing balance method
-                  value: 5 %
-                - descriptor:
-                    code: REPAYMENT_FREQUENCY
-                    name: Repayment Frequency
-                    short_desc: Repayment Frequency by borrower
-                  value: P1M
-                - descriptor:
-                    code: RATE_ANNUALISED_PENAL_CHARGES
-                    name: Rate Annualised penal charges
-                  value: 2 %
-                - descriptor:
-                    code: TNC_LINK
-                    name: Terms & Conditions
-                    short_desc: Terms and Conditions
-                  value: https://icicibank.com/loan/tnc.html
-                - descriptor:
-                    code: COOL_OFF_PERIOD
-                    name: cool off period
-                    short_desc: Cooling off/look-up period during which borrower shall not be charged any penalty
-                  value: P30D
-                - descriptor:
-                    code: KFS_LINK
-                    name: Key Facts Statement Link
-                    short_desc: A link provided by the BPP points to a Key Fact Statement (KFS) document related to a loan. When accessed, the document is returned in text/html format, with the loan details organized in a standard HTML table. This format makes it easy for the buyer's app to read and reformat the information as needed. For more details, refer to the \"KFS_LINK format\" document in the \"feature-ui\" section.
-                  value: https://icicibank.com/loan/kfs-terms
-                - descriptor:
-                    code: LTV_PERCENT
-                    name: ltv_percent
-                  value: 60 %
-              - descriptor:
-                  code: PLEDGE_REQUIREMENTS
-                  name: pledge requirements
-                list:
-                - descriptor:
-                    code: RTA
-                    name: rta
-                  value: KFIN
-                - descriptor:
-                    code: AMC_CODE
-                    name: amc code
-                  value: ICICIPRU
-                - descriptor:
-                    code: SCHEME_CODE
-                    name: scheme_code
-                  value: '44121'
-                - descriptor:
-                    code: FOLIO_ID
-                    name: folio_id
-                  value: XTR98234
-                - descriptor:
-                    code: UNITS_REQUIRED
-                    name: units_required
-                  value: '10'
-              - descriptor:
-                  code: PLEDGE_REQUIREMENTS
-                  name: pledge requirements
-                list:
-                - descriptor:
-                    code: RTA
-                    name: rta
-                  value: CAMS
-                - descriptor:
-                    code: AMC_CODE
-                    name: amc code
-                  value: SBIMF
-                - descriptor:
-                    code: SCHEME_CODE
-                    name: scheme_code
-                  value: '55221'
-                - descriptor:
-                    code: FOLIO_ID
-                    name: folio_id
-                  value: LMN33455
-                - descriptor:
-                    code: UNITS_REQUIRED
-                    name: units_required
-                  value: '20'
-              - descriptor:
-                  code: PLEDGE_REQUIREMENTS
-                  name: pledge requirements
-                list:
-                - descriptor:
-                    code: RTA
-                    name: rta
-                  value: KFIN
-                - descriptor:
-                    code: AMC_CODE
-                    name: amc code
-                  value: AXISMF
-                - descriptor:
-                    code: SCHEME_CODE
-                    name: scheme_code
-                  value: '33445'
-                - descriptor:
-                    code: FOLIO_ID
-                    name: folio_id
-                  value: AXS88213
-                - descriptor:
-                    code: UNITS_REQUIRED
-                    name: units_required
-                  value: '30'
-            fulfillments:
-            - type: ONLINE
-              customer:
-                person:
-                  name: John Doe
-                contact:
-                  phone: +91-9999999999
-                  email: john.doe@example.com
-              id: F18
-              stops:
-              - id: '1'
-                type: PERSONAL_INFORMATION_LAMF
-                instructions:
-                  name: Personal Information
-                  code: COMPLETED
-                  short_desc: Short desc about personal info checklist
-              - id: '2'
-                parent_stop_id: '1'
-                type: SINGLE_REDIRECTION
-                instructions:
-                  name: Single Redirection
-                  code: COMPLETED
-                  short_desc: Short desc about Single Redirection checklist
-              - id: '3'
-                parent_stop_id: '2'
-                type: KYC
-                instructions:
-                  name: kyc
-                  code: COMPLETED
-                  short_desc: Short desc about kyc checklist
-              - id: '4'
-                parent_stop_id: '3'
-                type: EMANDATE
-                instructions:
-                  name: Emandate
-                  code: COMPLETED
-                  short_desc: Short desc about Emandate checklist
-              - id: '5'
-                parent_stop_id: '4'
-                type: LIEN_MARKING
-                instructions:
-                  name: Lien Marking
-                  code: COMPLETED
-                  short_desc: Short desc about Lien Marking checklist
-              - id: '6'
-                parent_stop_id: '5'
-                type: ESIGN
-                instructions:
-                  name: esign
-                  code: COMPLETED
-                  short_desc: Short desc about Esign checklist
-              state:
-                descriptor:
-                  code: SANCTIONED
-            quote:
-              id: LOAN_LEAD_ID_OR_SIMILAR
-              price:
-                currency: INR
-                value: '28792'
-              breakup:
-              - title: OVERDRAFT_LIMIT
-                price:
-                  value: '1100000'
-                  currency: INR
-              - title: CURRENT_UTILIZATION
-                price:
-                  value: '25000'
-                  currency: INR
-              - title: PROCESSING_FEE
-                price:
-                  value: '1100'
-                  currency: INR
-              - title: OTHER_UPFRONT_CHARGES
-                price:
-                  value: '0'
-                  currency: INR
-              - title: INSURANCE_CHARGES
-                price:
-                  value: '500'
-                  currency: INR
-              - title: OTHER_CHARGES
-                price:
-                  value: '1192'
-                  currency: INR
-              - title: INTEREST_AMOUNT
-                price:
-                  value: '1000'
-                  currency: INR
-              - title: FORECLOSURE_CHARGES
-                price:
-                  value: '0'
-                  currency: INR
-              ttl: P15D
-            cancellation_terms:
-            - fulfillment_state:
-                descriptor:
-                  code: SANCTIONED
-              cancellation_fee:
-                percentage: 3%
-            - external_ref:
-                mimetype: text/html
-                url: https://bpp.credit.becknprotocol.org/tnc.html
-            - fulfillment_state:
-                descriptor:
-                  code: DISBURSED
-              cancellation_fee:
-                percentage: 5%
-            documents:
-            - descriptor:
-                code: LOAN_AGREEMENT
-                name: Loan Agreement Document
-                short_desc: Download your Loan Agreement document here,
-                long_desc: A Loan Agreement Document is a legal contract outlining terms such as loan amount, interest rate, repayment schedule, and collateral, binding a lender and borrower in a formal financial arrangement.
-              mime_type: application/pdf
-              url: https://lender.com/loan/loan-agreement/O1.pdf
-            status: ACTIVE
-            id: LOAN_LEAD_ID_OR_SIMILAR_ORDER_ID
-            tags:
-            - display: false
-              descriptor:
-                name: BAP Terms of Engagement
-                code: BAP_TERMS
-              list:
-              - descriptor:
-                  code: STATIC_TERMS
-                value: https://bpp.credit.becknprotocol.org/personal-banking/loans/personal-loan
-              - descriptor:
-                  code: OFFLINE_CONTRACT
-                value: 'true'
-            - display: false
-              descriptor:
-                name: BPP Terms of Engagement
-                code: BPP_TERMS
-              list:
-              - descriptor:
-                  code: STATIC_TERMS
-                value: https://bpp.credit.becknprotocol.org/personal-banking/loans/personal-loan
-              - descriptor:
-                  code: OFFLINE_CONTRACT
-                value: 'true'
-            payments:
-            - id: PAYMENT_ID_FORECLOSURE_PAYMENT
-              url: https://pg.icici.com/?amount=28792&ref_id=b5487595-42c3-4e20-bd43-ae21400f60f0
-              type: POST_FULFILLMENT
-              status: NOT-PAID
-              time:
-                label: FORECLOSURE
-                duration: P15D
-              params:
-                amount: '28792'
-                currency: INR
-              tags:
-              - display: false
-                descriptor:
-                  name: Payment Breakup
-                  code: BREAKUP
-                list:
-                - descriptor:
-                    code: PRINCIPAL_AMOUNT
-                    name: Principal
-                    short_desc: Loan Principal
-                  value: 25000 INR
-                - descriptor:
-                    code: INTEREST_AMOUNT
-                    name: Interest
-                    short_desc: Interest Amount
-                  value: 1000 INR
-                - descriptor:
-                    code: FORECLOSURE_CHARGES
-                    name: Interest
-                    short_desc: Interest Amount
-                  value: 0 INR
-                - descriptor:
-                    code: PROCESSING_FEE
-                    name: Processing Fee
-                    short_desc: Short Desc about Processing Fee
-                  value: 1100 INR
-                - descriptor:
-                    code: INSURANCE_CHARGES
-                    name: Insurance Charges
-                    short_desc: Short Desc about Insurance Charges
-                  value: 500 INR
-                - descriptor:
-                    code: OTHER_CHARGES
-                    name: Other Charges
-                    short_desc: Short Desc about other Charges
-                  value: 1192 INR
-            created_at: '2026-06-05T10:24:46.091Z'
-            updated_at: '2026-06-05T10:24:46.091Z'
-      type: request
-      description: The lender returns the foreclosure quote with the payment link and amount breakup.
+                - display: false
+                  descriptor:
+                    name: BPP Terms of Engagement
+                    code: BPP_TERMS
+                  list:
+                    - descriptor:
+                        code: STATIC_TERMS
+                      value: https://bpp.credit.becknprotocol.org/personal-banking/loans/personal-loan
+                    - descriptor:
+                        code: OFFLINE_CONTRACT
+                      value: "true"
+              status: ACTIVE
+              id: LOAN_LEAD_ID_OR_SIMILAR_ORDER_ID
+              created_at: 2026-12-03T06:49:21.009Z
+              updated_at: 2026-12-03T06:49:21.173Z
+              payments:
+                - id: PAYMENT_ID_FORECLOSURE_PAYMENT
+                  url: undefined/forms/ONDC:FIS12:SL/payment_url_form/?transaction_id=c751921f-ca28-4de5-b4e9-192cf3a38e43&session_id=undefined&bap_uri=https%3A%2F%2Fbap.example.com
+                  type: POST_FULFILLMENT
+                  status: NOT-PAID
+                  time:
+                    label: FORECLOSURE
+                    duration: P15D
+                  params:
+                    amount: "2600"
+                    currency: INR
+                  tags:
+                    - display: false
+                      descriptor:
+                        name: Payment Breakup
+                        code: BREAKUP
+                      list:
+                        - descriptor:
+                            code: PRINCIPAL_AMOUNT
+                            name: Principal
+                            short_desc: Loan Principal
+                          value: 0 INR
+                        - descriptor:
+                            code: INTEREST_AMOUNT
+                            name: Interest
+                            short_desc: Interest Amount
+                          value: 1000 INR
+                        - descriptor:
+                            code: FORECLOSURE_CHARGES
+                            name: Interest
+                            short_desc: Interest Amount
+                          value: 0 INR
+                        - descriptor:
+                            code: PROCESSING_FEE
+                            name: Processing Fee
+                            short_desc: Short Desc about Processing Fee
+                          value: 1100 INR
+                        - descriptor:
+                            code: INSURANCE_CHARGES
+                            name: Insurance Charges
+                            short_desc: Short Desc about Insurance Charges
+                          value: 500 INR
+                        - descriptor:
+                            code: OTHER_CHARGES
+                            name: Other Charges
+                            short_desc: Short Desc about other Charges
+                          value: 0 INR
+        type: request
+        description: The lender returns the foreclosure quote with the payment link and
+          amount breakup.
   - api: dynamic_form
     action_id: payment_url_form
     owner: BPP
     responseFor: null
     unsolicited: false
-    description: The borrower opens the payment link returned in the foreclosure quote (payments[0].url) and completes the foreclosure payment by marking the payment status.
+    description: The borrower opens the payment link returned in the foreclosure
+      quote (payments[0].url) and completes the foreclosure payment by marking
+      the payment status.
     mock:
       generate: LyoqCiAqIEdlbmVyYXRlcyB0aGUgbW9jayBwYXlsb2FkIGZvciB0aGUgcGF5bWVudF91cmxfZm9ybSBzdGVwLgogKiBUaGlzIGlzIGEgZHluYW1pY19mb3JtIHN0ZXA6IHRoZSBib3Jyb3dlciBvcGVucyB0aGUgcGF5bWVudCBsaW5rIHJldHVybmVkIGluCiAqIHRoZSBxdW90ZSBvbl91cGRhdGUgKHBheW1lbnRzWzBdLnVybCwgc2F2ZWQgYXMgcGF5bWVudF91cmxfZm9ybSkgYW5kIG1hcmtzCiAqIHRoZSBwYXltZW50IHN0YXR1cy4gVGhlIGZvcm0gY2FycmllcyBubyBwcm90b2NvbCBwYXlsb2FkLgogKgogKiBAcGFyYW0ge09iamVjdH0gZGVmYXVsdFBheWxvYWQgLSBUaGUgYmFzZSBwYXlsb2FkIG9iamVjdC4KICogQHBhcmFtIHtPYmplY3R9IHNlc3Npb25EYXRhIC0gRGF0YSBjb2xsZWN0ZWQgZnJvbSBwcmV2aW91cyB0cmFuc2FjdGlvbiBzdGVwcy4KICoKICogQHJldHVybnMge09iamVjdH0gVGhlIGdlbmVyYXRlZCBwYXlsb2FkIG9iamVjdC4KICovCmFzeW5jIGZ1bmN0aW9uIGdlbmVyYXRlKGRlZmF1bHRQYXlsb2FkLCBzZXNzaW9uRGF0YSkgewogIHJldHVybiBkZWZhdWx0UGF5bG9hZDsKfQo=
       validate: LyoqCiAqIFZhbGlkYXRlcyB0aGUgaW5jb21pbmcgcmVxdWVzdCBwYXlsb2FkIGZvciB0aGUgcGF5bWVudF91cmxfZm9ybSBzdGVwLgogKgogKiBAcGFyYW0ge09iamVjdH0gdGFyZ2V0UGF5bG9hZCAtIFRoZSBpbmNvbWluZyByZXF1ZXN0IHBheWxvYWQgdG8gdmFsaWRhdGUuCiAqIEBwYXJhbSB7T2JqZWN0fSBzZXNzaW9uRGF0YSAtIERhdGEgY29sbGVjdGVkIGZyb20gcHJldmlvdXMgdHJhbnNhY3Rpb24gc3RlcHMuCiAqCiAqIEByZXR1cm5zIHtPYmplY3R9IHsgdmFsaWQ6IGJvb2xlYW4sIGNvZGU6IG51bWJlciwgZGVzY3JpcHRpb246IHN0cmluZyB9CiAqLwpmdW5jdGlvbiB2YWxpZGF0ZSh0YXJnZXRQYXlsb2FkLCBzZXNzaW9uRGF0YSkgewogIHJldHVybiB7IHZhbGlkOiB0cnVlLCBjb2RlOiAyMDAsIGRlc2NyaXB0aW9uOiAiVmFsaWQgcmVxdWVzdCIgfTsKfQo=
@@ -4780,24 +4757,27 @@ steps:
       saveData: {}
       inputs:
         oldInputs:
-        - name: form_submission_id
-          label: Payment Form
-          type: DYNAMIC_FORM
-          payloadField: form_submission_id
-          reference: $.reference_data.payment_url_form
+          - name: form_submission_id
+            label: Payment Form
+            type: DYNAMIC_FORM
+            payloadField: form_submission_id
+            reference: $.reference_data.payment_url_form
       formHtml: PCFET0NUWVBFIGh0bWw+CjxodG1sIGxhbmc9ImVuIj4KCjxoZWFkPgogIDxtZXRhIGNoYXJzZXQ9IlVURi04Ij4KICA8bWV0YSBuYW1lPSJ2aWV3cG9ydCIgY29udGVudD0id2lkdGg9ZGV2aWNlLXdpZHRoLCBpbml0aWFsLXNjYWxlPTEuMCI+CiAgPHRpdGxlPlBheW1lbnQgRm9ybTwvdGl0bGU+CiAgPCEtLSA8c3R5bGU+CiAgICAqIHsgbWFyZ2luOiAwOyBwYWRkaW5nOiAwOyBib3gtc2l6aW5nOiBib3JkZXItYm94OyB9CgogICAgYm9keSB7CiAgICAgIGZvbnQtZmFtaWx5OiBBcmlhbCwgc2Fucy1zZXJpZjsKICAgICAgYmFja2dyb3VuZDogbGluZWFyLWdyYWRpZW50KDEzNWRlZywgIzY2N2VlYSwgIzc2NGJhMik7CiAgICAgIG1pbi1oZWlnaHQ6IDEwMHZoOwogICAgICBkaXNwbGF5OiBmbGV4OwogICAgICBhbGlnbi1pdGVtczogY2VudGVyOwogICAgICBqdXN0aWZ5LWNvbnRlbnQ6IGNlbnRlcjsKICAgICAgcGFkZGluZzogMjBweDsKICAgIH0KCiAgICAuZm9ybS1jb250YWluZXIgewogICAgICBiYWNrZ3JvdW5kOiB3aGl0ZTsKICAgICAgcGFkZGluZzogNDBweDsKICAgICAgYm9yZGVyLXJhZGl1czogMTZweDsKICAgICAgd2lkdGg6IDEwMCU7CiAgICAgIG1heC13aWR0aDogNTAwcHg7CiAgICAgIGJveC1zaGFkb3c6IDAgMTBweCA0MHB4IHJnYmEoMCwwLDAsLjE1KTsKICAgIH0KCiAgICBoMSB7IHRleHQtYWxpZ246IGNlbnRlcjsgbWFyZ2luLWJvdHRvbTogMjVweDsgY29sb3I6ICMyZDM3NDg7IH0KCiAgICBsYWJlbCB7IGRpc3BsYXk6IGJsb2NrOyBmb250LXdlaWdodDogNjAwOyBtYXJnaW4tYm90dG9tOiAxMHB4OyB9CgogICAgLnJlcXVpcmVkLWluZGljYXRvciB7IGNvbG9yOiByZWQ7IH0KCiAgICBzZWxlY3QgewogICAgICB3aWR0aDogMTAwJTsKICAgICAgcGFkZGluZzogMTRweDsKICAgICAgYm9yZGVyOiAycHggc29saWQgI2RkZDsKICAgICAgYm9yZGVyLXJhZGl1czogOHB4OwogICAgICBmb250LXNpemU6IDE2cHg7CiAgICB9CgogICAgLnN1Ym1pdC1idG4gewogICAgICBtYXJnaW4tdG9wOiAyMHB4OwogICAgICB3aWR0aDogMTAwJTsKICAgICAgcGFkZGluZzogMTZweDsKICAgICAgYm9yZGVyOiBub25lOwogICAgICBib3JkZXItcmFkaXVzOiA4cHg7CiAgICAgIGJhY2tncm91bmQ6ICM2NjdlZWE7CiAgICAgIGNvbG9yOiB3aGl0ZTsKICAgICAgZm9udC13ZWlnaHQ6IGJvbGQ7CiAgICAgIGN1cnNvcjogcG9pbnRlcjsKICAgICAgZm9udC1zaXplOiAxNnB4OwogICAgfQoKICAgIC5zdWJtaXQtYnRuOmRpc2FibGVkIHsgb3BhY2l0eTogLjY7IGN1cnNvcjogbm90LWFsbG93ZWQ7IH0KCiAgICAuZXJyb3ItbXNnIHsgZGlzcGxheTogbm9uZTsgY29sb3I6IHJlZDsgZm9udC1zaXplOiAxM3B4OyBtYXJnaW4tdG9wOiA1cHg7IH0KICA8L3N0eWxlPiAtLT4KPC9oZWFkPgoKPGJvZHk+CiAgPGRpdiBjbGFzcz0iZm9ybS1jb250YWluZXIiPgogICAgPGgxPlBheW1lbnQgRm9ybTwvaDE+CgogICAgPGZvcm0KICAgICAgaWQ9InBheW1lbnRfdXJsX2Zvcm0iCiAgICAgIG1ldGhvZD0iUE9TVCIKICAgICAgYWN0aW9uPSI8JT0gYWN0aW9uVXJsICU+IgogICAgPgoKICAgICAgPGxhYmVsPgogICAgICAgIFBheW1lbnQgRm9ybQogICAgICAgIDxzcGFuIGNsYXNzPSJyZXF1aXJlZC1pbmRpY2F0b3IiPio8L3NwYW4+CiAgICAgIDwvbGFiZWw+CgogICAgICA8c2VsZWN0IG5hbWU9ImlkVHlwZSIgaWQ9ImlkVHlwZSIgcmVxdWlyZWQ+CiAgICAgICAgPG9wdGlvbiB2YWx1ZT0iIj4tLSBTZWxlY3QgU3RhdHVzIC0tPC9vcHRpb24+CiAgICAgICAgPG9wdGlvbiB2YWx1ZT0iUEFJRCI+UEFJRDwvb3B0aW9uPgogICAgICAgIDxvcHRpb24gdmFsdWU9Ik5PVC1QQUlEIj5OT1QtUEFJRDwvb3B0aW9uPgogICAgICA8L3NlbGVjdD4KCiAgICAgIDxkaXYgY2xhc3M9ImVycm9yLW1zZyIgaWQ9InNlbGVjdEVycm9yIj5QbGVhc2Ugc2VsZWN0IHN0YXR1czwvZGl2PgoKICAgICAgPGJ1dHRvbiB0eXBlPSJzdWJtaXQiIGNsYXNzPSJzdWJtaXQtYnRuIj5TdWJtaXQ8L2J1dHRvbj4KCjxzY3JpcHQ+CihmdW5jdGlvbiAoKSB7CgogIHZhciBiYXBVcmkgPQogICAgbmV3IFVSTFNlYXJjaFBhcmFtcyh3aW5kb3cubG9jYXRpb24uc2VhcmNoKQogICAgICAuZ2V0KCdiYXBfdXJpJykgfHwgJyc7CiAgdmFyIHRyYW5zYWN0aW9uSWQgPSBuZXcgVVJMU2VhcmNoUGFyYW1zKHdpbmRvdy5sb2NhdGlvbi5zZWFyY2gpLmdldCgndHJhbnNhY3Rpb25faWQnKSB8fCAnJzsgICAgCgogIGZ1bmN0aW9uIHN1Ym1pdEZvcm0oZm9ybSkgewogICAgcmV0dXJuIGZldGNoKGZvcm0uYWN0aW9uLCB7CiAgICAgIG1ldGhvZDogJ1BPU1QnLAogICAgICBoZWFkZXJzOiB7CiAgICAgICAgJ0NvbnRlbnQtVHlwZSc6ICdhcHBsaWNhdGlvbi94LXd3dy1mb3JtLXVybGVuY29kZWQnCiAgICAgIH0sCiAgICAgIGJvZHk6IG5ldyBVUkxTZWFyY2hQYXJhbXMoCiAgICAgICAgbmV3IEZvcm1EYXRhKGZvcm0pCiAgICAgICkudG9TdHJpbmcoKQogICAgfSkKICAgIC50aGVuKGZ1bmN0aW9uIChyZXMpIHsKICAgICAgaWYgKCFyZXMub2spIHsKICAgICAgICB0aHJvdyBuZXcgRXJyb3IoCiAgICAgICAgICAnRm9ybSBzdWJtaXNzaW9uIGZhaWxlZCB3aXRoIEhUVFAgJyArCiAgICAgICAgICByZXMuc3RhdHVzCiAgICAgICAgKTsKICAgICAgfQoKICAgICAgcmV0dXJuIHJlcy50ZXh0KCk7CiAgICB9KTsKICB9CgogIGZ1bmN0aW9uIHNlbmRDYWxsYmFjaygpIHsKCiAgICBpZiAoIWJhcFVyaSkgewogICAgICBjb25zb2xlLndhcm4oCiAgICAgICAgJ2JhcF91cmkgbWlzc2luZy4gU2tpcHBpbmcgY2FsbGJhY2suJwogICAgICApOwogICAgICByZXR1cm4gUHJvbWlzZS5yZXNvbHZlKCk7CiAgICB9CgogICAgIHJldHVybiBmZXRjaChiYXBVcmkucmVwbGFjZSgvXC8rJC8sICcnKSArICcvY2FsbGJhY2s/dHJhbnNhY3Rpb25faWQ9JyArIHRyYW5zYWN0aW9uSWQgKyAnJywgewogICAgbWV0aG9kOiAnR0VUJwogIH0pLnRoZW4oZnVuY3Rpb24gKHJlcykgewogICAgaWYgKCFyZXMub2spIHsKICAgICAgdGhyb3cgbmV3IEVycm9yKCdjYWxsYmFjayBmYWlsZWQgd2l0aCBIVFRQICcgKyByZXMuc3RhdHVzKTsKICAgIH0KICB9KTsKfQoKICBkb2N1bWVudC5hZGRFdmVudExpc3RlbmVyKAogICAgJ0RPTUNvbnRlbnRMb2FkZWQnLAogICAgZnVuY3Rpb24gKCkgewoKICAgICAgdmFyIGZvcm0gPQogICAgICAgIGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKAogICAgICAgICAgJ3BheW1lbnRfdXJsX2Zvcm0nCiAgICAgICAgKTsKCiAgICAgIHZhciBzdWJtaXRCdG4gPQogICAgICAgIGZvcm0ucXVlcnlTZWxlY3RvcigKICAgICAgICAgICdidXR0b25bdHlwZT0ic3VibWl0Il0nCiAgICAgICAgKTsKCiAgICAgIGZvcm0uYWRkRXZlbnRMaXN0ZW5lcigKICAgICAgICAnc3VibWl0JywKICAgICAgICBmdW5jdGlvbiAoZSkgewoKICAgICAgICAgIGUucHJldmVudERlZmF1bHQoKTsKCiAgICAgICAgICBzdWJtaXRCdG4uZGlzYWJsZWQgPSB0cnVlOwogICAgICAgICAgc3VibWl0QnRuLnRleHRDb250ZW50ID0KICAgICAgICAgICAgJ1Byb2Nlc3NpbmcuLi4nOwoKICAgICAgICAgIHZhciBzdWJtaXR0ZWRIdG1sID0gbnVsbDsKCiAgICAgICAgICBzdWJtaXRGb3JtKGZvcm0pCiAgICAgICAgICAgIC50aGVuKGZ1bmN0aW9uIChodG1sKSB7CgogICAgICAgICAgICAgIHN1Ym1pdHRlZEh0bWwgPSBodG1sOwoKICAgICAgICAgICAgICByZXR1cm4gc2VuZENhbGxiYWNrKCk7CiAgICAgICAgICAgIH0pCiAgICAgICAgICAgIC50aGVuKGZ1bmN0aW9uICgpIHsKCiAgICAgICAgICAgICAgZG9jdW1lbnQub3BlbigpOwogICAgICAgICAgICAgIGRvY3VtZW50LndyaXRlKHN1Ym1pdHRlZEh0bWwpOwogICAgICAgICAgICAgIGRvY3VtZW50LmNsb3NlKCk7CiAgICAgICAgICAgIH0pCiAgICAgICAgICAgIC5jYXRjaChmdW5jdGlvbiAoZXJyKSB7CgogICAgICAgICAgICAgIGNvbnNvbGUuZXJyb3IoZXJyKTsKCiAgICAgICAgICAgICAgc3VibWl0QnRuLmRpc2FibGVkID0gZmFsc2U7CiAgICAgICAgICAgICAgc3VibWl0QnRuLnRleHRDb250ZW50ID0KICAgICAgICAgICAgICAgICdTdWJtaXQnOwoKICAgICAgICAgICAgICAvLyBhbGVydChlcnIubWVzc2FnZSk7CiAgICAgICAgICAgIH0pOwogICAgICAgIH0KICAgICAgKTsKICAgIH0KICApOwoKfSkoKTsKPC9zY3JpcHQ+CiAgICA8L2Zvcm0+CiAgPC9kaXY+CjwvYm9keT4KPC9odG1sPg==
     examples:
-    - name: example for dynamic_form
-      payload:
-        idType: PAID
-      type: request
-      description: The borrower opens the payment link returned in the foreclosure quote (payments[0].url) and completes the foreclosure payment by marking the payment status.
+      - name: example for dynamic_form
+        payload:
+          idType: NOT-PAID
+        type: request
+        description: The borrower opens the payment link returned in the foreclosure
+          quote (payments[0].url) and completes the foreclosure payment by
+          marking the payment status.
   - api: on_update
     action_id: on_update_2
     owner: BPP
     responseFor: null
     unsolicited: true
-    description: The lender confirms the foreclosure payment success and completes the order through an unsolicited on_update call.
+    description: The lender confirms the foreclosure payment success and completes
+      the order through an unsolicited on_update call.
     mock:
       generate: LyoqCiAqIEdlbmVyYXRlcyB0aGUgbW9jayBwYXlsb2FkIGZvciB0aGUgdW5zb2xpY2l0ZWQgb25fdXBkYXRlIGNhbGwgY29uZmlybWluZyB0aGUKICogZm9yZWNsb3N1cmUgcGF5bWVudCBzdWNjZXNzLgogKiBUaGUgb3JkZXIgaXMgZWNob2VkIGZyb20gdGhlIGJhc2Ugb3JkZXIgc2F2ZWQgYXQgb25fY29uZmlybV8xCiAqIChvbl9jb25maXJtX29yZGVyKSwgd2l0aCB0aGUgcXVvdGUgYW5kIHBheW1lbnQgcmV0dXJuZWQgaW4gb25fdXBkYXRlXzEKICogKGZvcmVjbG9zdXJlX3F1b3RlLCBmb3JlY2xvc3VyZV9wYXltZW50KS4gTmV3IGF0IHRoaXMgc3RlcDogdGhlIG9yZGVyIGlzCiAqIENPTVBMRVRFRCBhbmQgdGhlIHBheW1lbnQgaXMgbWFya2VkIFBBSUQgd2l0aCBhIHBheW1lbnQgdGltZXN0YW1wIGFuZAogKiB0cmFuc2FjdGlvbl9pZCAodGhlIHBheW1lbnQgbGluayBhbmQgZHVyYXRpb24gYXJlIGRyb3BwZWQpLgogKgogKiBAcGFyYW0ge09iamVjdH0gZGVmYXVsdFBheWxvYWQgLSBUaGUgYmFzZSBwYXlsb2FkIG9iamVjdCB3aXRoIGNvbnRleHQgYWxyZWFkeSBwb3B1bGF0ZWQuCiAqIEBwYXJhbSB7T2JqZWN0fSBzZXNzaW9uRGF0YSAtIERhdGEgY29sbGVjdGVkIGZyb20gcHJldmlvdXMgdHJhbnNhY3Rpb24gc3RlcHMuCiAqCiAqIEByZXR1cm5zIHtPYmplY3R9IFRoZSBnZW5lcmF0ZWQgcGF5bG9hZCBvYmplY3QgdG8gYmUgc2VudCBpbiB0aGUgQVBJIHJlcXVlc3QuCiAqLwphc3luYyBmdW5jdGlvbiBnZW5lcmF0ZShkZWZhdWx0UGF5bG9hZCwgc2Vzc2lvbkRhdGEpIHsKICB0cnkgewogICAgY29uc3Qgb3JkZXIgPSBKU09OLnBhcnNlKEpTT04uc3RyaW5naWZ5KHNlc3Npb25EYXRhLm9uX2NvbmZpcm1fb3JkZXI/LlswXSkpOwogICAgY29uc3QgeyB1cmwsIC4uLnF1b3RlZFBheW1lbnQgfSA9IHNlc3Npb25EYXRhLmZvcmVjbG9zdXJlX3BheW1lbnQ/LlswXTsKICAgIGNvbnN0IHRpbWVzdGFtcCA9IGN1cnJlbnRUaW1lc3RhbXAoKTsKCiAgICBvcmRlci5zdGF0dXMgPSAiQ09NUExFVEVEIjsKICAgIG9yZGVyLnF1b3RlID0gc2Vzc2lvbkRhdGEuZm9yZWNsb3N1cmVfcXVvdGU/LlswXTsKICAgIG9yZGVyLnBheW1lbnRzID0gWwogICAgICB7CiAgICAgICAgLi4ucXVvdGVkUGF5bWVudCwKICAgICAgICBzdGF0dXM6ICJQQUlEIiwKICAgICAgICB0aW1lOiB7IGxhYmVsOiBxdW90ZWRQYXltZW50LnRpbWU/LmxhYmVsLCB0aW1lc3RhbXAgfSwKICAgICAgICBwYXJhbXM6IHsgLi4ucXVvdGVkUGF5bWVudC5wYXJhbXMsIHRyYW5zYWN0aW9uX2lkOiB1dWlkdjQoKSB9CiAgICAgIH0KICAgIF07CiAgICBvcmRlci51cGRhdGVkX2F0ID0gdGltZXN0YW1wOwoKICAgIGRlZmF1bHRQYXlsb2FkLm1lc3NhZ2UgPSB7IG9yZGVyIH07CiAgICByZXR1cm4gZGVmYXVsdFBheWxvYWQ7CiAgfSBjYXRjaCAoZXJyb3IpIHsKICAgIGNvbnNvbGUuZXJyb3IoIkVycm9yIGluIGdlbmVyYXRlKCk6IiwgZXJyb3IpOwogICAgcmV0dXJuIGRlZmF1bHRQYXlsb2FkOwogIH0KfQo=
       validate: ZnVuY3Rpb24gdmFsaWRhdGUodGFyZ2V0UGF5bG9hZCwgc2Vzc2lvbkRhdGEpIHsKCiAgY29uc3QgbWVzc2FnZSA9IHRhcmdldFBheWxvYWQubWVzc2FnZTsKICBpZiAoIW1lc3NhZ2UgfHwgIW1lc3NhZ2Uub3JkZXIpIHsKICAgIHJldHVybiB7IHZhbGlkOiBmYWxzZSwgY29kZTogNDAwLCBkZXNjcmlwdGlvbjogIk1pc3NpbmcgbWVzc2FnZSBvciBvcmRlciBvYmplY3QgaW4gcGF5bG9hZCIgfTsKICB9CgogIGNvbnN0IG9yZGVyID0gbWVzc2FnZS5vcmRlcjsKICBpZiAoIW9yZGVyLnBheW1lbnRzPy5sZW5ndGgpIHsKICAgIHJldHVybiB7IHZhbGlkOiBmYWxzZSwgY29kZTogNDAwLCBkZXNjcmlwdGlvbjogIk1pc3NpbmcgcGF5bWVudHMgaW4gcGF5bG9hZCIgfTsKICB9CiAgaWYgKG9yZGVyLnN0YXR1cyAhPT0gIkNPTVBMRVRFRCIpIHsKICAgIHJldHVybiB7IHZhbGlkOiBmYWxzZSwgY29kZTogNDAwLCBkZXNjcmlwdGlvbjogIk9yZGVyIHN0YXR1cyBzaG91bGQgYmUgQ09NUExFVEVEIGFmdGVyIGZvcmVjbG9zdXJlLCBidXQgZ290ICIgKyBvcmRlci5zdGF0dXMgfTsKICB9CgogIC8vIENyb3NzLXN0ZXAgdmVyaWZpY2F0aW9uIChza2lwcGVkIHdoZW4gdGhlIHBheWxvYWQgYmVsb25ncyB0byBhbm90aGVyIHRyYW5zYWN0aW9uKQogIGNvbnN0IGFjdGl2ZVR4SWQgPSBzZXNzaW9uRGF0YS50cmFuc2FjdGlvbklkPy5bMF07CiAgY29uc3Qgc2tpcENyb3NzU3RlcCA9IEJvb2xlYW4oYWN0aXZlVHhJZCkgJiYgdGFyZ2V0UGF5bG9hZD8uY29udGV4dD8udHJhbnNhY3Rpb25faWQgIT09IGFjdGl2ZVR4SWQ7CgogIGlmICghc2tpcENyb3NzU3RlcCkgewogICAgY29uc3QgZXhwZWN0ZWRPcmRlcklkID0gc2Vzc2lvbkRhdGEub25fY29uZmlybV9vcmRlcklkPy5bMF07CiAgICBpZiAoZXhwZWN0ZWRPcmRlcklkICYmIG9yZGVyLmlkICE9PSBleHBlY3RlZE9yZGVySWQpIHsKICAgICAgcmV0dXJuIHsgdmFsaWQ6IGZhbHNlLCBjb2RlOiA0MDAsIGRlc2NyaXB0aW9uOiAiT3JkZXIgSUQgZG9lcyBub3QgbWF0Y2ggdGhlIG9yZGVyIHJldHVybmVkIGluIG9uX2NvbmZpcm0iIH07CiAgICB9CgogICAgY29uc3QgcXVvdGVkUGF5bWVudCA9IHNlc3Npb25EYXRhLmZvcmVjbG9zdXJlX3BheW1lbnQ/LlswXTsKICAgIGlmIChxdW90ZWRQYXltZW50KSB7CiAgICAgIGNvbnN0IHBheW1lbnQgPSBvcmRlci5wYXltZW50cy5maW5kKHAgPT4gcCAmJiBwLmlkID09PSBxdW90ZWRQYXltZW50LmlkKTsKICAgICAgaWYgKCFwYXltZW50KSB7CiAgICAgICAgcmV0dXJuIHsgdmFsaWQ6IGZhbHNlLCBjb2RlOiA0MDAsIGRlc2NyaXB0aW9uOiAiUGF5bWVudCBJRCBkb2VzIG5vdCBtYXRjaCB0aGUgcGF5bWVudCByZXR1cm5lZCBpbiB0aGUgcXVvdGUiIH07CiAgICAgIH0KICAgICAgaWYgKHBheW1lbnQucGFyYW1zICYmIHF1b3RlZFBheW1lbnQucGFyYW1zICYmIHBheW1lbnQucGFyYW1zLmFtb3VudCAhPT0gcXVvdGVkUGF5bWVudC5wYXJhbXMuYW1vdW50KSB7CiAgICAgICAgcmV0dXJuIHsgdmFsaWQ6IGZhbHNlLCBjb2RlOiA0MDAsIGRlc2NyaXB0aW9uOiAiUGFpZCBhbW91bnQgZG9lcyBub3QgbWF0Y2ggdGhlIHF1b3RlIGFtb3VudCIgfTsKICAgICAgfQogICAgICBpZiAocGF5bWVudC5zdGF0dXMgIT09ICJQQUlEIikgewogICAgICAgIHJldHVybiB7IHZhbGlkOiBmYWxzZSwgY29kZTogNDAwLCBkZXNjcmlwdGlvbjogIkZvcmVjbG9zdXJlIHBheW1lbnQgc3RhdHVzIHNob3VsZCBiZSBQQUlELCBidXQgZ290ICIgKyBwYXltZW50LnN0YXR1cyB9OwogICAgICB9CiAgICB9CiAgfQoKICByZXR1cm4geyB2YWxpZDogdHJ1ZSwgY29kZTogMjAwLCBkZXNjcmlwdGlvbjogIlZhbGlkIHJlcXVlc3QiIH07Cn0K
@@ -4806,7 +4786,7 @@ steps:
         context:
           domain: ONDC:FIS12:SL
           action: on_update
-          timestamp: '2026-06-05T10:24:46.090Z'
+          timestamp: 2026-06-05T10:24:46.090Z
           transaction_id: c751921f-ca28-4de5-b4e9-192cf3a38e43
           message_id: c3fdcefb-dce2-4a41-8db7-b7bf7219743c
           bap_id: bap.example.com
@@ -4819,7 +4799,7 @@ steps:
             country:
               code: IND
             city:
-              code: '*'
+              code: "*"
         message: {}
       saveData:
         transactionId: $.context.transaction_id
@@ -4832,441 +4812,445 @@ steps:
         city_code: $.context.location.city.code
       inputs: {}
     examples:
-    - name: example for on_update
-      payload:
-        context:
-          domain: ONDC:FIS12:SL
-          action: on_update
-          timestamp: '2026-06-05T10:24:46.090Z'
-          transaction_id: c751921f-ca28-4de5-b4e9-192cf3a38e43
-          message_id: c3fdcefb-dce2-4a41-8db7-b7bf7219743c
-          bap_id: bap.example.com
-          bap_uri: https://bap.example.com
-          ttl: PT30S
-          bpp_id: bpp.example.com
-          bpp_uri: https://bpp.example.com
-          version: 2.3.0
-          location:
-            country:
-              code: IND
-            city:
-              code: '*'
-        message:
-          order:
-            provider:
-              id: PROVIDER_ID
-              descriptor:
-                images:
-                - url: https://www.icicibank.com/content/dam/icicibank/india/assets/images/header/logo.png
-                  size_type: sm
-                name: ICICI Bank
-                short_desc: ICICI Bank Ltd
-                long_desc: ICICI Bank Ltd, India.
+      - name: example for on_update
+        payload:
+          context:
+            domain: ONDC:FIS12:SL
+            action: on_update
+            timestamp: 2026-12-03T06:49:25.327Z
+            transaction_id: c751921f-ca28-4de5-b4e9-192cf3a38e43
+            message_id: 2e218d66-a3a8-4911-a569-f5f1ca46bbd2
+            bap_id: bap.example.com
+            bap_uri: https://bap.example.com
+            ttl: PT30S
+            bpp_id: bpp.example.com
+            bpp_uri: https://bpp.example.com
+            version: 2.3.0
+            location:
+              country:
+                code: IND
+              city:
+                code: "*"
+          message:
+            order:
+              provider:
+                id: P1
+                descriptor:
+                  images:
+                    - url: https://www.icicibank.com/content/dam/icicibank/india/assets/images/header/logo.png
+                      size_type: sm
+                  name: ICICI Bank
+                  short_desc: ICICI Bank Ltd
+                  long_desc: ICICI Bank Ltd, India.
+                tags:
+                  - descriptor:
+                      code: CONTACT_INFO
+                      name: Contact Info
+                    list:
+                      - descriptor:
+                          code: GRO_NAME
+                          name: Gro name
+                        value: ICICI
+                      - descriptor:
+                          code: GRO_EMAIL
+                          name: Gro email
+                        value: lifeline@iciciprulife.com
+                      - descriptor:
+                          code: GRO_CONTACT_NUMBER
+                          name: Gro contact number
+                        value: 1860 266 7766
+                      - descriptor:
+                          code: CUSTOMER_SUPPORT_LINK
+                          name: Customer support link
+                        value: https://buy.iciciprulife.com/buy/GrievanceRedStep.htm?execution=e1s1
+                      - descriptor:
+                          code: CUSTOMER_SUPPORT_CONTACT_NUMBER
+                          name: Customer support contact number
+                        value: 1800 INR 1080
+                      - descriptor:
+                          code: CUSTOMER_SUPPORT_EMAIL
+                          name: Customer support email
+                        value: customer.care@icicibank.com
+                  - descriptor:
+                      code: LSP_INFO
+                      name: Lsp Info
+                    list:
+                      - descriptor:
+                          code: LSP_NAME
+                          name: Lsp name
+                        value: ICICI_LSP
+                      - descriptor:
+                          code: LSP_EMAIL
+                          name: Lsp email
+                        value: lsp@iciciprulife.com
+                      - descriptor:
+                          code: LSP_CONTACT_NUMBER
+                          name: Lsp contact number
+                        value: 1860 266 7766
+                      - descriptor:
+                          code: LSP_ADDRESS
+                          name: Lsp Address
+                        value: One Indiabulls centre, Tower 1, 18th Floor Jupiter mill compound 841,
+                          Senapati Bapat Marg, Elphinstone Road, Mumbai 400013
+              items:
+                - id: CHILD_ITEM_ID_LAMF_1
+                  parent_item_id: ITEM_ID_LAMF_5
+                  descriptor:
+                    code: LOAN
+                    name: LAMF - Single Redirection
+                  category_ids:
+                    - "101118"
+                    - "104127"
+                    - "101119"
+                  fulfillment_ids:
+                    - F18
+                  price:
+                    currency: INR
+                    value: "2792"
+                  tags:
+                    - descriptor:
+                        code: LOAN_INFO
+                        name: Information
+                      list:
+                        - descriptor:
+                            code: INTEREST_RATE
+                            name: Margin Call
+                            short_desc: Margin call
+                          value: 12 %
+                        - descriptor:
+                            code: TERM
+                            name: Loan Term
+                            short_desc: Loans Duration 5 months
+                          value: P5M
+                        - descriptor:
+                            code: INTEREST_RATE_TYPE
+                            name: Interest rate type
+                            short_desc: Fixed Interest type
+                          value: FIXED
+                        - descriptor:
+                            code: APPLICATION_FEE
+                            name: Application Fees
+                            short_desc: Application Fees
+                          value: 1000 INR
+                        - descriptor:
+                            code: FORECLOSURE_FEE
+                            name: Foreclosure Penalty
+                            short_desc: Loan Foreclosure Penalty
+                          value: 0.5 %
+                        - descriptor:
+                            code: INTEREST_RATE_CONVERSION_CHARGE
+                            name: interest rate conversion charges
+                            short_desc: Interest rate conversion charges
+                          value: 1000 INR
+                        - descriptor:
+                            code: DELAY_PENALTY_FEE
+                            name: Delayed payments penalty
+                            short_desc: Delayed payments penalty
+                          value: 5 %
+                        - descriptor:
+                            code: OTHER_PENALTY_FEE
+                            name: Other Penal Charges
+                            short_desc: Other Penal Charges
+                          value: 1 %
+                        - descriptor:
+                            code: ANNUAL_PERCENTAGE_RATE
+                            name: Annual Percentage Rate
+                            short_desc: Effective annualized interest rate in percentage computed on net
+                              disbursed amount using IRR approach and reducing
+                              balance method
+                          value: 5 %
+                        - descriptor:
+                            code: REPAYMENT_FREQUENCY
+                            name: Repayment Frequency
+                            short_desc: Repayment Frequency by borrower
+                          value: P1M
+                        - descriptor:
+                            code: RATE_ANNUALISED_PENAL_CHARGES
+                            name: Rate Annualised penal charges
+                          value: 2 %
+                        - descriptor:
+                            code: TNC_LINK
+                            name: Terms & Conditions
+                            short_desc: Terms and Conditions
+                          value: https://icicibank.com/loan/tnc.html
+                        - descriptor:
+                            code: COOL_OFF_PERIOD
+                            name: cool off period
+                            short_desc: Cooling off/look-up period during which borrower shall not be
+                              charged any penalty
+                          value: P30D
+                        - descriptor:
+                            code: KFS_LINK
+                            name: Key Facts Statement Link
+                            short_desc: A link provided by the BPP points to a Key Fact Statement (KFS)
+                              document related to a loan. When accessed, the
+                              document is returned in text/html format, with the
+                              loan details organized in a standard HTML table.
+                              This format makes it easy for the buyer's app to
+                              read and reformat the information as needed. For
+                              more details, refer to the \"KFS_LINK format\"
+                              document in the \"feature-ui\" section.
+                          value: https://icicibank.com/loan/kfs-terms
+                        - descriptor:
+                            code: LTV_PERCENT
+                            name: ltv_percent
+                          value: 60 %
+                    - descriptor:
+                        code: PLEDGE_REQUIREMENTS
+                        name: pledge requirements
+                      list:
+                        - descriptor:
+                            code: RTA
+                            name: rta
+                          value: KFIN
+                        - descriptor:
+                            code: AMC_CODE
+                            name: amc code
+                          value: ICICIPRU
+                        - descriptor:
+                            code: SCHEME_CODE
+                            name: scheme_code
+                          value: "44121"
+                        - descriptor:
+                            code: FOLIO_ID
+                            name: folio_id
+                          value: XTR98234
+                        - descriptor:
+                            code: UNITS_REQUIRED
+                            name: units_required
+                          value: "10"
+                    - descriptor:
+                        code: PLEDGE_REQUIREMENTS
+                        name: pledge requirements
+                      list:
+                        - descriptor:
+                            code: RTA
+                            name: rta
+                          value: CAMS
+                        - descriptor:
+                            code: AMC_CODE
+                            name: amc code
+                          value: SBIMF
+                        - descriptor:
+                            code: SCHEME_CODE
+                            name: scheme_code
+                          value: "55221"
+                        - descriptor:
+                            code: FOLIO_ID
+                            name: folio_id
+                          value: LMN33455
+                        - descriptor:
+                            code: UNITS_REQUIRED
+                            name: units_required
+                          value: "20"
+                    - descriptor:
+                        code: PLEDGE_REQUIREMENTS
+                        name: pledge requirements
+                      list:
+                        - descriptor:
+                            code: RTA
+                            name: rta
+                          value: KFIN
+                        - descriptor:
+                            code: AMC_CODE
+                            name: amc code
+                          value: AXISMF
+                        - descriptor:
+                            code: SCHEME_CODE
+                            name: scheme_code
+                          value: "33445"
+                        - descriptor:
+                            code: FOLIO_ID
+                            name: folio_id
+                          value: AXS88213
+                        - descriptor:
+                            code: UNITS_REQUIRED
+                            name: units_required
+                          value: "30"
+              fulfillments:
+                - type: ONLINE
+                  customer:
+                    person:
+                      name: John Doe
+                    contact:
+                      phone: +91-9999999999
+                      email: john.doe@example.com
+                  id: F18
+                  stops:
+                    - id: "1"
+                      type: PERSONAL_INFORMATION_LAMF
+                      instructions:
+                        name: Personal Information
+                        code: COMPLETED
+                        short_desc: Short desc about personal info checklist
+                    - id: "2"
+                      parent_stop_id: "1"
+                      type: SINGLE_REDIRECTION
+                      instructions:
+                        name: Single Redirection
+                        code: COMPLETED
+                        short_desc: Short desc about Single Redirection checklist
+                    - id: "3"
+                      parent_stop_id: "2"
+                      type: KYC
+                      instructions:
+                        name: kyc
+                        code: COMPLETED
+                        short_desc: Short desc about kyc checklist
+                    - id: "4"
+                      parent_stop_id: "3"
+                      type: EMANDATE
+                      instructions:
+                        name: Emandate
+                        code: COMPLETED
+                        short_desc: Short desc about Emandate checklist
+                    - id: "5"
+                      parent_stop_id: "4"
+                      type: LIEN_MARKING
+                      instructions:
+                        name: Lien Marking
+                        code: COMPLETED
+                        short_desc: Short desc about Lien Marking checklist
+                    - id: "6"
+                      parent_stop_id: "5"
+                      type: ESIGN
+                      instructions:
+                        name: esign
+                        code: COMPLETED
+                        short_desc: Short desc about Esign checklist
+                  state:
+                    descriptor:
+                      code: SANCTIONED
+              quote:
+                id: LOAN_LEAD_ID_OR_SIMILAR
+                price:
+                  currency: INR
+                  value: "2600"
+                breakup:
+                  - title: OVERDRAFT_LIMIT
+                    price:
+                      value: "1100000"
+                      currency: INR
+                  - title: CURRENT_UTILIZATION
+                    price:
+                      value: "0"
+                      currency: INR
+                  - title: PROCESSING_FEE
+                    price:
+                      value: "1100"
+                      currency: INR
+                  - title: OTHER_UPFRONT_CHARGES
+                    price:
+                      value: "0"
+                      currency: INR
+                  - title: INSURANCE_CHARGES
+                    price:
+                      value: "500"
+                      currency: INR
+                  - title: OTHER_CHARGES
+                    price:
+                      value: "0"
+                      currency: INR
+                  - title: INTEREST_AMOUNT
+                    price:
+                      value: "1000"
+                      currency: INR
+                  - title: FORECLOSURE_CHARGES
+                    price:
+                      value: "0"
+                      currency: INR
+                ttl: P15D
+              cancellation_terms:
+                - fulfillment_state:
+                    descriptor:
+                      code: SANCTIONED
+                  cancellation_fee:
+                    percentage: 3%
+                - external_ref:
+                    mimetype: text/html
+                    url: https://bpp.credit.becknprotocol.org/tnc.html
+                - fulfillment_state:
+                    descriptor:
+                      code: DISBURSED
+                  cancellation_fee:
+                    percentage: 5%
+              documents:
+                - descriptor:
+                    code: LOAN_AGREEMENT
+                    name: Loan Agreement Document
+                    short_desc: Download your Loan Agreement document here,
+                    long_desc: A Loan Agreement Document is a legal contract outlining terms such as
+                      loan amount, interest rate, repayment schedule, and
+                      collateral, binding a lender and borrower in a formal
+                      financial arrangement.
+                  mime_type: application/pdf
+                  url: https://lender.com/loan/loan-agreement/O1.pdf
               tags:
-              - descriptor:
-                  code: CONTACT_INFO
-                  name: Contact Info
-                list:
-                - descriptor:
-                    code: GRO_NAME
-                    name: Gro name
-                  value: ICICI
-                - descriptor:
-                    code: GRO_EMAIL
-                    name: Gro email
-                  value: lifeline@iciciprulife.com
-                - descriptor:
-                    code: GRO_CONTACT_NUMBER
-                    name: Gro contact number
-                  value: 1860 266 7766
-                - descriptor:
-                    code: CUSTOMER_SUPPORT_LINK
-                    name: Customer support link
-                  value: https://buy.iciciprulife.com/buy/GrievanceRedStep.htm?execution=e1s1
-                - descriptor:
-                    code: CUSTOMER_SUPPORT_CONTACT_NUMBER
-                    name: Customer support contact number
-                  value: 1800 INR 1080
-                - descriptor:
-                    code: CUSTOMER_SUPPORT_EMAIL
-                    name: Customer support email
-                  value: customer.care@icicibank.com
-              - descriptor:
-                  code: LSP_INFO
-                  name: Lsp Info
-                list:
-                - descriptor:
-                    code: LSP_NAME
-                    name: Lsp name
-                  value: ICICI_LSP
-                - descriptor:
-                    code: LSP_EMAIL
-                    name: Lsp email
-                  value: lsp@iciciprulife.com
-                - descriptor:
-                    code: LSP_CONTACT_NUMBER
-                    name: Lsp contact number
-                  value: 1860 266 7766
-                - descriptor:
-                    code: LSP_ADDRESS
-                    name: Lsp Address
-                  value: One Indiabulls centre, Tower 1, 18th Floor Jupiter mill compound 841, Senapati Bapat Marg, Elphinstone Road, Mumbai 400013
-            items:
-            - id: CHILD_ITEM_ID_LAMF_1
-              parent_item_id: ITEM_ID_LAMF_5
-              descriptor:
-                code: LOAN
-                name: LAMF - Single Redirection
-              category_ids:
-              - '101118'
-              - '104127'
-              - '101119'
-              fulfillment_ids:
-              - F18
-              price:
-                currency: INR
-                value: '2792'
-              tags:
-              - descriptor:
-                  code: LOAN_INFO
-                  name: Information
-                list:
-                - descriptor:
-                    code: INTEREST_RATE
-                    name: Margin Call
-                    short_desc: Margin call
-                  value: 12 %
-                - descriptor:
-                    code: TERM
-                    name: Loan Term
-                    short_desc: Loans Duration 5 months
-                  value: P5M
-                - descriptor:
-                    code: INTEREST_RATE_TYPE
-                    name: Interest rate type
-                    short_desc: Fixed Interest type
-                  value: FIXED
-                - descriptor:
-                    code: APPLICATION_FEE
-                    name: Application Fees
-                    short_desc: Application Fees
-                  value: 1000 INR
-                - descriptor:
-                    code: FORECLOSURE_FEE
-                    name: Foreclosure Penalty
-                    short_desc: Loan Foreclosure Penalty
-                  value: 0.5 %
-                - descriptor:
-                    code: INTEREST_RATE_CONVERSION_CHARGE
-                    name: interest rate conversion charges
-                    short_desc: Interest rate conversion charges
-                  value: 1000 INR
-                - descriptor:
-                    code: DELAY_PENALTY_FEE
-                    name: Delayed payments penalty
-                    short_desc: Delayed payments penalty
-                  value: 5 %
-                - descriptor:
-                    code: OTHER_PENALTY_FEE
-                    name: Other Penal Charges
-                    short_desc: Other Penal Charges
-                  value: 1 %
-                - descriptor:
-                    code: ANNUAL_PERCENTAGE_RATE
-                    name: Annual Percentage Rate
-                    short_desc: Effective annualized interest rate in percentage computed on net disbursed amount using IRR approach and reducing balance method
-                  value: 5 %
-                - descriptor:
-                    code: REPAYMENT_FREQUENCY
-                    name: Repayment Frequency
-                    short_desc: Repayment Frequency by borrower
-                  value: P1M
-                - descriptor:
-                    code: RATE_ANNUALISED_PENAL_CHARGES
-                    name: Rate Annualised penal charges
-                  value: 2 %
-                - descriptor:
-                    code: TNC_LINK
-                    name: Terms & Conditions
-                    short_desc: Terms and Conditions
-                  value: https://icicibank.com/loan/tnc.html
-                - descriptor:
-                    code: COOL_OFF_PERIOD
-                    name: cool off period
-                    short_desc: Cooling off/look-up period during which borrower shall not be charged any penalty
-                  value: P30D
-                - descriptor:
-                    code: KFS_LINK
-                    name: Key Facts Statement Link
-                    short_desc: A link provided by the BPP points to a Key Fact Statement (KFS) document related to a loan. When accessed, the document is returned in text/html format, with the loan details organized in a standard HTML table. This format makes it easy for the buyer's app to read and reformat the information as needed. For more details, refer to the \"KFS_LINK format\" document in the \"feature-ui\" section.
-                  value: https://icicibank.com/loan/kfs-terms
-                - descriptor:
-                    code: LTV_PERCENT
-                    name: ltv_percent
-                  value: 60 %
-              - descriptor:
-                  code: PLEDGE_REQUIREMENTS
-                  name: pledge requirements
-                list:
-                - descriptor:
-                    code: RTA
-                    name: rta
-                  value: KFIN
-                - descriptor:
-                    code: AMC_CODE
-                    name: amc code
-                  value: ICICIPRU
-                - descriptor:
-                    code: SCHEME_CODE
-                    name: scheme_code
-                  value: '44121'
-                - descriptor:
-                    code: FOLIO_ID
-                    name: folio_id
-                  value: XTR98234
-                - descriptor:
-                    code: UNITS_REQUIRED
-                    name: units_required
-                  value: '10'
-              - descriptor:
-                  code: PLEDGE_REQUIREMENTS
-                  name: pledge requirements
-                list:
-                - descriptor:
-                    code: RTA
-                    name: rta
-                  value: CAMS
-                - descriptor:
-                    code: AMC_CODE
-                    name: amc code
-                  value: SBIMF
-                - descriptor:
-                    code: SCHEME_CODE
-                    name: scheme_code
-                  value: '55221'
-                - descriptor:
-                    code: FOLIO_ID
-                    name: folio_id
-                  value: LMN33455
-                - descriptor:
-                    code: UNITS_REQUIRED
-                    name: units_required
-                  value: '20'
-              - descriptor:
-                  code: PLEDGE_REQUIREMENTS
-                  name: pledge requirements
-                list:
-                - descriptor:
-                    code: RTA
-                    name: rta
-                  value: KFIN
-                - descriptor:
-                    code: AMC_CODE
-                    name: amc code
-                  value: AXISMF
-                - descriptor:
-                    code: SCHEME_CODE
-                    name: scheme_code
-                  value: '33445'
-                - descriptor:
-                    code: FOLIO_ID
-                    name: folio_id
-                  value: AXS88213
-                - descriptor:
-                    code: UNITS_REQUIRED
-                    name: units_required
-                  value: '30'
-            fulfillments:
-            - type: ONLINE
-              customer:
-                person:
-                  name: John Doe
-                contact:
-                  phone: +91-9999999999
-                  email: john.doe@example.com
-              id: F18
-              stops:
-              - id: '1'
-                type: PERSONAL_INFORMATION_LAMF
-                instructions:
-                  name: Personal Information
-                  code: COMPLETED
-                  short_desc: Short desc about personal info checklist
-              - id: '2'
-                parent_stop_id: '1'
-                type: SINGLE_REDIRECTION
-                instructions:
-                  name: Single Redirection
-                  code: COMPLETED
-                  short_desc: Short desc about Single Redirection checklist
-              - id: '3'
-                parent_stop_id: '2'
-                type: KYC
-                instructions:
-                  name: kyc
-                  code: COMPLETED
-                  short_desc: Short desc about kyc checklist
-              - id: '4'
-                parent_stop_id: '3'
-                type: EMANDATE
-                instructions:
-                  name: Emandate
-                  code: COMPLETED
-                  short_desc: Short desc about Emandate checklist
-              - id: '5'
-                parent_stop_id: '4'
-                type: LIEN_MARKING
-                instructions:
-                  name: Lien Marking
-                  code: COMPLETED
-                  short_desc: Short desc about Lien Marking checklist
-              - id: '6'
-                parent_stop_id: '5'
-                type: ESIGN
-                instructions:
-                  name: esign
-                  code: COMPLETED
-                  short_desc: Short desc about Esign checklist
-              state:
-                descriptor:
-                  code: SANCTIONED
-            quote:
-              id: LOAN_LEAD_ID_OR_SIMILAR
-              price:
-                currency: INR
-                value: '28792'
-              breakup:
-              - title: OVERDRAFT_LIMIT
-                price:
-                  value: '1100000'
-                  currency: INR
-              - title: CURRENT_UTILIZATION
-                price:
-                  value: '25000'
-                  currency: INR
-              - title: PROCESSING_FEE
-                price:
-                  value: '1100'
-                  currency: INR
-              - title: OTHER_UPFRONT_CHARGES
-                price:
-                  value: '0'
-                  currency: INR
-              - title: INSURANCE_CHARGES
-                price:
-                  value: '500'
-                  currency: INR
-              - title: OTHER_CHARGES
-                price:
-                  value: '1192'
-                  currency: INR
-              - title: INTEREST_AMOUNT
-                price:
-                  value: '1000'
-                  currency: INR
-              - title: FORECLOSURE_CHARGES
-                price:
-                  value: '0'
-                  currency: INR
-              ttl: P15D
-            cancellation_terms:
-            - fulfillment_state:
-                descriptor:
-                  code: SANCTIONED
-              cancellation_fee:
-                percentage: 3%
-            - external_ref:
-                mimetype: text/html
-                url: https://bpp.credit.becknprotocol.org/tnc.html
-            - fulfillment_state:
-                descriptor:
-                  code: DISBURSED
-              cancellation_fee:
-                percentage: 5%
-            documents:
-            - descriptor:
-                code: LOAN_AGREEMENT
-                name: Loan Agreement Document
-                short_desc: Download your Loan Agreement document here,
-                long_desc: A Loan Agreement Document is a legal contract outlining terms such as loan amount, interest rate, repayment schedule, and collateral, binding a lender and borrower in a formal financial arrangement.
-              mime_type: application/pdf
-              url: https://lender.com/loan/loan-agreement/O1.pdf
-            status: COMPLETED
-            id: LOAN_LEAD_ID_OR_SIMILAR_ORDER_ID
-            tags:
-            - display: false
-              descriptor:
-                name: BAP Terms of Engagement
-                code: BAP_TERMS
-              list:
-              - descriptor:
-                  code: STATIC_TERMS
-                value: https://bpp.credit.becknprotocol.org/personal-banking/loans/personal-loan
-              - descriptor:
-                  code: OFFLINE_CONTRACT
-                value: 'true'
-            - display: false
-              descriptor:
-                name: BPP Terms of Engagement
-                code: BPP_TERMS
-              list:
-              - descriptor:
-                  code: STATIC_TERMS
-                value: https://bpp.credit.becknprotocol.org/personal-banking/loans/personal-loan
-              - descriptor:
-                  code: OFFLINE_CONTRACT
-                value: 'true'
-            payments:
-            - id: PAYMENT_ID_FORECLOSURE_PAYMENT
-              type: POST_FULFILLMENT
-              status: PAID
-              time:
-                label: FORECLOSURE
-                timestamp: '2026-06-05T10:24:46.090Z'
-              params:
-                amount: '28792'
-                currency: INR
-                transaction_id: a9044d2f-51dd-417f-8959-055e1f3579f8
-              tags:
-              - display: false
-                descriptor:
-                  name: Payment Breakup
-                  code: BREAKUP
-                list:
-                - descriptor:
-                    code: PRINCIPAL_AMOUNT
-                    name: Principal
-                    short_desc: Loan Principal
-                  value: 25000 INR
-                - descriptor:
-                    code: INTEREST_AMOUNT
-                    name: Interest
-                    short_desc: Interest Amount
-                  value: 1000 INR
-                - descriptor:
-                    code: FORECLOSURE_CHARGES
-                    name: Interest
-                    short_desc: Interest Amount
-                  value: 0 INR
-                - descriptor:
-                    code: PROCESSING_FEE
-                    name: Processing Fee
-                    short_desc: Short Desc about Processing Fee
-                  value: 1100 INR
-                - descriptor:
-                    code: INSURANCE_CHARGES
-                    name: Insurance Charges
-                    short_desc: Short Desc about Insurance Charges
-                  value: 500 INR
-                - descriptor:
-                    code: OTHER_CHARGES
-                    name: Other Charges
-                    short_desc: Short Desc about other Charges
-                  value: 1192 INR
-            created_at: '2026-06-05T10:24:46.091Z'
-            updated_at: '2026-06-05T10:24:46.091Z'
-      type: request
-      description: The lender confirms the foreclosure payment success and completes the order through an unsolicited on_update call.
+                - display: false
+                  descriptor:
+                    name: BPP Terms of Engagement
+                    code: BPP_TERMS
+                  list:
+                    - descriptor:
+                        code: STATIC_TERMS
+                      value: https://bpp.credit.becknprotocol.org/personal-banking/loans/personal-loan
+                    - descriptor:
+                        code: OFFLINE_CONTRACT
+                      value: "true"
+              status: COMPLETED
+              id: LOAN_LEAD_ID_OR_SIMILAR_ORDER_ID
+              created_at: 2026-12-03T06:49:21.009Z
+              updated_at: 2026-12-03T06:49:25.331Z
+              payments:
+                - id: PAYMENT_ID_FORECLOSURE_PAYMENT
+                  type: POST_FULFILLMENT
+                  status: PAID
+                  time:
+                    label: FORECLOSURE
+                    timestamp: 2026-12-03T06:49:25.331Z
+                  params:
+                    amount: "2600"
+                    currency: INR
+                    transaction_id: 1e8958df-f225-43ec-a7ab-c7ee57c0cfe0
+                  tags:
+                    - display: false
+                      descriptor:
+                        name: Payment Breakup
+                        code: BREAKUP
+                      list:
+                        - descriptor:
+                            code: PRINCIPAL_AMOUNT
+                            name: Principal
+                            short_desc: Loan Principal
+                          value: 0 INR
+                        - descriptor:
+                            code: INTEREST_AMOUNT
+                            name: Interest
+                            short_desc: Interest Amount
+                          value: 1000 INR
+                        - descriptor:
+                            code: FORECLOSURE_CHARGES
+                            name: Interest
+                            short_desc: Interest Amount
+                          value: 0 INR
+                        - descriptor:
+                            code: PROCESSING_FEE
+                            name: Processing Fee
+                            short_desc: Short Desc about Processing Fee
+                          value: 1100 INR
+                        - descriptor:
+                            code: INSURANCE_CHARGES
+                            name: Insurance Charges
+                            short_desc: Short Desc about Insurance Charges
+                          value: 500 INR
+                        - descriptor:
+                            code: OTHER_CHARGES
+                            name: Other Charges
+                            short_desc: Short Desc about other Charges
+                          value: 0 INR
+        type: request
+        description: The lender confirms the foreclosure payment success and completes
+          the order through an unsolicited on_update call.
 transaction_history: []
 validationLib: ""
 helperLib: LyoKCUN1c3RvbSBoZWxwZXIgZnVuY3Rpb25zIGF2YWlsYWJsZSBpbiBhbGwgbW9jayBnZW5lcmF0aW9uIGZ1bmN0aW9ucy4KCXRoZXNlIGFyZSBhcHBlbmRlZCBiZWxvdyB0aGUgZ2VuZXJhdGUgZnVuY3Rpb24gZm9yIGVhY2ggc3RlcC4KKi8KCmNvbnN0IGNyZWF0ZUZvcm1VUkwgPSAoZG9tYWluLGZvcm1JZCwgc2Vzc2lvbkRhdGEpID0+IHsKCWNvbnN0IGJhc2VVUkwgPSBzZXNzaW9uRGF0YS5tb2NrQmFzZVVybDsKCWNvbnN0IHRyYW5zYWN0aW9uSWQgPSBzZXNzaW9uRGF0YS50cmFuc2FjdGlvbklkWzBdOwoJY29uc3Qgc2Vzc2lvbklkID0gc2Vzc2lvbkRhdGEuc2Vzc2lvbklkOwoJcmV0dXJuIGAke2Jhc2VVUkx9L2Zvcm1zLyR7ZG9tYWlufS8ke2Zvcm1JZH0vP3RyYW5zYWN0aW9uX2lkPSR7dHJhbnNhY3Rpb25JZH0mc2Vzc2lvbl9pZD0ke3Nlc3Npb25JZH1gOwp9CgovLyBHZW5lcmF0ZXMgYSBVVUlEIHY0CmZ1bmN0aW9uIHV1aWR2NCgpIHsKCXJldHVybiAneHh4eHh4eHgteHh4eC00eHh4LXl4eHgteHh4eHh4eHh4eHh4Jy5yZXBsYWNlKC9beHldL2csIGZ1bmN0aW9uIChjKSB7CgkgIGNvbnN0IHIgPSBNYXRoLnJhbmRvbSgpICogMTYgfCAwOwoJICBjb25zdCB2ID0gYyA9PT0gJ3gnID8gciA6IChyICYgMHgzIHwgMHg4KTsKCSAgcmV0dXJuIHYudG9TdHJpbmcoMTYpOwoJfSk7Cn0KCi8vIEdlbmVyYXRlIGEgNiBkaWdpdCBzdHJpbmcgSUQKZnVuY3Rpb24gZ2VuZXJhdGU2RGlnaXRJZCgpIHsKCXJldHVybiBNYXRoLmZsb29yKDEwMDAwMCArIE1hdGgucmFuZG9tKCkgKiA5MDAwMDApLnRvU3RyaW5nKCk7Cn0KCi8vIFJldHVybnMgdGhlIGN1cnJlbnQgSVNPIHRpbWVzdGFtcApmdW5jdGlvbiBjdXJyZW50VGltZXN0YW1wKCkgewoJcmV0dXJuIG5ldyBEYXRlKCkudG9JU09TdHJpbmcoKTsKfQoKLy8gQ29udmVydHMgSVNPIDg2MDEgZHVyYXRpb24gc3RyaW5nIHRvIHRvdGFsIHNlY29uZHMKY29uc3QgaXNvRHVyVG9TZWMgPSAoZHVyYXRpb24pID0+IHsKICBjb25zdCBkdXJSRSA9IC9QKChkKylZKT8oKGQrKU0pPygoZCspVyk/KChkKylEKT9UPygoZCspSCk/KChkKylNKT8oKGQrKVMpPy87CiAgY29uc3QgcyA9IGR1clJFLmV4ZWMoZHVyYXRpb24pOwogIGlmICghcykgcmV0dXJuIDA7CiAgCiAgcmV0dXJuIChOdW1iZXIocz8uWzJdKSB8fCAwKSAqIDMxNTM2MDAwICsKCShOdW1iZXIocz8uWzRdKSB8fCAwKSAqIDI2MjgyODggKwoJKE51bWJlcihzPy5bNl0pIHx8IDApICogNjA0ODAwICsKCShOdW1iZXIocz8uWzhdKSB8fCAwKSAqIDg2NDAwICsKCShOdW1iZXIocz8uWzEwXSkgfHwgMCkgKiAzNjAwICsKCShOdW1iZXIocz8uWzEyXSkgfHwgMCkgKiA2MCArCgkoTnVtYmVyKHM/LlsxNF0pIHx8IDApOwp9OwoKY29uc3Qgc2V0Q2l0eUZyb21JbnB1dHMgPSAocGF5bG9hZCwgaW5wdXRzKSA9PiB7CglpZiAoIWlucHV0cykgcmV0dXJuICIqIjsKCWxldCB2ZXJzaW9uID0gcGF5bG9hZC5jb250ZXh0LnZlcnNpb24gfHwgcGF5bG9hZC5jb250ZXh0LmNvcmVfdmVyc2lvbiB8fCAiMi4wLjAiOwoJaWYgKHZlcnNpb24uc3RhcnRzV2l0aCgiMSIpKSB7CgkJcGF5bG9hZC5jb250ZXh0LmNpdHkgPSBpbnB1dHMuY2l0eV9jb2RlID8/ICIqIjsKCX0gZWxzZSB7CgkJcGF5bG9hZC5jb250ZXh0LmxvY2F0aW9uLmNpdHkuY29kZSA9IGlucHV0cy5jaXR5X2NvZGUgPz8gIioiOwoJfQp9Cg==

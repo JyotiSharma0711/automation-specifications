@@ -3792,6 +3792,7 @@ steps:
         on_confirm_fulfillment: $.message.order.fulfillments[0]
         on_confirm_quote_price_value: $.message.order.quote.price.value
         on_confirm_orderId: $.message.order.id
+        on_confirm_order: $.message.order
       inputs: {}
     examples:
       - name: example for on_confirm
