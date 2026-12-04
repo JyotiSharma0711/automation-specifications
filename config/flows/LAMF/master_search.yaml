@@ -62,9 +62,9 @@ steps:
           context:
             domain: ONDC:FIS12:SL
             action: search
-            timestamp: 2026-12-03T16:35:33.628Z
+            timestamp: 2026-12-04T09:15:44.875Z
             transaction_id: 4179de3c-7088-4732-9786-e1fdba540b56
-            message_id: 18ef912d-4ec1-4551-9730-5bb8a9bf9f90
+            message_id: 7b6e14a6-1989-4100-933c-ce92c2565604
             bap_id: bap.example.com
             bap_uri: https://bap.example.com
             ttl: PT30S
@@ -394,7 +394,7 @@ steps:
                             type: file
                         resubmit: false
                         multiple_sumbissions: false
-                      required: true                            
+                      required: true
                   - id: ITEM_ID_LAMF_5
                     descriptor:
                       code: LOAN
@@ -609,9 +609,9 @@ steps:
           context:
             domain: ONDC:FIS12:SL
             action: on_search
-            timestamp: 2026-12-03T16:35:33.647Z
+            timestamp: 2026-12-04T09:15:44.898Z
             transaction_id: 4179de3c-7088-4732-9786-e1fdba540b56
-            message_id: 18ef912d-4ec1-4551-9730-5bb8a9bf9f90
+            message_id: 7b6e14a6-1989-4100-933c-ce92c2565604
             bap_id: bap.example.com
             bap_uri: https://bap.example.com
             ttl: PT30S
@@ -827,13 +827,63 @@ steps:
                         code: LOAN
                         name: LAMF - Term Loan with MFC - Single Redirection
                       category_ids:
-                      - '101118'
-                      - '101117'
-                      - '101119'
+                        - "101118"
+                        - "101117"
+                        - "101119"
                       matched: true
+                      recommended: true
                       fulfillment_ids:
-                      - F19
-                      recommended: true               
+                        - F19
+                      xinput:
+                        head:
+                          descriptor:
+                            name: Personal Information
+                            code: PERSONAL_INFORMATION_LAMF
+                          headings:
+                            - PERSONAL_INFORMATION_LAMF
+                        form:
+                          id: F01
+                          mime_type: none
+                          data:
+                            userType:
+                              type: enum
+                            pan:
+                              type: string
+                            fullName:
+                              type: string
+                            constitution:
+                              type: enum
+                            gender:
+                              type: enum
+                            employmentType:
+                              type: enum
+                            dob:
+                              type: string
+                            annualIncome:
+                              type: string
+                            mobileNumber:
+                              type: string
+                            emailId:
+                              type: string
+                            addressL1:
+                              type: string
+                            addressL2:
+                              type: string
+                            pincode:
+                              type: string
+                            city:
+                              type: string
+                            state:
+                              type: string
+                            endUse:
+                              type: enum
+                            bureauConsent:
+                              type: boolean
+                            statementUpload:
+                              type: file
+                          resubmit: false
+                          multiple_sumbissions: false
+                        required: true
                     - id: ITEM_ID_LAMF_5
                       descriptor:
                         code: LOAN
