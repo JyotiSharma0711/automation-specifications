@@ -148,16 +148,16 @@ steps:
         message:
           catalog:
             descriptor:
-              name: ICICI Bank
+              name: Bank 1
             providers:
               - id: PROVIDER_ID
                 descriptor:
                   images:
-                    - url: https://www.icicibank.com/content/dam/icicibank/india/assets/images/header/logo.png
+                    - url: https://placehold.co/300x100?text=Bank+1
                       size_type: sm
-                  name: ICICI Bank
-                  short_desc: ICICI Bank Ltd
-                  long_desc: ICICI Bank Ltd, India.
+                  name: Bank 1
+                  short_desc: Bank 1 Ltd
+                  long_desc: Bank 1 Ltd, India.
                 categories:
                   - id: "100001"
                     descriptor:
@@ -431,11 +431,11 @@ steps:
                       - descriptor:
                           code: GRO_NAME
                           name: Gro name
-                        value: ICICI
+                        value: BANK1
                       - descriptor:
                           code: GRO_EMAIL
                           name: Gro email
-                        value: lifeline@iciciprulife.com
+                        value: lifeline@bank1.example.com
                       - descriptor:
                           code: GRO_CONTACT_NUMBER
                           name: Gro contact number
@@ -443,7 +443,7 @@ steps:
                       - descriptor:
                           code: CUSTOMER_SUPPORT_LINK
                           name: Customer support link
-                        value: https://buy.iciciprulife.com/buy/GrievanceRedStep.htm?execution=e1s1
+                        value: https://bank1.example.com/grievance/redressal?execution=e1s1
                       - descriptor:
                           code: CUSTOMER_SUPPORT_CONTACT_NUMBER
                           name: Customer support contact number
@@ -451,7 +451,7 @@ steps:
                       - descriptor:
                           code: CUSTOMER_SUPPORT_EMAIL
                           name: Customer support email
-                        value: customer.care@icicibank.com
+                        value: customer.care@bank1.example.com
                   - descriptor:
                       code: LSP_INFO
                       name: Lsp Info
@@ -459,11 +459,11 @@ steps:
                       - descriptor:
                           code: LSP_NAME
                           name: Lsp name
-                        value: ICICI_LSP
+                        value: BANK1_LSP
                       - descriptor:
                           code: LSP_EMAIL
                           name: Lsp email
-                        value: lsp@iciciprulife.com
+                        value: lsp@bank1.example.com
                       - descriptor:
                           code: LSP_CONTACT_NUMBER
                           name: Lsp contact number
@@ -526,16 +526,16 @@ steps:
           message:
             catalog:
               descriptor:
-                name: ICICI Bank
+                name: Bank 1
               providers:
                 - id: provider_4d13e852-a854-4372-9caa-725c3ebceb24
                   descriptor:
                     images:
-                      - url: https://www.icicibank.com/content/dam/icicibank/india/assets/images/header/logo.png
+                      - url: https://placehold.co/300x100?text=Bank+1
                         size_type: sm
-                    name: ICICI Bank
-                    short_desc: ICICI Bank Ltd
-                    long_desc: ICICI Bank Ltd, India.
+                    name: Bank 1
+                    short_desc: Bank 1 Ltd
+                    long_desc: Bank 1 Ltd, India.
                   categories:
                     - id: cat_loan_c52a5010-1f07-44ac-9e7f-806b31c87650
                       descriptor:
@@ -809,11 +809,11 @@ steps:
                         - descriptor:
                             code: GRO_NAME
                             name: Gro name
-                          value: ICICI
+                          value: BANK1
                         - descriptor:
                             code: GRO_EMAIL
                             name: Gro email
-                          value: lifeline@iciciprulife.com
+                          value: lifeline@bank1.example.com
                         - descriptor:
                             code: GRO_CONTACT_NUMBER
                             name: Gro contact number
@@ -821,7 +821,7 @@ steps:
                         - descriptor:
                             code: CUSTOMER_SUPPORT_LINK
                             name: Customer support link
-                          value: https://buy.iciciprulife.com/buy/GrievanceRedStep.htm?execution=e1s1
+                          value: https://bank1.example.com/grievance/redressal?execution=e1s1
                         - descriptor:
                             code: CUSTOMER_SUPPORT_CONTACT_NUMBER
                             name: Customer support contact number
@@ -829,7 +829,7 @@ steps:
                         - descriptor:
                             code: CUSTOMER_SUPPORT_EMAIL
                             name: Customer support email
-                          value: customer.care@icicibank.com
+                          value: customer.care@bank1.example.com
                     - descriptor:
                         code: LSP_INFO
                         name: Lsp Info
@@ -837,11 +837,11 @@ steps:
                         - descriptor:
                             code: LSP_NAME
                             name: Lsp name
-                          value: ICICI_LSP
+                          value: BANK1_LSP
                         - descriptor:
                             code: LSP_EMAIL
                             name: Lsp email
-                          value: lsp@iciciprulife.com
+                          value: lsp@bank1.example.com
                         - descriptor:
                             code: LSP_CONTACT_NUMBER
                             name: Lsp contact number
@@ -978,7 +978,7 @@ steps:
     unsolicited: false
     description: "The lender returns the result of the dedupe check as an asynchronous callback to the LSP's endpoint. It echoes the PRE_QUALIFIER item and the DEDUPE fulfillment, and sets the fulfillment's state.descriptor.code to ACCEPTED (the lender will take the application forward for a loan offer) or REJECTED (an application for this borrower already exists with the lender through another LSP). No quote is returned at this stage. A duplicate or ETB (existing-to-bank) match here lets the Lender return pre-approved offers or withhold options entirely -- the LSP should not assume every borrower reaches the same catalogue."
     mock:
-      generate: YXN5bmMgZnVuY3Rpb24gZ2VuZXJhdGUoZGVmYXVsdFBheWxvYWQsIHNlc3Npb25EYXRhKSB7CiAgYXdhaXQgZ2VuZXJhdGVPblNlbGVjdChkZWZhdWx0UGF5bG9hZCwgc2Vzc2lvbkRhdGEpOwogIHJldHVybiBkZWZhdWx0UGF5bG9hZDsKfQoKYXN5bmMgZnVuY3Rpb24gZ2VuZXJhdGVPblNlbGVjdChkZWZhdWx0UGF5bG9hZCwgc2Vzc2lvbkRhdGEpIHsKICBjb25zdCB1c2VyX2lucHV0cyA9IHNlc3Npb25EYXRhPy51c2VyX2lucHV0cyB8fCB7fTsKCiAgLy8gMS4gUmVzb2x2ZSBwcm92aWRlciBmcm9tIHNlc3Npb24gKHNhdmVkIGJ5IG9uX3NlYXJjaCBzYXZlRGF0YSkKICBjb25zdCBzZWxlY3RlZFByb3ZpZGVyID0gc2Vzc2lvbkRhdGE/LnNlbGVjdGVkX3Byb3ZpZGVyPy5bMF07CiAgY29uc3QgcHJvdmlkZXJJZCA9IHNlbGVjdGVkUHJvdmlkZXI/LmlkOwoKICAvLyAyLiBSZXNvbHZlIFBSRV9RVUFMSUZJRVIgaXRlbSBmcm9tIG9uX3NlYXJjaCBpdGVtcyBsaXN0IChoYXMgcmVhbCBVVUlEcykKICBsZXQgc2VsZWN0ZWRJdGVtID0gbnVsbDsKICBpZiAoQXJyYXkuaXNBcnJheShzZXNzaW9uRGF0YT8uaXRlbXMpKSB7CiAgICBzZWxlY3RlZEl0ZW0gPSBzZXNzaW9uRGF0YS5pdGVtcy5maW5kKAogICAgICAoaSkgPT4gaT8uZGVzY3JpcHRvcj8uY29kZSA9PT0gIlBSRV9RVUFMSUZJRVIiCiAgICApOwogIH0KICAvLyBGYWxsYmFjazogdXNlIGl0ZW1bMF0gaWYgUFJFX1FVQUxJRklFUiBub3QgZm91bmQKICBpZiAoIXNlbGVjdGVkSXRlbSkgewogICAgc2VsZWN0ZWRJdGVtID0gc2Vzc2lvbkRhdGE/Lml0ZW0/LlswXTsKICB9CgogIGlmICghcHJvdmlkZXJJZCkgewogICAgdGhyb3cgbmV3IEVycm9yKCJNaXNzaW5nIHNlbGVjdGVkX3Byb3ZpZGVyWzBdLmlkIGluIHNlc3Npb25EYXRhIik7CiAgfQogIGlmICghc2VsZWN0ZWRJdGVtPy5pZCkgewogICAgdGhyb3cgbmV3IEVycm9yKCJNaXNzaW5nIFBSRV9RVUFMSUZJRVIgaXRlbSBpbiBzZXNzaW9uRGF0YS5pdGVtcyIpOwogIH0KCiAgLy8gMy4gQnVpbGQgb25fc2VsZWN0IHJlc3BvbnNlCiAgZGVmYXVsdFBheWxvYWQubWVzc2FnZSA9IHsKICAgIG9yZGVyOiB7CiAgICAgIHByb3ZpZGVyOiB7CiAgICAgICAgaWQ6IHByb3ZpZGVySWQsCiAgICAgICAgZGVzY3JpcHRvcjogewogICAgICAgICAgaW1hZ2VzOiBbCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICB1cmw6ICJodHRwczovL3d3dy5pY2ljaWJhbmsuY29tL2NvbnRlbnQvZGFtL2ljaWNpYmFuay9pbmRpYS9hc3NldHMvaW1hZ2VzL2hlYWRlci9sb2dvLnBuZyIsCiAgICAgICAgICAgICAgc2l6ZV90eXBlOiAic20iCiAgICAgICAgICAgIH0KICAgICAgICAgIF0sCiAgICAgICAgICBuYW1lOiAiSUNJQ0kgQmFuayIsCiAgICAgICAgICBzaG9ydF9kZXNjOiAiSUNJQ0kgQmFuayBMdGQiLAogICAgICAgICAgbG9uZ19kZXNjOiAiSUNJQ0kgQmFuayBMdGQsIEluZGlhLiIKICAgICAgICB9CiAgICAgIH0sCgogICAgICBpdGVtczogWwogICAgICAgIHsKICAgICAgICAgIGlkOiBzZWxlY3RlZEl0ZW0uaWQsCiAgICAgICAgICBkZXNjcmlwdG9yOiB7CiAgICAgICAgICAgIGNvZGU6ICJQUkVfUVVBTElGSUVSIiwKICAgICAgICAgICAgbmFtZTogIlByZSBRdWFsaWZpZXIiCiAgICAgICAgICB9LAogICAgICAgICAgY2F0ZWdvcnlfaWRzOiBzZWxlY3RlZEl0ZW0uY2F0ZWdvcnlfaWRzPy5sZW5ndGgKICAgICAgICAgICAgPyBbLi4uc2VsZWN0ZWRJdGVtLmNhdGVnb3J5X2lkc10KICAgICAgICAgICAgOiBbIjEwNDEzNyJdLAogICAgICAgICAgZnVsZmlsbG1lbnRfaWRzOiBzZWxlY3RlZEl0ZW0uZnVsZmlsbG1lbnRfaWRzPy5sZW5ndGgKICAgICAgICAgICAgPyBbLi4uc2VsZWN0ZWRJdGVtLmZ1bGZpbGxtZW50X2lkc10KICAgICAgICAgICAgOiBbIkY5Il0KICAgICAgICB9CiAgICAgIF0sCgogICAgICBmdWxmaWxsbWVudHM6IFsKICAgICAgICB7CiAgICAgICAgICBpZDogIkYzIiwKICAgICAgICAgIHR5cGU6ICJERURVUEUiLAogICAgICAgICAgY3VzdG9tZXI6IHsKICAgICAgICAgICAgcGVyc29uOiB7CiAgICAgICAgICAgICAgZG9iOiAiMTk5MS0xMS0xN1QwMDowMDowMC4wMDBaIiwKICAgICAgICAgICAgICBjcmVkczogW3sgaWQ6ICJSS1VJUzQ4MTVUIiwgdHlwZTogIlBBTiIgfV0KICAgICAgICAgICAgfSwKICAgICAgICAgICAgY29udGFjdDogewogICAgICAgICAgICAgIHBob25lOiAiKzkxLTk5OTk5OTk5OTkiLAogICAgICAgICAgICAgIGVtYWlsOiAiam9obi5kb2VAZXhhbXBsZS5jb20iCiAgICAgICAgICAgIH0KICAgICAgICAgIH0sCiAgICAgICAgICBzdGF0ZTogewogICAgICAgICAgICBkZXNjcmlwdG9yOiB7CiAgICAgICAgICAgICAgY29kZTogdXNlcl9pbnB1dHM/LnN0YXRlIHx8ICJBQ0NFUFRFRCIKICAgICAgICAgICAgfQogICAgICAgICAgfQogICAgICAgIH0KICAgICAgXQogICAgfQogIH07CgogIHJldHVybiBkZWZhdWx0UGF5bG9hZDsKfQo=
+      generate: YXN5bmMgZnVuY3Rpb24gZ2VuZXJhdGUoZGVmYXVsdFBheWxvYWQsIHNlc3Npb25EYXRhKSB7CiAgYXdhaXQgZ2VuZXJhdGVPblNlbGVjdChkZWZhdWx0UGF5bG9hZCwgc2Vzc2lvbkRhdGEpOwogIHJldHVybiBkZWZhdWx0UGF5bG9hZDsKfQoKYXN5bmMgZnVuY3Rpb24gZ2VuZXJhdGVPblNlbGVjdChkZWZhdWx0UGF5bG9hZCwgc2Vzc2lvbkRhdGEpIHsKICBjb25zdCB1c2VyX2lucHV0cyA9IHNlc3Npb25EYXRhPy51c2VyX2lucHV0cyB8fCB7fTsKCiAgLy8gMS4gUmVzb2x2ZSBwcm92aWRlciBmcm9tIHNlc3Npb24gKHNhdmVkIGJ5IG9uX3NlYXJjaCBzYXZlRGF0YSkKICBjb25zdCBzZWxlY3RlZFByb3ZpZGVyID0gc2Vzc2lvbkRhdGE/LnNlbGVjdGVkX3Byb3ZpZGVyPy5bMF07CiAgY29uc3QgcHJvdmlkZXJJZCA9IHNlbGVjdGVkUHJvdmlkZXI/LmlkOwoKICAvLyAyLiBSZXNvbHZlIFBSRV9RVUFMSUZJRVIgaXRlbSBmcm9tIG9uX3NlYXJjaCBpdGVtcyBsaXN0IChoYXMgcmVhbCBVVUlEcykKICBsZXQgc2VsZWN0ZWRJdGVtID0gbnVsbDsKICBpZiAoQXJyYXkuaXNBcnJheShzZXNzaW9uRGF0YT8uaXRlbXMpKSB7CiAgICBzZWxlY3RlZEl0ZW0gPSBzZXNzaW9uRGF0YS5pdGVtcy5maW5kKAogICAgICAoaSkgPT4gaT8uZGVzY3JpcHRvcj8uY29kZSA9PT0gIlBSRV9RVUFMSUZJRVIiCiAgICApOwogIH0KICAvLyBGYWxsYmFjazogdXNlIGl0ZW1bMF0gaWYgUFJFX1FVQUxJRklFUiBub3QgZm91bmQKICBpZiAoIXNlbGVjdGVkSXRlbSkgewogICAgc2VsZWN0ZWRJdGVtID0gc2Vzc2lvbkRhdGE/Lml0ZW0/LlswXTsKICB9CgogIGlmICghcHJvdmlkZXJJZCkgewogICAgdGhyb3cgbmV3IEVycm9yKCJNaXNzaW5nIHNlbGVjdGVkX3Byb3ZpZGVyWzBdLmlkIGluIHNlc3Npb25EYXRhIik7CiAgfQogIGlmICghc2VsZWN0ZWRJdGVtPy5pZCkgewogICAgdGhyb3cgbmV3IEVycm9yKCJNaXNzaW5nIFBSRV9RVUFMSUZJRVIgaXRlbSBpbiBzZXNzaW9uRGF0YS5pdGVtcyIpOwogIH0KCiAgLy8gMy4gQnVpbGQgb25fc2VsZWN0IHJlc3BvbnNlCiAgZGVmYXVsdFBheWxvYWQubWVzc2FnZSA9IHsKICAgIG9yZGVyOiB7CiAgICAgIHByb3ZpZGVyOiB7CiAgICAgICAgaWQ6IHByb3ZpZGVySWQsCiAgICAgICAgZGVzY3JpcHRvcjogewogICAgICAgICAgaW1hZ2VzOiBbCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICB1cmw6ICJodHRwczovL3BsYWNlaG9sZC5jby8zMDB4MTAwP3RleHQ9QmFuaysxIiwKICAgICAgICAgICAgICBzaXplX3R5cGU6ICJzbSIKICAgICAgICAgICAgfQogICAgICAgICAgXSwKICAgICAgICAgIG5hbWU6ICJCYW5rIDEiLAogICAgICAgICAgc2hvcnRfZGVzYzogIkJhbmsgMSBMdGQiLAogICAgICAgICAgbG9uZ19kZXNjOiAiQmFuayAxIEx0ZCwgSW5kaWEuIgogICAgICAgIH0KICAgICAgfSwKCiAgICAgIGl0ZW1zOiBbCiAgICAgICAgewogICAgICAgICAgaWQ6IHNlbGVjdGVkSXRlbS5pZCwKICAgICAgICAgIGRlc2NyaXB0b3I6IHsKICAgICAgICAgICAgY29kZTogIlBSRV9RVUFMSUZJRVIiLAogICAgICAgICAgICBuYW1lOiAiUHJlIFF1YWxpZmllciIKICAgICAgICAgIH0sCiAgICAgICAgICBjYXRlZ29yeV9pZHM6IHNlbGVjdGVkSXRlbS5jYXRlZ29yeV9pZHM/Lmxlbmd0aAogICAgICAgICAgICA/IFsuLi5zZWxlY3RlZEl0ZW0uY2F0ZWdvcnlfaWRzXQogICAgICAgICAgICA6IFsiMTA0MTM3Il0sCiAgICAgICAgICBmdWxmaWxsbWVudF9pZHM6IHNlbGVjdGVkSXRlbS5mdWxmaWxsbWVudF9pZHM/Lmxlbmd0aAogICAgICAgICAgICA/IFsuLi5zZWxlY3RlZEl0ZW0uZnVsZmlsbG1lbnRfaWRzXQogICAgICAgICAgICA6IFsiRjkiXQogICAgICAgIH0KICAgICAgXSwKCiAgICAgIGZ1bGZpbGxtZW50czogWwogICAgICAgIHsKICAgICAgICAgIGlkOiAiRjMiLAogICAgICAgICAgdHlwZTogIkRFRFVQRSIsCiAgICAgICAgICBjdXN0b21lcjogewogICAgICAgICAgICBwZXJzb246IHsKICAgICAgICAgICAgICBkb2I6ICIxOTkxLTExLTE3VDAwOjAwOjAwLjAwMFoiLAogICAgICAgICAgICAgIGNyZWRzOiBbeyBpZDogIlJLVUlTNDgxNVQiLCB0eXBlOiAiUEFOIiB9XQogICAgICAgICAgICB9LAogICAgICAgICAgICBjb250YWN0OiB7CiAgICAgICAgICAgICAgcGhvbmU6ICIrOTEtOTk5OTk5OTk5OSIsCiAgICAgICAgICAgICAgZW1haWw6ICJqb2huLmRvZUBleGFtcGxlLmNvbSIKICAgICAgICAgICAgfQogICAgICAgICAgfSwKICAgICAgICAgIHN0YXRlOiB7CiAgICAgICAgICAgIGRlc2NyaXB0b3I6IHsKICAgICAgICAgICAgICBjb2RlOiB1c2VyX2lucHV0cz8uc3RhdGUgfHwgIkFDQ0VQVEVEIgogICAgICAgICAgICB9CiAgICAgICAgICB9CiAgICAgICAgfQogICAgICBdCiAgICB9CiAgfTsKCiAgcmV0dXJuIGRlZmF1bHRQYXlsb2FkOwp9Cg==
       validate: ZnVuY3Rpb24gdmFsaWRhdGUodGFyZ2V0UGF5bG9hZCwgc2Vzc2lvbkRhdGEpIHsKICBjb25zdCBjb250ZXh0ID0gdGFyZ2V0UGF5bG9hZD8uY29udGV4dDsKICBjb25zdCBvcmRlciA9IHRhcmdldFBheWxvYWQ/Lm1lc3NhZ2U/Lm9yZGVyOwogIGNvbnN0IGl0ZW0gPSBvcmRlcj8uaXRlbXM/LlswXTsKCiAgY29uc3QgZXhwZWN0ZWRUeElkID0gc2Vzc2lvbkRhdGE/LnRyYW5zYWN0aW9uSWQ/LlswXTsKICBpZiAoZXhwZWN0ZWRUeElkICYmIGNvbnRleHQ/LnRyYW5zYWN0aW9uX2lkICYmIGNvbnRleHQudHJhbnNhY3Rpb25faWQgIT09IGV4cGVjdGVkVHhJZCkgewogICAgcmV0dXJuIHsgdmFsaWQ6IGZhbHNlLCBjb2RlOiA0MDAsIGRlc2NyaXB0aW9uOiAiY29udGV4dC50cmFuc2FjdGlvbl9pZCBkb2VzIG5vdCBtYXRjaCBzZXNzaW9uIHRyYW5zYWN0aW9uSWQiIH07CiAgfQoKICBpZiAoaXRlbT8uZGVzY3JpcHRvcj8uY29kZSAmJiBpdGVtLmRlc2NyaXB0b3IuY29kZSAhPT0gIlBSRV9RVUFMSUZJRVIiKSB7CiAgICByZXR1cm4gewogICAgICB2YWxpZDogZmFsc2UsCiAgICAgIGNvZGU6IDQwMCwKICAgICAgZGVzY3JpcHRpb246IGBtZXNzYWdlLm9yZGVyLml0ZW1zWzBdLmRlc2NyaXB0b3IuY29kZSAiJHtpdGVtLmRlc2NyaXB0b3IuY29kZX0iIGlzIG5vdCBQUkVfUVVBTElGSUVSIC0gdGhpcyBmbG93IHJlcXVpcmVzIHRoZSBQcmUgUXVhbGlmaWVyIC8gREVEVVBFIGl0ZW1gCiAgICB9OwogIH0KCiAgY29uc3QgZnVsZmlsbG1lbnQwID0gb3JkZXI/LmZ1bGZpbGxtZW50cz8uWzBdOwogIGlmIChmdWxmaWxsbWVudDA/LnR5cGUgJiYgZnVsZmlsbG1lbnQwLnR5cGUgIT09ICJERURVUEUiKSB7CiAgICByZXR1cm4gewogICAgICB2YWxpZDogZmFsc2UsCiAgICAgIGNvZGU6IDQwMCwKICAgICAgZGVzY3JpcHRpb246IGBtZXNzYWdlLm9yZGVyLmZ1bGZpbGxtZW50c1swXS50eXBlICIke2Z1bGZpbGxtZW50MC50eXBlfSIgaXMgbm90IERFRFVQRSAtIHRoaXMgZmxvdyByZXF1aXJlcyBhIGRlZHVwZSBjaGVjayBmdWxmaWxsbWVudGAKICAgIH07CiAgfQoKICBjb25zdCBjYXRhbG9nSXRlbXMgPSBBcnJheS5pc0FycmF5KHNlc3Npb25EYXRhPy5pdGVtcykgPyBzZXNzaW9uRGF0YS5pdGVtcyA6IFtdOwogIGNvbnN0IGRlZHVwZUNhdGFsb2dJdGVtID0gY2F0YWxvZ0l0ZW1zLmZpbmQoKGkpID0+IGk/LmRlc2NyaXB0b3I/LmNvZGUgPT09ICJQUkVfUVVBTElGSUVSIik7CiAgY29uc3Qgc2VsZWN0ZWRJdGVtSWQgPSBzZXNzaW9uRGF0YT8uaXRlbT8uWzBdPy5pZDsKICBjb25zdCBleHBlY3RlZEl0ZW0gPSBjYXRhbG9nSXRlbXMuZmluZCgoaSkgPT4gaT8uaWQgPT09IHNlbGVjdGVkSXRlbUlkKSA/PyBkZWR1cGVDYXRhbG9nSXRlbTsKCiAgY29uc3QgbWlzbWF0Y2ggPQogICAgZmllbGRNaXNtYXRjaCgib3JkZXIucHJvdmlkZXIuaWQiLCBvcmRlcj8ucHJvdmlkZXI/LmlkLCBzZXNzaW9uRGF0YT8uc2VsZWN0ZWRfcHJvdmlkZXI/LlswXT8uaWQsICJ0aGUgcHJvdmlkZXIgcmV0dXJuZWQgaW4gb25fc2VhcmNoIikgfHwKICAgIGZpZWxkTWlzbWF0Y2goIm9yZGVyLml0ZW1zWzBdLmlkIiwgaXRlbT8uaWQsIHNlbGVjdGVkSXRlbUlkLCAidGhlIGl0ZW0gc2VsZWN0ZWQgZWFybGllciIpIHx8CiAgICBhcnJheU1pc21hdGNoKCJjYXRlZ29yeV9pZCIsIGl0ZW0/LmNhdGVnb3J5X2lkcywgZXhwZWN0ZWRJdGVtPy5jYXRlZ29yeV9pZHMsICJ0aGUgaXRlbSBzZWxlY3RlZCBlYXJsaWVyIikgfHwKICAgIGFycmF5TWlzbWF0Y2goImZ1bGZpbGxtZW50X2lkIiwgaXRlbT8uZnVsZmlsbG1lbnRfaWRzLCBleHBlY3RlZEl0ZW0/LmZ1bGZpbGxtZW50X2lkcywgInRoZSBpdGVtIHNlbGVjdGVkIGVhcmxpZXIiKTsKCiAgaWYgKG1pc21hdGNoKSB7CiAgICByZXR1cm4geyB2YWxpZDogZmFsc2UsIGNvZGU6IDQwMCwgZGVzY3JpcHRpb246IG1pc21hdGNoIH07CiAgfQoKICByZXR1cm4geyB2YWxpZDogdHJ1ZSwgY29kZTogMjAwLCBkZXNjcmlwdGlvbjogIlZhbGlkIG9uX3NlbGVjdCByZXNwb25zZSIgfTsKfQoKZnVuY3Rpb24gZmllbGRNaXNtYXRjaChsYWJlbCwgYWN0dWFsLCBleHBlY3RlZCwgc291cmNlKSB7CiAgaWYgKGV4cGVjdGVkICYmIGFjdHVhbCAmJiBhY3R1YWwgIT09IGV4cGVjdGVkKSB7CiAgICByZXR1cm4gYCR7bGFiZWx9ICIke2FjdHVhbH0iIGRvZXMgbm90IG1hdGNoICR7c291cmNlfSAoIiR7ZXhwZWN0ZWR9IilgOwogIH0KICByZXR1cm4gbnVsbDsKfQoKZnVuY3Rpb24gYXJyYXlNaXNtYXRjaChsYWJlbCwgYWN0dWFsLCBleHBlY3RlZCwgc291cmNlKSB7CiAgaWYgKEFycmF5LmlzQXJyYXkoYWN0dWFsKSAmJiBBcnJheS5pc0FycmF5KGV4cGVjdGVkKSkgewogICAgY29uc3QgYmFkID0gYWN0dWFsLmZpbmQoKGlkKSA9PiAhZXhwZWN0ZWQuaW5jbHVkZXMoaWQpKTsKICAgIGlmIChiYWQpIHJldHVybiBgJHtsYWJlbH0gIiR7YmFkfSIgZG9lcyBub3QgbWF0Y2ggJHtzb3VyY2V9YDsKICB9CiAgcmV0dXJuIG51bGw7Cn0K
       requirements: LyoqCiAqIENoZWNrcyBpZiB0aGUgcmVxdWlyZW1lbnRzIGZvciBwcm9jZWVkaW5nIHdpdGggdGhlIEFQSSBjYWxsIGFyZSBtZXQuCiAqIAogKiBAcGFyYW0ge09iamVjdH0gc2Vzc2lvbkRhdGEgLSBEYXRhIGNvbGxlY3RlZCBmcm9tIHByZXZpb3VzIHRyYW5zYWN0aW9uIHN0ZXBzLgogKiAKICogQHJldHVybnMge09iamVjdH0geyB2YWxpZDogYm9vbGVhbiwgY29kZTogbnVtYmVyLCBkZXNjcmlwdGlvbjogc3RyaW5nIH0KICovCmZ1bmN0aW9uIG1lZXRzUmVxdWlyZW1lbnRzKHNlc3Npb25EYXRhKSB7CgogIGlmICghc2Vzc2lvbkRhdGE/LnNlbGVjdGVkX3Byb3ZpZGVyPy5bMF0/LmlkKSB7CiAgICByZXR1cm4geyB2YWxpZDogZmFsc2UsIGNvZGU6IDQwMCwgZGVzY3JpcHRpb246ICJNaXNzaW5nIHNlbGVjdGVkX3Byb3ZpZGVyWzBdLmlkIGluIHNlc3Npb25EYXRhIiB9OwogIH0KCiAgaWYgKCFzZXNzaW9uRGF0YT8uaXRlbT8uWzBdPy5pZCkgewogICAgcmV0dXJuIHsgdmFsaWQ6IGZhbHNlLCBjb2RlOiA0MDAsIGRlc2NyaXB0aW9uOiAiTWlzc2luZyBpdGVtWzBdLmlkIGluIHNlc3Npb25EYXRhIiB9OwogIH0KCiAgcmV0dXJuIHsgdmFsaWQ6IHRydWUsIGNvZGU6IDIwMCwgZGVzY3JpcHRpb246ICJSZXF1aXJlbWVudHMgbWV0IiB9Owp9
       defaultPayload:
@@ -1005,11 +1005,11 @@ steps:
               id: PROVIDER_ID
               descriptor:
                 images:
-                  - url: https://www.icicibank.com/content/dam/icicibank/india/assets/images/header/logo.png
+                  - url: https://placehold.co/300x100?text=Bank+1
                     size_type: sm
-                name: ICICI Bank
-                short_desc: ICICI Bank Ltd
-                long_desc: ICICI Bank Ltd, India.
+                name: Bank 1
+                short_desc: Bank 1 Ltd
+                long_desc: Bank 1 Ltd, India.
             items:
               - id: ITEM_ID_PERSONAL_LOAN_3
                 descriptor:
@@ -1099,11 +1099,11 @@ steps:
                 id: PROVIDER_ID
                 descriptor:
                   images:
-                    - url: https://www.icicibank.com/content/dam/icicibank/india/assets/images/header/logo.png
+                    - url: https://placehold.co/300x100?text=Bank+1
                       size_type: sm
-                  name: ICICI Bank
-                  short_desc: ICICI Bank Ltd
-                  long_desc: ICICI Bank Ltd, India.
+                  name: Bank 1
+                  short_desc: Bank 1 Ltd
+                  long_desc: Bank 1 Ltd, India.
               items:
                 - id: personal_loan_7daf9e21-5927-4a63-b20f-223c5f13b976
                   descriptor:
@@ -1239,11 +1239,11 @@ extra_steps:
                 descriptor:
                   images:
                     - url: >-
-                        https://www.icicibank.com/content/dam/icicibank/india/assets/images/header/logo.png
+                        https://placehold.co/300x100?text=Bank+1
                       size_type: sm
-                  name: ICICI Bank
-                  short_desc: ICICI Bank Ltd
-                  long_desc: 'ICICI Bank Ltd, India.'
+                  name: Bank 1
+                  short_desc: Bank 1 Ltd
+                  long_desc: 'Bank 1 Ltd, India.'
                 tags:
                   - descriptor:
                       code: CONTACT_INFO
@@ -1252,11 +1252,11 @@ extra_steps:
                       - descriptor:
                           code: GRO_NAME
                           name: Gro name
-                        value: ICICI
+                        value: BANK1
                       - descriptor:
                           code: GRO_EMAIL
                           name: Gro email
-                        value: lifeline@iciciprulife.com
+                        value: lifeline@bank1.example.com
                       - descriptor:
                           code: GRO_CONTACT_NUMBER
                           name: Gro contact number
@@ -1265,7 +1265,7 @@ extra_steps:
                           code: CUSTOMER_SUPPORT_LINK
                           name: Customer support link
                         value: >-
-                          https://buy.iciciprulife.com/buy/GrievanceRedStep.htm?execution=e1s1
+                          https://bank1.example.com/grievance/redressal?execution=e1s1
                       - descriptor:
                           code: CUSTOMER_SUPPORT_CONTACT_NUMBER
                           name: Customer support contact number
@@ -1273,7 +1273,7 @@ extra_steps:
                       - descriptor:
                           code: CUSTOMER_SUPPORT_EMAIL
                           name: Customer support email
-                        value: customer.care@icicibank.com
+                        value: customer.care@bank1.example.com
                   - descriptor:
                       code: LSP_INFO
                       name: Lsp Info
@@ -1281,11 +1281,11 @@ extra_steps:
                       - descriptor:
                           code: LSP_NAME
                           name: Lsp name
-                        value: ICICI_LSP
+                        value: BANK1_LSP
                       - descriptor:
                           code: LSP_EMAIL
                           name: Lsp email
-                        value: lsp@iciciprulife.com
+                        value: lsp@bank1.example.com
                       - descriptor:
                           code: LSP_CONTACT_NUMBER
                           name: Lsp contact number
@@ -1376,7 +1376,7 @@ extra_steps:
                             code: TNC_LINK
                             name: Terms & Conditions
                             short_desc: Terms and Conditions
-                          value: 'https://icicibank.com/loan/tnc.html'
+                          value: 'https://bank1.example.com/loan/tnc.html'
                         - descriptor:
                             code: COOL_OFF_PERIOD
                             name: cool off period
@@ -1502,11 +1502,11 @@ extra_steps:
                   descriptor:
                     images:
                       - url: >-
-                          https://www.icicibank.com/content/dam/icicibank/india/assets/images/header/logo.png
+                          https://placehold.co/300x100?text=Bank+1
                         size_type: sm
-                    name: ICICI Bank
-                    short_desc: ICICI Bank Ltd
-                    long_desc: 'ICICI Bank Ltd, India.'
+                    name: Bank 1
+                    short_desc: Bank 1 Ltd
+                    long_desc: 'Bank 1 Ltd, India.'
                   tags:
                     - descriptor:
                         code: CONTACT_INFO
@@ -1515,11 +1515,11 @@ extra_steps:
                         - descriptor:
                             code: GRO_NAME
                             name: Gro name
-                          value: ICICI
+                          value: BANK1
                         - descriptor:
                             code: GRO_EMAIL
                             name: Gro email
-                          value: lifeline@iciciprulife.com
+                          value: lifeline@bank1.example.com
                         - descriptor:
                             code: GRO_CONTACT_NUMBER
                             name: Gro contact number
@@ -1528,7 +1528,7 @@ extra_steps:
                             code: CUSTOMER_SUPPORT_LINK
                             name: Customer support link
                           value: >-
-                            https://buy.iciciprulife.com/buy/GrievanceRedStep.htm?execution=e1s1
+                            https://bank1.example.com/grievance/redressal?execution=e1s1
                         - descriptor:
                             code: CUSTOMER_SUPPORT_CONTACT_NUMBER
                             name: Customer support contact number
@@ -1536,7 +1536,7 @@ extra_steps:
                         - descriptor:
                             code: CUSTOMER_SUPPORT_EMAIL
                             name: Customer support email
-                          value: customer.care@icicibank.com
+                          value: customer.care@bank1.example.com
                     - descriptor:
                         code: LSP_INFO
                         name: Lsp Info
@@ -1544,11 +1544,11 @@ extra_steps:
                         - descriptor:
                             code: LSP_NAME
                             name: Lsp name
-                          value: ICICI_LSP
+                          value: BANK1_LSP
                         - descriptor:
                             code: LSP_EMAIL
                             name: Lsp email
-                          value: lsp@iciciprulife.com
+                          value: lsp@bank1.example.com
                         - descriptor:
                             code: LSP_CONTACT_NUMBER
                             name: Lsp contact number
@@ -1639,7 +1639,7 @@ extra_steps:
                               code: TNC_LINK
                               name: Terms & Conditions
                               short_desc: Terms and Conditions
-                            value: 'https://icicibank.com/loan/tnc.html'
+                            value: 'https://bank1.example.com/loan/tnc.html'
                           - descriptor:
                               code: COOL_OFF_PERIOD
                               name: cool off period

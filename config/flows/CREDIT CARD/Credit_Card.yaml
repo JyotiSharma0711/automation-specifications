@@ -15,8 +15,8 @@ transaction_data:
   latest_timestamp: 1970-01-01T00:00:00.000Z
   bap_id: pramaan.ondc.org
   bap_uri: https://pramaan.ondc.org/beta/staging/mock/buyer
-  bpp_id: hdfc-cc.refo.dev
-  bpp_uri: https://hdfc-cc.refo.dev/app/ondc/seller
+  bpp_id: bank2-cc.example.com
+  bpp_uri: https://bank2-cc.example.com/app/ondc/seller
 steps:
   - api: search
     action_id: search
@@ -133,25 +133,25 @@ steps:
           bap_uri: https://pramaan.ondc.org/beta/staging/mock/buyer
           transaction_id: 04b2dc1f-1e96-43e9-8ea6-604bbf489560
           message_id: 89df9a22-04ee-4399-8a7b-0182cd2b66df
-          bpp_id: hdfc-cc.refo.dev
-          bpp_uri: https://hdfc-cc.refo.dev/app/ondc/seller
+          bpp_id: bank2-cc.example.com
+          bpp_uri: https://bank2-cc.example.com/app/ondc/seller
         message:
           catalog:
             descriptor:
-              name: HDFC Bank Limited
+              name: Bank 2 Limited
             providers:
               - id: P1
                 descriptor:
-                  name: HDFC Bank Limited
+                  name: Bank 2 Limited
                   images:
-                    - url: https://url.com/hdfc/hdfc-sm.png
+                    - url: https://url.com/bank2/bank2-sm.png
                       size_type: sm
-                    - url: https://url.com/hdfc/hdfc-md.png
+                    - url: https://url.com/bank2/bank2-md.png
                       size_type: md
-                    - url: https://url.com/hdfc/hdfc-lg.png
+                    - url: https://url.com/bank2/bank2-lg.png
                       size_type: lg
-                  short_desc: HDFC Bank Limited
-                  long_desc: HDFC Bank Limited
+                  short_desc: Bank 2 Limited
+                  long_desc: Bank 2 Limited
                 categories:
                   - id: "10004"
                     descriptor:
@@ -186,14 +186,14 @@ steps:
                   - id: d9eb81e2-96b5-477f-98dc-8518ad60d72e
                     descriptor:
                       code: CARD
-                      name: HDFC Gold Credit Card
+                      name: Bank 2 Gold Credit Card
                       short_desc: Experience the Golden Side Of Life
                       images:
-                        - url: https://url.com/hdfc/cards/hdfc-sm.png
+                        - url: https://url.com/bank2/cards/bank2-sm.png
                           size_type: sm
-                        - url: https://url.com/hdfc/cards/hdfc-md.png
+                        - url: https://url.com/bank2/cards/bank2-md.png
                           size_type: md
-                        - url: https://url.com/hdfc/cards/hdfc-lg.png
+                        - url: https://url.com/bank2/cards/bank2-lg.png
                           size_type: lg
                     category_ids:
                       - "1001"
@@ -232,7 +232,7 @@ steps:
                               code: LIFESTYLE_BENEFITS
                               name: Lifestyle Benefits
                               short_desc: Lifestyle Benefits
-                            value: "Enjoy the exclusive 24/7 Concierge Services on your HDFC Bank Regalia
+                            value: "Enjoy the exclusive 24/7 Concierge Services on your Bank 2 Regalia
                               Gold Credit Card. Simply call us: toll-free on
                               1860 425 1188 (India) / Email ID:
                               regaliagold.support@smartbuyoffers.co"
@@ -245,7 +245,7 @@ steps:
                               code: TNC_LINK
                               name: Terms & Conditions
                               short_desc: Terms and Conditions
-                            value: https://hdfcbank.com/cc/tnc.html
+                            value: https://bank2.example.com/cc/tnc.html
                         display: true
                     matched: true
                     recommended: true
@@ -261,22 +261,22 @@ steps:
                           - PERSONAL_INFORMATION
                       form:
                         id: 0e4b4a09-d1ae-4234-8512-3f1cf31f8bc3
-                        url: https://hdfc-cc.refo.dev/cc/form/0e4b4a09-d1ae-4234-8512-3f1cf31f8bc3
+                        url: https://bank2-cc.example.com/cc/form/0e4b4a09-d1ae-4234-8512-3f1cf31f8bc3
                         mime_type: text/html
                         resubmit: false
                         multiple_sumbissions: false
                       required: true
                   - id: 418693c9-9e49-4ec2-8af9-5255f5d693fa
                     descriptor:
-                      name: IndianOil HDFC Bank Credit Card
+                      name: FuelCo Bank 2 Credit Card
                       code: CARD
                       short_desc: Earn up to 50 Liters of Free fuel annually
                       images:
-                        - url: https://url.com/hdfc/cards/hdfc-sm.png
+                        - url: https://url.com/bank2/cards/bank2-sm.png
                           size_type: sm
-                        - url: https://url.com/hdfc/cards/hdfc-md.png
+                        - url: https://url.com/bank2/cards/bank2-md.png
                           size_type: md
-                        - url: https://url.com/hdfc/cards/hdfc-lg.png
+                        - url: https://url.com/bank2/cards/bank2-lg.png
                           size_type: lg
                     category_ids:
                       - "1002"
@@ -320,7 +320,7 @@ steps:
                               code: LIFESTYLE_BENEFITS
                               name: Lifestyle Benefits
                               short_desc: Lifestyle Benefits
-                            value: "Enjoy the exclusive 24/7 Concierge Services on your HDFC Bank Regalia
+                            value: "Enjoy the exclusive 24/7 Concierge Services on your Bank 2 Regalia
                               Gold Credit Card. Simply call us: toll-free on
                               1860 425 1188 (India) / Email ID:
                               regaliagold.support@smartbuyoffers.co"
@@ -333,7 +333,7 @@ steps:
                               code: TNC_LINK
                               name: Terms & Conditions
                               short_desc: Terms and Conditions
-                            value: https://hdfcbank.com/cc/tnc.html
+                            value: https://bank2.example.com/cc/tnc.html
                         display: true
                     matched: true
                     recommended: true
@@ -349,7 +349,7 @@ steps:
                           - PERSONAL_INFORMATION
                       form:
                         id: 0e4b4a09-d1ae-4234-8512-3f1cf31f8bc3
-                        url: https://hdfc-cc.refo.dev/cc/form/0e4b4a09-d1ae-4234-8512-3f1cf31f8bc3
+                        url: https://bank2-cc.example.com/cc/form/0e4b4a09-d1ae-4234-8512-3f1cf31f8bc3
                         mime_type: text/html
                         resubmit: false
                         multiple_sumbissions: false
@@ -366,7 +366,7 @@ steps:
                       - descriptor:
                           code: GRO_EMAIL
                           name: Gro email
-                        value: support@hdfcbank.com
+                        value: support@bank2.example.com
                       - descriptor:
                           code: GRO_CONTACT_NUMBER
                           name: Gro contact number
@@ -382,7 +382,7 @@ steps:
                       - descriptor:
                           code: CUSTOMER_SUPPORT_LINK
                           name: Customer support link
-                        value: https://www.hdfcbank.com/personal/need-help/contact-us
+                        value: https://www.bank2.example.com/personal/need-help/contact-us
                       - descriptor:
                           code: CUSTOMER_SUPPORT_CONTACT_NUMBER
                           name: Customer support contact number
@@ -398,11 +398,11 @@ steps:
                       - descriptor:
                           code: LSP_NAME
                           name: Lsp name
-                        value: HDFC BANK LIMITED
+                        value: BANK 2 LIMITED
                       - descriptor:
                           code: LSP_EMAIL
                           name: Lsp email
-                        value: support@hdfcbank.com
+                        value: support@bank2.example.com
                       - descriptor:
                           code: LSP_CONTACT_NUMBER
                           name: Lsp contact number
@@ -449,8 +449,8 @@ steps:
             bap_id: pramaan.ondc.org
             bap_uri: https://pramaan.ondc.org/beta/staging/mock/buyer
             ttl: PT30S
-            bpp_id: hdfc-cc.refo.dev
-            bpp_uri: https://hdfc-cc.refo.dev/app/ondc/seller
+            bpp_id: bank2-cc.example.com
+            bpp_uri: https://bank2-cc.example.com/app/ondc/seller
             version: 2.0.3
             location:
               country:
@@ -460,20 +460,20 @@ steps:
           message:
             catalog:
               descriptor:
-                name: HDFC Bank Limited
+                name: Bank 2 Limited
               providers:
                 - id: P1
                   descriptor:
-                    name: HDFC Bank Limited
+                    name: Bank 2 Limited
                     images:
-                      - url: https://url.com/hdfc/hdfc-sm.png
+                      - url: https://url.com/bank2/bank2-sm.png
                         size_type: sm
-                      - url: https://url.com/hdfc/hdfc-md.png
+                      - url: https://url.com/bank2/bank2-md.png
                         size_type: md
-                      - url: https://url.com/hdfc/hdfc-lg.png
+                      - url: https://url.com/bank2/bank2-lg.png
                         size_type: lg
-                    short_desc: HDFC Bank Limited
-                    long_desc: HDFC Bank Limited
+                    short_desc: Bank 2 Limited
+                    long_desc: Bank 2 Limited
                   categories:
                     - id: "10004"
                       descriptor:
@@ -508,14 +508,14 @@ steps:
                     - id: d9eb81e2-96b5-477f-98dc-8518ad60d72e
                       descriptor:
                         code: CARD
-                        name: HDFC Gold Credit Card
+                        name: Bank 2 Gold Credit Card
                         short_desc: Experience the Golden Side Of Life
                         images:
-                          - url: https://url.com/hdfc/cards/hdfc-sm.png
+                          - url: https://url.com/bank2/cards/bank2-sm.png
                             size_type: sm
-                          - url: https://url.com/hdfc/cards/hdfc-md.png
+                          - url: https://url.com/bank2/cards/bank2-md.png
                             size_type: md
-                          - url: https://url.com/hdfc/cards/hdfc-lg.png
+                          - url: https://url.com/bank2/cards/bank2-lg.png
                             size_type: lg
                       category_ids:
                         - "1001"
@@ -554,7 +554,7 @@ steps:
                                 code: LIFESTYLE_BENEFITS
                                 name: Lifestyle Benefits
                                 short_desc: Lifestyle Benefits
-                              value: "Enjoy the exclusive 24/7 Concierge Services on your HDFC Bank Regalia
+                              value: "Enjoy the exclusive 24/7 Concierge Services on your Bank 2 Regalia
                                 Gold Credit Card. Simply call us: toll-free on
                                 1860 425 1188 (India) / Email ID:
                                 regaliagold.support@smartbuyoffers.co"
@@ -567,7 +567,7 @@ steps:
                                 code: TNC_LINK
                                 name: Terms & Conditions
                                 short_desc: Terms and Conditions
-                              value: https://hdfcbank.com/cc/tnc.html
+                              value: https://bank2.example.com/cc/tnc.html
                           display: true
                       matched: true
                       recommended: true
@@ -590,15 +590,15 @@ steps:
                         required: true
                     - id: 418693c9-9e49-4ec2-8af9-5255f5d693fa
                       descriptor:
-                        name: IndianOil HDFC Bank Credit Card
+                        name: FuelCo Bank 2 Credit Card
                         code: CARD
                         short_desc: Earn up to 50 Liters of Free fuel annually
                         images:
-                          - url: https://url.com/hdfc/cards/hdfc-sm.png
+                          - url: https://url.com/bank2/cards/bank2-sm.png
                             size_type: sm
-                          - url: https://url.com/hdfc/cards/hdfc-md.png
+                          - url: https://url.com/bank2/cards/bank2-md.png
                             size_type: md
-                          - url: https://url.com/hdfc/cards/hdfc-lg.png
+                          - url: https://url.com/bank2/cards/bank2-lg.png
                             size_type: lg
                       category_ids:
                         - "1002"
@@ -642,7 +642,7 @@ steps:
                                 code: LIFESTYLE_BENEFITS
                                 name: Lifestyle Benefits
                                 short_desc: Lifestyle Benefits
-                              value: "Enjoy the exclusive 24/7 Concierge Services on your HDFC Bank Regalia
+                              value: "Enjoy the exclusive 24/7 Concierge Services on your Bank 2 Regalia
                                 Gold Credit Card. Simply call us: toll-free on
                                 1860 425 1188 (India) / Email ID:
                                 regaliagold.support@smartbuyoffers.co"
@@ -655,7 +655,7 @@ steps:
                                 code: TNC_LINK
                                 name: Terms & Conditions
                                 short_desc: Terms and Conditions
-                              value: https://hdfcbank.com/cc/tnc.html
+                              value: https://bank2.example.com/cc/tnc.html
                           display: true
                       matched: true
                       recommended: true
@@ -688,7 +688,7 @@ steps:
                         - descriptor:
                             code: GRO_EMAIL
                             name: Gro email
-                          value: support@hdfcbank.com
+                          value: support@bank2.example.com
                         - descriptor:
                             code: GRO_CONTACT_NUMBER
                             name: Gro contact number
@@ -704,7 +704,7 @@ steps:
                         - descriptor:
                             code: CUSTOMER_SUPPORT_LINK
                             name: Customer support link
-                          value: https://www.hdfcbank.com/personal/need-help/contact-us
+                          value: https://www.bank2.example.com/personal/need-help/contact-us
                         - descriptor:
                             code: CUSTOMER_SUPPORT_CONTACT_NUMBER
                             name: Customer support contact number
@@ -720,11 +720,11 @@ steps:
                         - descriptor:
                             code: LSP_NAME
                             name: Lsp name
-                          value: HDFC BANK LIMITED
+                          value: BANK 2 LIMITED
                         - descriptor:
                             code: LSP_EMAIL
                             name: Lsp email
-                          value: support@hdfcbank.com
+                          value: support@bank2.example.com
                         - descriptor:
                             code: LSP_CONTACT_NUMBER
                             name: Lsp contact number
@@ -824,8 +824,8 @@ steps:
           bap_uri: https://pramaan.ondc.org/beta/staging/mock/buyer
           transaction_id: 04b2dc1f-1e96-43e9-8ea6-604bbf489560
           message_id: 67849eb5-b6eb-4065-b096-094cdfc03590
-          bpp_id: hdfc-cc.refo.dev
-          bpp_uri: https://hdfc-cc.refo.dev/app/ondc/seller
+          bpp_id: bank2-cc.example.com
+          bpp_uri: https://bank2-cc.example.com/app/ondc/seller
         message: {}
       saveData:
         transactionId: $.context.transaction_id
@@ -885,8 +885,8 @@ steps:
             bap_id: pramaan.ondc.org
             bap_uri: https://pramaan.ondc.org/beta/staging/mock/buyer
             ttl: PT30S
-            bpp_id: hdfc-cc.refo.dev
-            bpp_uri: https://hdfc-cc.refo.dev/app/ondc/seller
+            bpp_id: bank2-cc.example.com
+            bpp_uri: https://bank2-cc.example.com/app/ondc/seller
             version: 2.0.3
             location:
               country:
@@ -933,8 +933,8 @@ steps:
           bap_uri: https://pramaan.ondc.org/beta/staging/mock/buyer
           transaction_id: 04b2dc1f-1e96-43e9-8ea6-604bbf489560
           message_id: 67849eb5-b6eb-4065-b096-094cdfc03590
-          bpp_id: hdfc-cc.refo.dev
-          bpp_uri: https://hdfc-cc.refo.dev/app/ondc/seller
+          bpp_id: bank2-cc.example.com
+          bpp_uri: https://bank2-cc.example.com/app/ondc/seller
         message: {}
       saveData:
         transactionId: $.context.transaction_id
@@ -960,8 +960,8 @@ steps:
             bap_id: pramaan.ondc.org
             bap_uri: https://pramaan.ondc.org/beta/staging/mock/buyer
             ttl: PT30S
-            bpp_id: hdfc-cc.refo.dev
-            bpp_uri: https://hdfc-cc.refo.dev/app/ondc/seller
+            bpp_id: bank2-cc.example.com
+            bpp_uri: https://bank2-cc.example.com/app/ondc/seller
             version: 2.0.3
             location:
               country:
@@ -973,16 +973,16 @@ steps:
               provider:
                 id: P1
                 descriptor:
-                  name: HDFC Bank Limited
+                  name: Bank 2 Limited
                   images:
-                    - url: https://url.com/hdfc/hdfc-sm.png
+                    - url: https://url.com/bank2/bank2-sm.png
                       size_type: sm
-                    - url: https://url.com/hdfc/hdfc-md.png
+                    - url: https://url.com/bank2/bank2-md.png
                       size_type: md
-                    - url: https://url.com/hdfc/hdfc-lg.png
+                    - url: https://url.com/bank2/bank2-lg.png
                       size_type: lg
-                  short_desc: HDFC Bank Limited
-                  long_desc: HDFC Bank Limited
+                  short_desc: Bank 2 Limited
+                  long_desc: Bank 2 Limited
                 tags:
                   - descriptor:
                       code: CONTACT_INFO
@@ -995,7 +995,7 @@ steps:
                       - descriptor:
                           code: GRO_EMAIL
                           name: Gro email
-                        value: support@hdfcbank.com
+                        value: support@bank2.example.com
                       - descriptor:
                           code: GRO_CONTACT_NUMBER
                           name: Gro contact number
@@ -1011,7 +1011,7 @@ steps:
                       - descriptor:
                           code: CUSTOMER_SUPPORT_LINK
                           name: Customer support link
-                        value: https://www.hdfcbank.com/personal/need-help/contact-us
+                        value: https://www.bank2.example.com/personal/need-help/contact-us
                       - descriptor:
                           code: CUSTOMER_SUPPORT_CONTACT_NUMBER
                           name: Customer support contact number
@@ -1027,11 +1027,11 @@ steps:
                       - descriptor:
                           code: LSP_NAME
                           name: Lsp name
-                        value: HDFC BANK LIMITED
+                        value: BANK 2 LIMITED
                       - descriptor:
                           code: LSP_EMAIL
                           name: Lsp email
-                        value: support@hdfcbank.com
+                        value: support@bank2.example.com
                       - descriptor:
                           code: LSP_CONTACT_NUMBER
                           name: Lsp contact number
@@ -1044,14 +1044,14 @@ steps:
                 - id: d9eb81e2-96b5-477f-98dc-8518ad60d72e
                   descriptor:
                     code: CARD
-                    name: HDFC Gold Credit Card
+                    name: Bank 2 Gold Credit Card
                     short_desc: Experience the Golden Side Of Life
                     images:
-                      - url: https://url.com/hdfc/cards/hdfc-sm.png
+                      - url: https://url.com/bank2/cards/bank2-sm.png
                         size_type: sm
-                      - url: https://url.com/hdfc/cards/hdfc-md.png
+                      - url: https://url.com/bank2/cards/bank2-md.png
                         size_type: md
-                      - url: https://url.com/hdfc/cards/hdfc-lg.png
+                      - url: https://url.com/bank2/cards/bank2-lg.png
                         size_type: lg
                   tags:
                     - descriptor:
@@ -1088,7 +1088,7 @@ steps:
                             code: LIFESTYLE_BENEFITS
                             name: Lifestyle Benefits
                             short_desc: Lifestyle Benefits
-                          value: "Enjoy the exclusive 24/7 Concierge Services on your HDFC Bank Regalia
+                          value: "Enjoy the exclusive 24/7 Concierge Services on your Bank 2 Regalia
                             Gold Credit Card. Simply call us: toll-free on 1860
                             425 1188 (India) / Email ID:
                             regaliagold.support@smartbuyoffers.co"
@@ -1101,7 +1101,7 @@ steps:
                             code: TNC_LINK
                             name: Terms & Conditions
                             short_desc: Terms and Conditions
-                          value: https://hdfcbank.com/cc/tnc.html
+                          value: https://bank2.example.com/cc/tnc.html
                       display: true
                   matched: true
                   recommended: true
@@ -1178,8 +1178,8 @@ steps:
           bap_uri: https://pramaan.ondc.org/beta/staging/mock/buyer
           transaction_id: 04b2dc1f-1e96-43e9-8ea6-604bbf489560
           message_id: 67849eb5-b6eb-4065-b096-094cdfc03590
-          bpp_id: hdfc-cc.refo.dev
-          bpp_uri: https://hdfc-cc.refo.dev/app/ondc/seller
+          bpp_id: bank2-cc.example.com
+          bpp_uri: https://bank2-cc.example.com/app/ondc/seller
         message: {}
       saveData:
         transactionId: $.context.transaction_id
@@ -1202,8 +1202,8 @@ steps:
             bap_id: pramaan.ondc.org
             bap_uri: https://pramaan.ondc.org/beta/staging/mock/buyer
             ttl: PT30S
-            bpp_id: hdfc-cc.refo.dev
-            bpp_uri: https://hdfc-cc.refo.dev/app/ondc/seller
+            bpp_id: bank2-cc.example.com
+            bpp_uri: https://bank2-cc.example.com/app/ondc/seller
             version: 2.0.3
             location:
               country:
@@ -1215,16 +1215,16 @@ steps:
               provider:
                 id: P1
                 descriptor:
-                  name: HDFC Bank Limited
+                  name: Bank 2 Limited
                   images:
-                    - url: https://url.com/hdfc/hdfc-sm.png
+                    - url: https://url.com/bank2/bank2-sm.png
                       size_type: sm
-                    - url: https://url.com/hdfc/hdfc-md.png
+                    - url: https://url.com/bank2/bank2-md.png
                       size_type: md
-                    - url: https://url.com/hdfc/hdfc-lg.png
+                    - url: https://url.com/bank2/bank2-lg.png
                       size_type: lg
-                  short_desc: HDFC Bank Limited
-                  long_desc: HDFC Bank Limited
+                  short_desc: Bank 2 Limited
+                  long_desc: Bank 2 Limited
                 tags:
                   - descriptor:
                       code: CONTACT_INFO
@@ -1237,7 +1237,7 @@ steps:
                       - descriptor:
                           code: GRO_EMAIL
                           name: Gro email
-                        value: support@hdfcbank.com
+                        value: support@bank2.example.com
                       - descriptor:
                           code: GRO_CONTACT_NUMBER
                           name: Gro contact number
@@ -1253,7 +1253,7 @@ steps:
                       - descriptor:
                           code: CUSTOMER_SUPPORT_LINK
                           name: Customer support link
-                        value: https://www.hdfcbank.com/personal/need-help/contact-us
+                        value: https://www.bank2.example.com/personal/need-help/contact-us
                       - descriptor:
                           code: CUSTOMER_SUPPORT_CONTACT_NUMBER
                           name: Customer support contact number
@@ -1269,11 +1269,11 @@ steps:
                       - descriptor:
                           code: LSP_NAME
                           name: Lsp name
-                        value: HDFC BANK LIMITED
+                        value: BANK 2 LIMITED
                       - descriptor:
                           code: LSP_EMAIL
                           name: Lsp email
-                        value: support@hdfcbank.com
+                        value: support@bank2.example.com
                       - descriptor:
                           code: LSP_CONTACT_NUMBER
                           name: Lsp contact number
@@ -1286,14 +1286,14 @@ steps:
                 - id: d9eb81e2-96b5-477f-98dc-8518ad60d72e
                   descriptor:
                     code: CARD
-                    name: HDFC Gold Credit Card
+                    name: Bank 2 Gold Credit Card
                     short_desc: Experience the Golden Side Of Life
                     images:
-                      - url: https://url.com/hdfc/cards/hdfc-sm.png
+                      - url: https://url.com/bank2/cards/bank2-sm.png
                         size_type: sm
-                      - url: https://url.com/hdfc/cards/hdfc-md.png
+                      - url: https://url.com/bank2/cards/bank2-md.png
                         size_type: md
-                      - url: https://url.com/hdfc/cards/hdfc-lg.png
+                      - url: https://url.com/bank2/cards/bank2-lg.png
                         size_type: lg
                   tags:
                     - descriptor:
@@ -1330,7 +1330,7 @@ steps:
                             code: LIFESTYLE_BENEFITS
                             name: Lifestyle Benefits
                             short_desc: Lifestyle Benefits
-                          value: "Enjoy the exclusive 24/7 Concierge Services on your HDFC Bank Regalia
+                          value: "Enjoy the exclusive 24/7 Concierge Services on your Bank 2 Regalia
                             Gold Credit Card. Simply call us: toll-free on 1860
                             425 1188 (India) / Email ID:
                             regaliagold.support@smartbuyoffers.co"
@@ -1343,7 +1343,7 @@ steps:
                             code: TNC_LINK
                             name: Terms & Conditions
                             short_desc: Terms and Conditions
-                          value: https://hdfcbank.com/cc/tnc.html
+                          value: https://bank2.example.com/cc/tnc.html
                       display: true
                   matched: true
                   recommended: true
@@ -1381,8 +1381,8 @@ steps:
           bap_uri: https://pramaan.ondc.org/beta/staging/mock/buyer
           transaction_id: 04b2dc1f-1e96-43e9-8ea6-604bbf489560
           message_id: 67849eb5-b6eb-4065-b096-094cdfc03590
-          bpp_id: hdfc-cc.refo.dev
-          bpp_uri: https://hdfc-cc.refo.dev/app/ondc/seller
+          bpp_id: bank2-cc.example.com
+          bpp_uri: https://bank2-cc.example.com/app/ondc/seller
         message: {}
       saveData:
         transactionId: $.context.transaction_id
@@ -1405,8 +1405,8 @@ steps:
             bap_id: pramaan.ondc.org
             bap_uri: https://pramaan.ondc.org/beta/staging/mock/buyer
             ttl: PT30S
-            bpp_id: hdfc-cc.refo.dev
-            bpp_uri: https://hdfc-cc.refo.dev/app/ondc/seller
+            bpp_id: bank2-cc.example.com
+            bpp_uri: https://bank2-cc.example.com/app/ondc/seller
             version: 2.0.3
             location:
               country:
@@ -1443,8 +1443,8 @@ steps:
           bap_uri: https://pramaan.ondc.org/beta/staging/mock/buyer
           transaction_id: 04b2dc1f-1e96-43e9-8ea6-604bbf489560
           message_id: 67849eb5-b6eb-4065-b096-094cdfc03590
-          bpp_id: hdfc-cc.refo.dev
-          bpp_uri: https://hdfc-cc.refo.dev/app/ondc/seller
+          bpp_id: bank2-cc.example.com
+          bpp_uri: https://bank2-cc.example.com/app/ondc/seller
         message: {}
       saveData:
         transactionId: $.context.transaction_id
@@ -1467,8 +1467,8 @@ steps:
             bap_id: pramaan.ondc.org
             bap_uri: https://pramaan.ondc.org/beta/staging/mock/buyer
             ttl: PT30S
-            bpp_id: hdfc-cc.refo.dev
-            bpp_uri: https://hdfc-cc.refo.dev/app/ondc/seller
+            bpp_id: bank2-cc.example.com
+            bpp_uri: https://bank2-cc.example.com/app/ondc/seller
             version: 2.0.3
             location:
               country:
@@ -1480,16 +1480,16 @@ steps:
               provider:
                 id: P1
                 descriptor:
-                  name: HDFC Bank Limited
+                  name: Bank 2 Limited
                   images:
-                    - url: https://url.com/hdfc/hdfc-sm.png
+                    - url: https://url.com/bank2/bank2-sm.png
                       size_type: sm
-                    - url: https://url.com/hdfc/hdfc-md.png
+                    - url: https://url.com/bank2/bank2-md.png
                       size_type: md
-                    - url: https://url.com/hdfc/hdfc-lg.png
+                    - url: https://url.com/bank2/bank2-lg.png
                       size_type: lg
-                  short_desc: HDFC Bank Limited
-                  long_desc: HDFC Bank Limited
+                  short_desc: Bank 2 Limited
+                  long_desc: Bank 2 Limited
                 tags:
                   - descriptor:
                       code: CONTACT_INFO
@@ -1502,7 +1502,7 @@ steps:
                       - descriptor:
                           code: GRO_EMAIL
                           name: Gro email
-                        value: support@hdfcbank.com
+                        value: support@bank2.example.com
                       - descriptor:
                           code: GRO_CONTACT_NUMBER
                           name: Gro contact number
@@ -1518,7 +1518,7 @@ steps:
                       - descriptor:
                           code: CUSTOMER_SUPPORT_LINK
                           name: Customer support link
-                        value: https://www.hdfcbank.com/personal/need-help/contact-us
+                        value: https://www.bank2.example.com/personal/need-help/contact-us
                       - descriptor:
                           code: CUSTOMER_SUPPORT_CONTACT_NUMBER
                           name: Customer support contact number
@@ -1534,11 +1534,11 @@ steps:
                       - descriptor:
                           code: LSP_NAME
                           name: Lsp name
-                        value: HDFC BANK LIMITED
+                        value: BANK 2 LIMITED
                       - descriptor:
                           code: LSP_EMAIL
                           name: Lsp email
-                        value: support@hdfcbank.com
+                        value: support@bank2.example.com
                       - descriptor:
                           code: LSP_CONTACT_NUMBER
                           name: Lsp contact number
@@ -1551,14 +1551,14 @@ steps:
                 - id: d9eb81e2-96b5-477f-98dc-8518ad60d72e
                   descriptor:
                     code: CARD
-                    name: HDFC Gold Credit Card
+                    name: Bank 2 Gold Credit Card
                     short_desc: Experience the Golden Side Of Life
                     images:
-                      - url: https://url.com/hdfc/cards/hdfc-sm.png
+                      - url: https://url.com/bank2/cards/bank2-sm.png
                         size_type: sm
-                      - url: https://url.com/hdfc/cards/hdfc-md.png
+                      - url: https://url.com/bank2/cards/bank2-md.png
                         size_type: md
-                      - url: https://url.com/hdfc/cards/hdfc-lg.png
+                      - url: https://url.com/bank2/cards/bank2-lg.png
                         size_type: lg
                   tags:
                     - descriptor:
@@ -1595,7 +1595,7 @@ steps:
                             code: LIFESTYLE_BENEFITS
                             name: Lifestyle Benefits
                             short_desc: Lifestyle Benefits
-                          value: "Enjoy the exclusive 24/7 Concierge Services on your HDFC Bank Regalia
+                          value: "Enjoy the exclusive 24/7 Concierge Services on your Bank 2 Regalia
                             Gold Credit Card. Simply call us: toll-free on 1860
                             425 1188 (India) / Email ID:
                             regaliagold.support@smartbuyoffers.co"
@@ -1608,7 +1608,7 @@ steps:
                             code: TNC_LINK
                             name: Terms & Conditions
                             short_desc: Terms and Conditions
-                          value: https://hdfcbank.com/cc/tnc.html
+                          value: https://bank2.example.com/cc/tnc.html
                       display: true
                   matched: true
                   recommended: true
@@ -1646,8 +1646,8 @@ steps:
           bap_uri: https://pramaan.ondc.org/beta/staging/mock/buyer
           transaction_id: 04b2dc1f-1e96-43e9-8ea6-604bbf489560
           message_id: 67849eb5-b6eb-4065-b096-094cdfc03590
-          bpp_id: hdfc-cc.refo.dev
-          bpp_uri: https://hdfc-cc.refo.dev/app/ondc/seller
+          bpp_id: bank2-cc.example.com
+          bpp_uri: https://bank2-cc.example.com/app/ondc/seller
         message: {}
       saveData:
         transactionId: $.context.transaction_id
@@ -1671,8 +1671,8 @@ steps:
             bap_id: pramaan.ondc.org
             bap_uri: https://pramaan.ondc.org/beta/staging/mock/buyer
             ttl: PT30S
-            bpp_id: hdfc-cc.refo.dev
-            bpp_uri: https://hdfc-cc.refo.dev/app/ondc/seller
+            bpp_id: bank2-cc.example.com
+            bpp_uri: https://bank2-cc.example.com/app/ondc/seller
             version: 2.0.3
             location:
               country:
@@ -1732,8 +1732,8 @@ steps:
           bap_uri: https://pramaan.ondc.org/beta/staging/mock/buyer
           transaction_id: 04b2dc1f-1e96-43e9-8ea6-604bbf489560
           message_id: 67849eb5-b6eb-4065-b096-094cdfc03590
-          bpp_id: hdfc-cc.refo.dev
-          bpp_uri: https://hdfc-cc.refo.dev/app/ondc/seller
+          bpp_id: bank2-cc.example.com
+          bpp_uri: https://bank2-cc.example.com/app/ondc/seller
         message:
           order:
             fulfillments:
@@ -1781,8 +1781,8 @@ steps:
             bap_id: pramaan.ondc.org
             bap_uri: https://pramaan.ondc.org/beta/staging/mock/buyer
             ttl: PT30S
-            bpp_id: hdfc-cc.refo.dev
-            bpp_uri: https://hdfc-cc.refo.dev/app/ondc/seller
+            bpp_id: bank2-cc.example.com
+            bpp_uri: https://bank2-cc.example.com/app/ondc/seller
             version: 2.0.3
             location:
               country:
@@ -1794,16 +1794,16 @@ steps:
               provider:
                 id: P1
                 descriptor:
-                  name: HDFC Bank Limited
+                  name: Bank 2 Limited
                   images:
-                    - url: https://url.com/hdfc/hdfc-sm.png
+                    - url: https://url.com/bank2/bank2-sm.png
                       size_type: sm
-                    - url: https://url.com/hdfc/hdfc-md.png
+                    - url: https://url.com/bank2/bank2-md.png
                       size_type: md
-                    - url: https://url.com/hdfc/hdfc-lg.png
+                    - url: https://url.com/bank2/bank2-lg.png
                       size_type: lg
-                  short_desc: HDFC Bank Limited
-                  long_desc: HDFC Bank Limited
+                  short_desc: Bank 2 Limited
+                  long_desc: Bank 2 Limited
                 tags:
                   - descriptor:
                       code: CONTACT_INFO
@@ -1816,7 +1816,7 @@ steps:
                       - descriptor:
                           code: GRO_EMAIL
                           name: Gro email
-                        value: support@hdfcbank.com
+                        value: support@bank2.example.com
                       - descriptor:
                           code: GRO_CONTACT_NUMBER
                           name: Gro contact number
@@ -1832,7 +1832,7 @@ steps:
                       - descriptor:
                           code: CUSTOMER_SUPPORT_LINK
                           name: Customer support link
-                        value: https://www.hdfcbank.com/personal/need-help/contact-us
+                        value: https://www.bank2.example.com/personal/need-help/contact-us
                       - descriptor:
                           code: CUSTOMER_SUPPORT_CONTACT_NUMBER
                           name: Customer support contact number
@@ -1848,11 +1848,11 @@ steps:
                       - descriptor:
                           code: LSP_NAME
                           name: Lsp name
-                        value: HDFC BANK LIMITED
+                        value: BANK 2 LIMITED
                       - descriptor:
                           code: LSP_EMAIL
                           name: Lsp email
-                        value: support@hdfcbank.com
+                        value: support@bank2.example.com
                       - descriptor:
                           code: LSP_CONTACT_NUMBER
                           name: Lsp contact number
@@ -1865,14 +1865,14 @@ steps:
                 - id: d9eb81e2-96b5-477f-98dc-8518ad60d72e
                   descriptor:
                     code: CARD
-                    name: HDFC Gold Credit Card
+                    name: Bank 2 Gold Credit Card
                     short_desc: Experience the Golden Side Of Life
                     images:
-                      - url: https://url.com/hdfc/cards/hdfc-sm.png
+                      - url: https://url.com/bank2/cards/bank2-sm.png
                         size_type: sm
-                      - url: https://url.com/hdfc/cards/hdfc-md.png
+                      - url: https://url.com/bank2/cards/bank2-md.png
                         size_type: md
-                      - url: https://url.com/hdfc/cards/hdfc-lg.png
+                      - url: https://url.com/bank2/cards/bank2-lg.png
                         size_type: lg
                   tags:
                     - descriptor:
@@ -1909,7 +1909,7 @@ steps:
                             code: LIFESTYLE_BENEFITS
                             name: Lifestyle Benefits
                             short_desc: Lifestyle Benefits
-                          value: "Enjoy the exclusive 24/7 Concierge Services on your HDFC Bank Regalia
+                          value: "Enjoy the exclusive 24/7 Concierge Services on your Bank 2 Regalia
                             Gold Credit Card. Simply call us: toll-free on 1860
                             425 1188 (India) / Email ID:
                             regaliagold.support@smartbuyoffers.co"
@@ -1922,7 +1922,7 @@ steps:
                             code: TNC_LINK
                             name: Terms & Conditions
                             short_desc: Terms and Conditions
-                          value: https://hdfcbank.com/cc/tnc.html
+                          value: https://bank2.example.com/cc/tnc.html
                       display: true
               fulfillments:
                 - id: F1
@@ -1977,8 +1977,8 @@ steps:
           bap_uri: https://pramaan.ondc.org/beta/staging/mock/buyer
           transaction_id: 04b2dc1f-1e96-43e9-8ea6-604bbf489560
           message_id: 67849eb5-b6eb-4065-b096-094cdfc03590
-          bpp_id: hdfc-cc.refo.dev
-          bpp_uri: https://hdfc-cc.refo.dev/app/ondc/seller
+          bpp_id: bank2-cc.example.com
+          bpp_uri: https://bank2-cc.example.com/app/ondc/seller
         message: {}
       saveData:
         transactionId: $.context.transaction_id
@@ -2002,8 +2002,8 @@ steps:
             bap_id: pramaan.ondc.org
             bap_uri: https://pramaan.ondc.org/beta/staging/mock/buyer
             ttl: PT30S
-            bpp_id: hdfc-cc.refo.dev
-            bpp_uri: https://hdfc-cc.refo.dev/app/ondc/seller
+            bpp_id: bank2-cc.example.com
+            bpp_uri: https://bank2-cc.example.com/app/ondc/seller
             version: 2.0.3
             location:
               country:
@@ -2069,8 +2069,8 @@ steps:
           bap_uri: https://pramaan.ondc.org/beta/staging/mock/buyer
           transaction_id: 04b2dc1f-1e96-43e9-8ea6-604bbf489560
           message_id: 67849eb5-b6eb-4065-b096-094cdfc03590
-          bpp_id: hdfc-cc.refo.dev
-          bpp_uri: https://hdfc-cc.refo.dev/app/ondc/seller
+          bpp_id: bank2-cc.example.com
+          bpp_uri: https://bank2-cc.example.com/app/ondc/seller
         message: {}
       saveData:
         transactionId: $.context.transaction_id
@@ -2097,8 +2097,8 @@ steps:
             bap_id: pramaan.ondc.org
             bap_uri: https://pramaan.ondc.org/beta/staging/mock/buyer
             ttl: PT30S
-            bpp_id: hdfc-cc.refo.dev
-            bpp_uri: https://hdfc-cc.refo.dev/app/ondc/seller
+            bpp_id: bank2-cc.example.com
+            bpp_uri: https://bank2-cc.example.com/app/ondc/seller
             version: 2.0.3
             location:
               country:
@@ -2112,16 +2112,16 @@ steps:
               provider:
                 id: P1
                 descriptor:
-                  name: HDFC Bank Limited
+                  name: Bank 2 Limited
                   images:
-                    - url: https://url.com/hdfc/hdfc-sm.png
+                    - url: https://url.com/bank2/bank2-sm.png
                       size_type: sm
-                    - url: https://url.com/hdfc/hdfc-md.png
+                    - url: https://url.com/bank2/bank2-md.png
                       size_type: md
-                    - url: https://url.com/hdfc/hdfc-lg.png
+                    - url: https://url.com/bank2/bank2-lg.png
                       size_type: lg
-                  short_desc: HDFC Bank Limited
-                  long_desc: HDFC Bank Limited
+                  short_desc: Bank 2 Limited
+                  long_desc: Bank 2 Limited
                 tags:
                   - descriptor:
                       code: CONTACT_INFO
@@ -2134,7 +2134,7 @@ steps:
                       - descriptor:
                           code: GRO_EMAIL
                           name: Gro email
-                        value: support@hdfcbank.com
+                        value: support@bank2.example.com
                       - descriptor:
                           code: GRO_CONTACT_NUMBER
                           name: Gro contact number
@@ -2150,7 +2150,7 @@ steps:
                       - descriptor:
                           code: CUSTOMER_SUPPORT_LINK
                           name: Customer support link
-                        value: https://www.hdfcbank.com/personal/need-help/contact-us
+                        value: https://www.bank2.example.com/personal/need-help/contact-us
                       - descriptor:
                           code: CUSTOMER_SUPPORT_CONTACT_NUMBER
                           name: Customer support contact number
@@ -2166,11 +2166,11 @@ steps:
                       - descriptor:
                           code: LSP_NAME
                           name: Lsp name
-                        value: HDFC BANK LIMITED
+                        value: BANK 2 LIMITED
                       - descriptor:
                           code: LSP_EMAIL
                           name: Lsp email
-                        value: support@hdfcbank.com
+                        value: support@bank2.example.com
                       - descriptor:
                           code: LSP_CONTACT_NUMBER
                           name: Lsp contact number
@@ -2183,14 +2183,14 @@ steps:
                 - id: d9eb81e2-96b5-477f-98dc-8518ad60d72e
                   descriptor:
                     code: CARD
-                    name: HDFC Gold Credit Card
+                    name: Bank 2 Gold Credit Card
                     short_desc: Experience the Golden Side Of Life
                     images:
-                      - url: https://url.com/hdfc/cards/hdfc-sm.png
+                      - url: https://url.com/bank2/cards/bank2-sm.png
                         size_type: sm
-                      - url: https://url.com/hdfc/cards/hdfc-md.png
+                      - url: https://url.com/bank2/cards/bank2-md.png
                         size_type: md
-                      - url: https://url.com/hdfc/cards/hdfc-lg.png
+                      - url: https://url.com/bank2/cards/bank2-lg.png
                         size_type: lg
                   tags:
                     - descriptor:
@@ -2227,7 +2227,7 @@ steps:
                             code: LIFESTYLE_BENEFITS
                             name: Lifestyle Benefits
                             short_desc: Lifestyle Benefits
-                          value: "Enjoy the exclusive 24/7 Concierge Services on your HDFC Bank Regalia
+                          value: "Enjoy the exclusive 24/7 Concierge Services on your Bank 2 Regalia
                             Gold Credit Card. Simply call us: toll-free on 1860
                             425 1188 (India) / Email ID:
                             regaliagold.support@smartbuyoffers.co"
@@ -2240,7 +2240,7 @@ steps:
                             code: TNC_LINK
                             name: Terms & Conditions
                             short_desc: Terms and Conditions
-                          value: https://hdfcbank.com/cc/tnc.html
+                          value: https://bank2.example.com/cc/tnc.html
                       display: true
               fulfillments:
                 - id: F1
@@ -2324,8 +2324,8 @@ steps:
           bap_uri: https://pramaan.ondc.org/beta/staging/mock/buyer
           transaction_id: 04b2dc1f-1e96-43e9-8ea6-604bbf489560
           message_id: 67849eb5-b6eb-4065-b096-094cdfc03590
-          bpp_id: hdfc-cc.refo.dev
-          bpp_uri: https://hdfc-cc.refo.dev/app/ondc/seller
+          bpp_id: bank2-cc.example.com
+          bpp_uri: https://bank2-cc.example.com/app/ondc/seller
         message: {}
       saveData:
         transactionId: $.context.transaction_id
@@ -2348,8 +2348,8 @@ steps:
             bap_id: pramaan.ondc.org
             bap_uri: https://pramaan.ondc.org/beta/staging/mock/buyer
             ttl: PT30S
-            bpp_id: hdfc-cc.refo.dev
-            bpp_uri: https://hdfc-cc.refo.dev/app/ondc/seller
+            bpp_id: bank2-cc.example.com
+            bpp_uri: https://bank2-cc.example.com/app/ondc/seller
             version: 2.0.3
             location:
               country:
@@ -2386,8 +2386,8 @@ steps:
           bap_uri: https://pramaan.ondc.org/beta/staging/mock/buyer
           transaction_id: 04b2dc1f-1e96-43e9-8ea6-604bbf489560
           message_id: 67849eb5-b6eb-4065-b096-094cdfc03590
-          bpp_id: hdfc-cc.refo.dev
-          bpp_uri: https://hdfc-cc.refo.dev/app/ondc/seller
+          bpp_id: bank2-cc.example.com
+          bpp_uri: https://bank2-cc.example.com/app/ondc/seller
         message: {}
       saveData:
         transactionId: $.context.transaction_id
@@ -2410,8 +2410,8 @@ steps:
             bap_id: pramaan.ondc.org
             bap_uri: https://pramaan.ondc.org/beta/staging/mock/buyer
             ttl: PT30S
-            bpp_id: hdfc-cc.refo.dev
-            bpp_uri: https://hdfc-cc.refo.dev/app/ondc/seller
+            bpp_id: bank2-cc.example.com
+            bpp_uri: https://bank2-cc.example.com/app/ondc/seller
             version: 2.0.3
             location:
               country:
@@ -2425,16 +2425,16 @@ steps:
               provider:
                 id: P1
                 descriptor:
-                  name: HDFC Bank Limited
+                  name: Bank 2 Limited
                   images:
-                    - url: https://url.com/hdfc/hdfc-sm.png
+                    - url: https://url.com/bank2/bank2-sm.png
                       size_type: sm
-                    - url: https://url.com/hdfc/hdfc-md.png
+                    - url: https://url.com/bank2/bank2-md.png
                       size_type: md
-                    - url: https://url.com/hdfc/hdfc-lg.png
+                    - url: https://url.com/bank2/bank2-lg.png
                       size_type: lg
-                  short_desc: HDFC Bank Limited
-                  long_desc: HDFC Bank Limited
+                  short_desc: Bank 2 Limited
+                  long_desc: Bank 2 Limited
                 tags:
                   - descriptor:
                       code: CONTACT_INFO
@@ -2447,7 +2447,7 @@ steps:
                       - descriptor:
                           code: GRO_EMAIL
                           name: Gro email
-                        value: support@hdfcbank.com
+                        value: support@bank2.example.com
                       - descriptor:
                           code: GRO_CONTACT_NUMBER
                           name: Gro contact number
@@ -2463,7 +2463,7 @@ steps:
                       - descriptor:
                           code: CUSTOMER_SUPPORT_LINK
                           name: Customer support link
-                        value: https://www.hdfcbank.com/personal/need-help/contact-us
+                        value: https://www.bank2.example.com/personal/need-help/contact-us
                       - descriptor:
                           code: CUSTOMER_SUPPORT_CONTACT_NUMBER
                           name: Customer support contact number
@@ -2479,11 +2479,11 @@ steps:
                       - descriptor:
                           code: LSP_NAME
                           name: Lsp name
-                        value: HDFC BANK LIMITED
+                        value: BANK 2 LIMITED
                       - descriptor:
                           code: LSP_EMAIL
                           name: Lsp email
-                        value: support@hdfcbank.com
+                        value: support@bank2.example.com
                       - descriptor:
                           code: LSP_CONTACT_NUMBER
                           name: Lsp contact number
@@ -2496,14 +2496,14 @@ steps:
                 - id: d9eb81e2-96b5-477f-98dc-8518ad60d72e
                   descriptor:
                     code: CARD
-                    name: HDFC Gold Credit Card
+                    name: Bank 2 Gold Credit Card
                     short_desc: Experience the Golden Side Of Life
                     images:
-                      - url: https://url.com/hdfc/cards/hdfc-sm.png
+                      - url: https://url.com/bank2/cards/bank2-sm.png
                         size_type: sm
-                      - url: https://url.com/hdfc/cards/hdfc-md.png
+                      - url: https://url.com/bank2/cards/bank2-md.png
                         size_type: md
-                      - url: https://url.com/hdfc/cards/hdfc-lg.png
+                      - url: https://url.com/bank2/cards/bank2-lg.png
                         size_type: lg
                   tags:
                     - descriptor:
@@ -2540,7 +2540,7 @@ steps:
                             code: LIFESTYLE_BENEFITS
                             name: Lifestyle Benefits
                             short_desc: Lifestyle Benefits
-                          value: "Enjoy the exclusive 24/7 Concierge Services on your HDFC Bank Regalia
+                          value: "Enjoy the exclusive 24/7 Concierge Services on your Bank 2 Regalia
                             Gold Credit Card. Simply call us: toll-free on 1860
                             425 1188 (India) / Email ID:
                             regaliagold.support@smartbuyoffers.co"
@@ -2553,7 +2553,7 @@ steps:
                             code: TNC_LINK
                             name: Terms & Conditions
                             short_desc: Terms and Conditions
-                          value: https://hdfcbank.com/cc/tnc.html
+                          value: https://bank2.example.com/cc/tnc.html
                       display: true
               fulfillments:
                 - id: F1
@@ -2713,11 +2713,11 @@ extra_steps:
                 id: PROVIDER_ID
                 descriptor:
                   images:
-                    - url: https://www.icicibank.com/content/dam/icicibank/india/assets/images/header/logo.png
+                    - url: https://placehold.co/300x100?text=Bank+1
                       size_type: sm
-                  name: ICICI Bank
-                  short_desc: ICICI Bank Ltd
-                  long_desc: ICICI Bank Ltd, India.
+                  name: Bank 1
+                  short_desc: Bank 1 Ltd
+                  long_desc: Bank 1 Ltd, India.
                 tags:
                   - descriptor:
                       code: CONTACT_INFO
@@ -2726,11 +2726,11 @@ extra_steps:
                       - descriptor:
                           code: GRO_NAME
                           name: Gro name
-                        value: ICICI
+                        value: BANK1
                       - descriptor:
                           code: GRO_EMAIL
                           name: Gro email
-                        value: lifeline@iciciprulife.com
+                        value: lifeline@bank1.example.com
                       - descriptor:
                           code: GRO_CONTACT_NUMBER
                           name: Gro contact number
@@ -2747,7 +2747,7 @@ extra_steps:
                       - descriptor:
                           code: CUSTOMER_SUPPORT_LINK
                           name: Customer support link
-                        value: https://buy.iciciprulife.com/buy/GrievanceRedStep.htm?execution=e1s1
+                        value: https://bank1.example.com/grievance/redressal?execution=e1s1
                       - descriptor:
                           code: CUSTOMER_SUPPORT_CONTACT_NUMBER
                           name: Customer support contact number
@@ -2755,7 +2755,7 @@ extra_steps:
                       - descriptor:
                           code: CUSTOMER_SUPPORT_EMAIL
                           name: Customer support email
-                        value: customer.care@icicibank.com
+                        value: customer.care@bank1.example.com
                   - descriptor:
                       code: LSP_INFO
                       name: Lsp Info
@@ -2763,11 +2763,11 @@ extra_steps:
                       - descriptor:
                           code: LSP_NAME
                           name: Lsp name
-                        value: ICICI_LSP
+                        value: BANK1_LSP
                       - descriptor:
                           code: LSP_EMAIL
                           name: Lsp email
-                        value: lsp@iciciprulife.com
+                        value: lsp@bank1.example.com
                       - descriptor:
                           code: LSP_CONTACT_NUMBER
                           name: Lsp contact number
@@ -2867,7 +2867,7 @@ extra_steps:
                             code: TNC_LINK
                             name: Terms & Conditions
                             short_desc: Terms and Conditions
-                          value: https://icicibank.com/loan/tnc.html
+                          value: https://bank1.example.com/loan/tnc.html
                         - descriptor:
                             code: COOL_OFF_PERIOD
                             name: cool off period
@@ -2890,7 +2890,7 @@ extra_steps:
                               read and reformat the information as needed. For
                               more details, refer to the "KFS_LINK format"
                               document in the "feature-ui" section.
-                          value: https://icicibank.com/loan/kfs-terms
+                          value: https://bank1.example.com/loan/kfs-terms
                   xinput:
                     form:
                       id: F03
