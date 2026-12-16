@@ -125,7 +125,7 @@ steps:
     unsolicited: false
     description: The lender returns approved drawdown terms and requests borrower consent.
     mock:
-      generate: Ly8gZ2VuZXJhdGUuanMKLyoqCiAqIEdlbmVyYXRlcyB0aGUgbW9jayBwYXlsb2FkIGZvciB0aGUgZHJhd2Rvd24gb25faW5pdCBjYWxsLgogKiBkZWZhdWx0UGF5bG9hZC5tZXNzYWdlIGlzIHt9IC0gdGhpcyBmbG93IHN0YXJ0cyBhdCBpbml0LCB3aXRoIG5vIGVhcmxpZXIKICogc3RlcCBlc3RhYmxpc2hpbmcgdGhlIGNyZWRpdCBsaW5lIGZhY2lsaXR5LCBzbyB0aGUgcHJvdmlkZXIgZGVzY3JpcHRvciwKICogcGFyZW50IGl0ZW0gaWQsIGNhdGVnb3J5IGlkcyBhbmQgTE9BTl9JTkZPIHRlcm1zIGZvciB0aGUgZHJhd2Rvd24gaXRlbSBhcmUKICogZml4ZWQgZmFjaWxpdHkgZGV0YWlscyByYXRoZXIgdGhhbiBlY2hvZWQgZnJvbSBhIHByaW9yIHN0ZXAuIFRoZSBwcm92aWRlcgogKiBpZCBhbmQgYmFzZSBvcmRlciByZWZlcmVuY2UgY29tZSBmcm9tIGluaXQgKGRyYXdkb3duX3Byb3ZpZGVyX2lkLAogKiBkcmF3ZG93bl9yZWZfb3JkZXJfaWQpLiBUaGUgZHJhd2Rvd24gZ2V0cyBpdHMgb3duIHF1b3RlIGlkCiAqIChEUkFXRE9XTl9MRUFEX0lEXzx1dWlkPiksIGRpc3RpbmN0IGZyb20gdGhlIGJhc2Ugb3JkZXIncyBxdW90ZSBpZCwgc28gdGhlCiAqIHR3byBxdW90ZXMgYXJlIG5ldmVyIGNvbmZ1c2VkIGRvd25zdHJlYW0uCiAqIE5ldyBhdCB0aGlzIHN0ZXAgKG5vIHNlc3Npb24gcHJlY2VkZW50KTogdGhlIGNoaWxkIGRyYXdkb3duIGl0ZW0sIHRoZQogKiBEUkFXRE9XTiBmdWxmaWxsbWVudCB3aXRoIGl0cyBhcHByb3ZhbC9jb25zZW50IHN0b3BzLCB0aGUgZHJhd2Rvd24gcXVvdGUgYW5kCiAqIHRoZSBkaXNidXJzZW1lbnQgcGF5bWVudC4KICogQHBhcmFtIHtPYmplY3R9IGRlZmF1bHRQYXlsb2FkIC0gVGhlIGJhc2UgcGF5bG9hZCBvYmplY3Qgd2l0aCBjb250ZXh0IGFscmVhZHkgcG9wdWxhdGVkLgogKiBAcGFyYW0ge09iamVjdH0gc2Vzc2lvbkRhdGEgLSBEYXRhIGNvbGxlY3RlZCBmcm9tIHByZXZpb3VzIHRyYW5zYWN0aW9uIHN0ZXBzLgogKiBAcmV0dXJucyB7T2JqZWN0fSBUaGUgZ2VuZXJhdGVkIHBheWxvYWQgb2JqZWN0LgogKi8KYXN5bmMgZnVuY3Rpb24gZ2VuZXJhdGUoZGVmYXVsdFBheWxvYWQsIHNlc3Npb25EYXRhKSB7CiAgdHJ5IHsKICAgIGNvbnN0IHByb3ZpZGVySWQgPSBzZXNzaW9uRGF0YS5kcmF3ZG93bl9wcm92aWRlcl9pZD8uWzBdOwogICAgY29uc3QgYmFzZU9yZGVySWQgPSBzZXNzaW9uRGF0YS5kcmF3ZG93bl9yZWZfb3JkZXJfaWQ/LlswXTsKICAgIGNvbnN0IHByaW5jaXBhbCA9IFN0cmluZyhzZXNzaW9uRGF0YS5kcmF3ZG93bl9hbW91bnQ/LlswXSk7CiAgICBjb25zdCBpbnRlcmVzdCA9ICIxMDAwIjsKICAgIGNvbnN0IHRvdGFsID0gU3RyaW5nKE51bWJlcihwcmluY2lwYWwpICsgTnVtYmVyKGludGVyZXN0KSk7CgogICAgY29uc3QgcHJvdmlkZXJEZXNjcmlwdG9yID0gewogICAgICBpbWFnZXM6IFsKICAgICAgICB7IHVybDogImh0dHBzOi8vd3d3LmljaWNpYmFuay5jb20vY29udGVudC9kYW0vaWNpY2liYW5rL2luZGlhL2Fzc2V0cy9pbWFnZXMvaGVhZGVyL2xvZ28ucG5nIiwgc2l6ZV90eXBlOiAic20iIH0sCiAgICAgIF0sCiAgICAgIG5hbWU6ICJJQ0lDSSBCYW5rIiwKICAgICAgc2hvcnRfZGVzYzogIklDSUNJIEJhbmsgTHRkIiwKICAgICAgbG9uZ19kZXNjOiAiSUNJQ0kgQmFuayBMdGQsIEluZGlhLiIsCiAgICB9OwoKICAgIGNvbnN0IGxvYW5JbmZvVGFnID0gewogICAgICBkZXNjcmlwdG9yOiB7IGNvZGU6ICJMT0FOX0lORk8iLCBuYW1lOiAiSW5mb3JtYXRpb24iIH0sCiAgICAgIGxpc3Q6IFsKICAgICAgICB7IGRlc2NyaXB0b3I6IHsgY29kZTogIklOVEVSRVNUX1JBVEUiLCBuYW1lOiAiSW50ZXJlc3QgUmF0ZSIsIHNob3J0X2Rlc2M6ICJJbnRlcmVzdCBSYXRlIiB9LCB2YWx1ZTogIjEyICUiIH0sCiAgICAgICAgeyBkZXNjcmlwdG9yOiB7IGNvZGU6ICJSRVBBWU1FTlRfRlJFUVVFTkNZIiwgbmFtZTogIlJlcGF5bWVudCBGcmVxdWVuY3kiLCBzaG9ydF9kZXNjOiAiUmVwYXltZW50IEZyZXF1ZW5jeSBieSBib3Jyb3dlciIgfSwgdmFsdWU6ICJQMU0iIH0sCiAgICAgICAgeyBkZXNjcmlwdG9yOiB7IGNvZGU6ICJMVFZfUEVSQ0VOVCIsIG5hbWU6ICJsdHZfcGVyY2VudCIgfSwgdmFsdWU6ICI2MCAlIiB9LAogICAgICBdLAogICAgfTsKCiAgICBjb25zdCBpdGVtID0gewogICAgICBpZDogIklURU1fSURfTEFNRl9EUkFXRE9XTiIsCiAgICAgIHBhcmVudF9pdGVtX2lkOiAiSVRFTV9JRF9MQU1GXzUiLAogICAgICBkZXNjcmlwdG9yOiB7IGNvZGU6ICJMT0FOIiwgbmFtZTogIkxBTUYgLSBEcmF3ZG93biIgfSwKICAgICAgY2F0ZWdvcnlfaWRzOiBbIjEwMTExOCIsICIxMDQxMjciLCAiMTAxMTE5Il0sCiAgICAgIGZ1bGZpbGxtZW50X2lkczogWyJGMTlfRFJBV0RPV04iXSwKICAgICAgcHJpY2U6IHsgY3VycmVuY3k6ICJJTlIiLCB2YWx1ZTogdG90YWwgfSwKICAgICAgdGFnczogW2xvYW5JbmZvVGFnXSwKICAgIH07CgogICAgY29uc3QgZnVsZmlsbG1lbnQgPSB7CiAgICAgIGlkOiAiRjE5X0RSQVdET1dOIiwKICAgICAgdHlwZTogIkRSQVdET1dOIiwKICAgICAgc3RvcHM6IFsKICAgICAgICB7CiAgICAgICAgICBpZDogIjEiLAogICAgICAgICAgdHlwZTogIkRSQVdET1dOX0FQUFJPVkFMIiwKICAgICAgICAgIGluc3RydWN0aW9uczogeyBuYW1lOiAiRHJhd2Rvd24gQXBwcm92YWwiLCBjb2RlOiAiUEVORElORyIsIHNob3J0X2Rlc2M6ICJTaG9ydCBkZXNjIERyYXdkb3duIEFwcHJvdmFsIiB9LAogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgaWQ6ICIyIiwKICAgICAgICAgIHR5cGU6ICJDT05TRU5UX1JFUVVJUkVEIiwKICAgICAgICAgIGluc3RydWN0aW9uczogeyBuYW1lOiAiQ29uc2VudCBSZXF1aXJlZCIsIGNvZGU6ICJQRU5ESU5HIiwgc2hvcnRfZGVzYzogIlNob3J0IGRlc2MgYWJvdXQgdXNlciBjb25zZW50IiB9LAogICAgICAgICAgcGFyZW50X3N0b3BfaWQ6ICIxIiwKICAgICAgICB9LAogICAgICBdLAogICAgICBzdGF0ZTogeyBkZXNjcmlwdG9yOiB7IGNvZGU6ICJJTklUSUFURUQiIH0gfSwKICAgIH07CgogICAgY29uc3QgcXVvdGUgPSB7CiAgICAgIGlkOiBgRFJBV0RPV05fTEVBRF9JRF8ke3V1aWR2NCgpfWAsCiAgICAgIHByaWNlOiB7IGN1cnJlbmN5OiAiSU5SIiwgdmFsdWU6IHRvdGFsIH0sCiAgICAgIGJyZWFrdXA6IFsKICAgICAgICB7IHRpdGxlOiAiUFJJTkNJUEFMX0FNT1VOVCIsIHByaWNlOiB7IHZhbHVlOiBwcmluY2lwYWwsIGN1cnJlbmN5OiAiSU5SIiB9IH0sCiAgICAgICAgeyB0aXRsZTogIklOVEVSRVNUX0FNT1VOVCIsIHByaWNlOiB7IHZhbHVlOiBpbnRlcmVzdCwgY3VycmVuY3k6ICJJTlIiIH0gfSwKICAgICAgXSwKICAgICAgdHRsOiAiUDE1RCIsCiAgICB9OwoKICAgIGNvbnN0IHBheW1lbnQgPSB7CiAgICAgIGlkOiAiRFJBV0RPV05fRElTQlVSU01FTlRfSURfMSIsCiAgICAgIHR5cGU6ICJPTl9GVUxGSUxMTUVOVCIsCiAgICAgIGNvbGxlY3RlZF9ieTogIkNPTlNVTUVSIiwKICAgICAgc3RhdHVzOiAiTk9ULVBBSUQiLAogICAgICB0aW1lOiB7IGxhYmVsOiAiRFJBV0RPV04iIH0sCiAgICAgIHBhcmFtczogewogICAgICAgIGJhbmtfYWNjb3VudF9udW1iZXI6ICJYWFhYWFhYWCIsCiAgICAgICAgYmFua19jb2RlOiAiWFhYWFhYWFgiLAogICAgICAgIGFtb3VudDogcHJpbmNpcGFsLAogICAgICAgIGN1cnJlbmN5OiAiSU5SIiwKICAgICAgfSwKICAgIH07CgogICAgZGVmYXVsdFBheWxvYWQubWVzc2FnZSA9IHsKICAgICAgb3JkZXI6IHsKICAgICAgICByZWZfb3JkZXJfaWRzOiBbYmFzZU9yZGVySWRdLAogICAgICAgIHByb3ZpZGVyOiB7IGlkOiBwcm92aWRlcklkLCBkZXNjcmlwdG9yOiBwcm92aWRlckRlc2NyaXB0b3IgfSwKICAgICAgICBpdGVtczogW2l0ZW1dLAogICAgICAgIGZ1bGZpbGxtZW50czogW2Z1bGZpbGxtZW50XSwKICAgICAgICBxdW90ZSwKICAgICAgICBwYXltZW50czogW3BheW1lbnRdLAogICAgICB9LAogICAgfTsKICAgIHJldHVybiBkZWZhdWx0UGF5bG9hZDsKICB9IGNhdGNoIChlcnJvcikgewogICAgY29uc29sZS5lcnJvcigiRXJyb3IgaW4gZ2VuZXJhdGUoKToiLCBlcnJvcik7CiAgICByZXR1cm4gZGVmYXVsdFBheWxvYWQ7CiAgfQp9Cg==
+      generate: Ly8gZ2VuZXJhdGUuanMKLyoqCiAqIEdlbmVyYXRlcyB0aGUgbW9jayBwYXlsb2FkIGZvciB0aGUgZHJhd2Rvd24gb25faW5pdCBjYWxsLgogKiBkZWZhdWx0UGF5bG9hZC5tZXNzYWdlIGlzIHt9IC0gdGhpcyBmbG93IHN0YXJ0cyBhdCBpbml0LCB3aXRoIG5vIGVhcmxpZXIKICogc3RlcCBlc3RhYmxpc2hpbmcgdGhlIGNyZWRpdCBsaW5lIGZhY2lsaXR5LCBzbyB0aGUgcHJvdmlkZXIgZGVzY3JpcHRvciwKICogcGFyZW50IGl0ZW0gaWQsIGNhdGVnb3J5IGlkcyBhbmQgTE9BTl9JTkZPIHRlcm1zIGZvciB0aGUgZHJhd2Rvd24gaXRlbSBhcmUKICogZml4ZWQgZmFjaWxpdHkgZGV0YWlscyByYXRoZXIgdGhhbiBlY2hvZWQgZnJvbSBhIHByaW9yIHN0ZXAuIFRoZSBwcm92aWRlcgogKiBpZCBhbmQgYmFzZSBvcmRlciByZWZlcmVuY2UgY29tZSBmcm9tIGluaXQgKGRyYXdkb3duX3Byb3ZpZGVyX2lkLAogKiBkcmF3ZG93bl9yZWZfb3JkZXJfaWQpLiBUaGUgZHJhd2Rvd24gZ2V0cyBpdHMgb3duIHF1b3RlIGlkCiAqIChEUkFXRE9XTl9MRUFEX0lEXzx1dWlkPiksIGRpc3RpbmN0IGZyb20gdGhlIGJhc2Ugb3JkZXIncyBxdW90ZSBpZCwgc28gdGhlCiAqIHR3byBxdW90ZXMgYXJlIG5ldmVyIGNvbmZ1c2VkIGRvd25zdHJlYW0uCiAqIE5ldyBhdCB0aGlzIHN0ZXAgKG5vIHNlc3Npb24gcHJlY2VkZW50KTogdGhlIGNoaWxkIGRyYXdkb3duIGl0ZW0sIHRoZQogKiBEUkFXRE9XTiBmdWxmaWxsbWVudCB3aXRoIGl0cyBhcHByb3ZhbC9jb25zZW50IHN0b3BzLCB0aGUgZHJhd2Rvd24gcXVvdGUgYW5kCiAqIHRoZSBkaXNidXJzZW1lbnQgcGF5bWVudC4KICogQHBhcmFtIHtPYmplY3R9IGRlZmF1bHRQYXlsb2FkIC0gVGhlIGJhc2UgcGF5bG9hZCBvYmplY3Qgd2l0aCBjb250ZXh0IGFscmVhZHkgcG9wdWxhdGVkLgogKiBAcGFyYW0ge09iamVjdH0gc2Vzc2lvbkRhdGEgLSBEYXRhIGNvbGxlY3RlZCBmcm9tIHByZXZpb3VzIHRyYW5zYWN0aW9uIHN0ZXBzLgogKiBAcmV0dXJucyB7T2JqZWN0fSBUaGUgZ2VuZXJhdGVkIHBheWxvYWQgb2JqZWN0LgogKi8KYXN5bmMgZnVuY3Rpb24gZ2VuZXJhdGUoZGVmYXVsdFBheWxvYWQsIHNlc3Npb25EYXRhKSB7CiAgdHJ5IHsKICAgIGNvbnN0IHByb3ZpZGVySWQgPSBzZXNzaW9uRGF0YS5kcmF3ZG93bl9wcm92aWRlcl9pZD8uWzBdOwogICAgY29uc3QgYmFzZU9yZGVySWQgPSBzZXNzaW9uRGF0YS5kcmF3ZG93bl9yZWZfb3JkZXJfaWQ/LlswXTsKICAgIGNvbnN0IHByaW5jaXBhbCA9IFN0cmluZyhzZXNzaW9uRGF0YS5kcmF3ZG93bl9hbW91bnQ/LlswXSk7CiAgICBjb25zdCBpbnRlcmVzdCA9ICIxMDAwIjsKICAgIGNvbnN0IHRvdGFsID0gU3RyaW5nKE51bWJlcihwcmluY2lwYWwpICsgTnVtYmVyKGludGVyZXN0KSk7CgogICAgY29uc3QgcHJvdmlkZXJEZXNjcmlwdG9yID0gewogICAgICBpbWFnZXM6IFsKICAgICAgICB7IHVybDogImh0dHBzOi8vcGxhY2Vob2xkLmNvLzMwMHgxMDA/dGV4dD1CYW5rKzEiLCBzaXplX3R5cGU6ICJzbSIgfSwKICAgICAgXSwKICAgICAgbmFtZTogIkJhbmsgMSIsCiAgICAgIHNob3J0X2Rlc2M6ICJCYW5rIDEgTHRkIiwKICAgICAgbG9uZ19kZXNjOiAiQmFuayAxIEx0ZCwgSW5kaWEuIiwKICAgIH07CgogICAgY29uc3QgbG9hbkluZm9UYWcgPSB7CiAgICAgIGRlc2NyaXB0b3I6IHsgY29kZTogIkxPQU5fSU5GTyIsIG5hbWU6ICJJbmZvcm1hdGlvbiIgfSwKICAgICAgbGlzdDogWwogICAgICAgIHsgZGVzY3JpcHRvcjogeyBjb2RlOiAiSU5URVJFU1RfUkFURSIsIG5hbWU6ICJJbnRlcmVzdCBSYXRlIiwgc2hvcnRfZGVzYzogIkludGVyZXN0IFJhdGUiIH0sIHZhbHVlOiAiMTIgJSIgfSwKICAgICAgICB7IGRlc2NyaXB0b3I6IHsgY29kZTogIlJFUEFZTUVOVF9GUkVRVUVOQ1kiLCBuYW1lOiAiUmVwYXltZW50IEZyZXF1ZW5jeSIsIHNob3J0X2Rlc2M6ICJSZXBheW1lbnQgRnJlcXVlbmN5IGJ5IGJvcnJvd2VyIiB9LCB2YWx1ZTogIlAxTSIgfSwKICAgICAgICB7IGRlc2NyaXB0b3I6IHsgY29kZTogIkxUVl9QRVJDRU5UIiwgbmFtZTogImx0dl9wZXJjZW50IiB9LCB2YWx1ZTogIjYwICUiIH0sCiAgICAgIF0sCiAgICB9OwoKICAgIGNvbnN0IGl0ZW0gPSB7CiAgICAgIGlkOiAiSVRFTV9JRF9MQU1GX0RSQVdET1dOIiwKICAgICAgcGFyZW50X2l0ZW1faWQ6ICJJVEVNX0lEX0xBTUZfNSIsCiAgICAgIGRlc2NyaXB0b3I6IHsgY29kZTogIkxPQU4iLCBuYW1lOiAiTEFNRiAtIERyYXdkb3duIiB9LAogICAgICBjYXRlZ29yeV9pZHM6IFsiMTAxMTE4IiwgIjEwNDEyNyIsICIxMDExMTkiXSwKICAgICAgZnVsZmlsbG1lbnRfaWRzOiBbIkYxOV9EUkFXRE9XTiJdLAogICAgICBwcmljZTogeyBjdXJyZW5jeTogIklOUiIsIHZhbHVlOiB0b3RhbCB9LAogICAgICB0YWdzOiBbbG9hbkluZm9UYWddLAogICAgfTsKCiAgICBjb25zdCBmdWxmaWxsbWVudCA9IHsKICAgICAgaWQ6ICJGMTlfRFJBV0RPV04iLAogICAgICB0eXBlOiAiRFJBV0RPV04iLAogICAgICBzdG9wczogWwogICAgICAgIHsKICAgICAgICAgIGlkOiAiMSIsCiAgICAgICAgICB0eXBlOiAiRFJBV0RPV05fQVBQUk9WQUwiLAogICAgICAgICAgaW5zdHJ1Y3Rpb25zOiB7IG5hbWU6ICJEcmF3ZG93biBBcHByb3ZhbCIsIGNvZGU6ICJQRU5ESU5HIiwgc2hvcnRfZGVzYzogIlNob3J0IGRlc2MgRHJhd2Rvd24gQXBwcm92YWwiIH0sCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICBpZDogIjIiLAogICAgICAgICAgdHlwZTogIkNPTlNFTlRfUkVRVUlSRUQiLAogICAgICAgICAgaW5zdHJ1Y3Rpb25zOiB7IG5hbWU6ICJDb25zZW50IFJlcXVpcmVkIiwgY29kZTogIlBFTkRJTkciLCBzaG9ydF9kZXNjOiAiU2hvcnQgZGVzYyBhYm91dCB1c2VyIGNvbnNlbnQiIH0sCiAgICAgICAgICBwYXJlbnRfc3RvcF9pZDogIjEiLAogICAgICAgIH0sCiAgICAgIF0sCiAgICAgIHN0YXRlOiB7IGRlc2NyaXB0b3I6IHsgY29kZTogIklOSVRJQVRFRCIgfSB9LAogICAgfTsKCiAgICBjb25zdCBxdW90ZSA9IHsKICAgICAgaWQ6IGBEUkFXRE9XTl9MRUFEX0lEXyR7dXVpZHY0KCl9YCwKICAgICAgcHJpY2U6IHsgY3VycmVuY3k6ICJJTlIiLCB2YWx1ZTogdG90YWwgfSwKICAgICAgYnJlYWt1cDogWwogICAgICAgIHsgdGl0bGU6ICJQUklOQ0lQQUxfQU1PVU5UIiwgcHJpY2U6IHsgdmFsdWU6IHByaW5jaXBhbCwgY3VycmVuY3k6ICJJTlIiIH0gfSwKICAgICAgICB7IHRpdGxlOiAiSU5URVJFU1RfQU1PVU5UIiwgcHJpY2U6IHsgdmFsdWU6IGludGVyZXN0LCBjdXJyZW5jeTogIklOUiIgfSB9LAogICAgICBdLAogICAgICB0dGw6ICJQMTVEIiwKICAgIH07CgogICAgY29uc3QgcGF5bWVudCA9IHsKICAgICAgaWQ6ICJEUkFXRE9XTl9ESVNCVVJTTUVOVF9JRF8xIiwKICAgICAgdHlwZTogIk9OX0ZVTEZJTExNRU5UIiwKICAgICAgY29sbGVjdGVkX2J5OiAiQ09OU1VNRVIiLAogICAgICBzdGF0dXM6ICJOT1QtUEFJRCIsCiAgICAgIHRpbWU6IHsgbGFiZWw6ICJEUkFXRE9XTiIgfSwKICAgICAgcGFyYW1zOiB7CiAgICAgICAgYmFua19hY2NvdW50X251bWJlcjogIlhYWFhYWFhYIiwKICAgICAgICBiYW5rX2NvZGU6ICJYWFhYWFhYWCIsCiAgICAgICAgYW1vdW50OiBwcmluY2lwYWwsCiAgICAgICAgY3VycmVuY3k6ICJJTlIiLAogICAgICB9LAogICAgfTsKCiAgICBkZWZhdWx0UGF5bG9hZC5tZXNzYWdlID0gewogICAgICBvcmRlcjogewogICAgICAgIHJlZl9vcmRlcl9pZHM6IFtiYXNlT3JkZXJJZF0sCiAgICAgICAgcHJvdmlkZXI6IHsgaWQ6IHByb3ZpZGVySWQsIGRlc2NyaXB0b3I6IHByb3ZpZGVyRGVzY3JpcHRvciB9LAogICAgICAgIGl0ZW1zOiBbaXRlbV0sCiAgICAgICAgZnVsZmlsbG1lbnRzOiBbZnVsZmlsbG1lbnRdLAogICAgICAgIHF1b3RlLAogICAgICAgIHBheW1lbnRzOiBbcGF5bWVudF0sCiAgICAgIH0sCiAgICB9OwogICAgcmV0dXJuIGRlZmF1bHRQYXlsb2FkOwogIH0gY2F0Y2ggKGVycm9yKSB7CiAgICBjb25zb2xlLmVycm9yKCJFcnJvciBpbiBnZW5lcmF0ZSgpOiIsIGVycm9yKTsKICAgIHJldHVybiBkZWZhdWx0UGF5bG9hZDsKICB9Cn0K
       validate: ZnVuY3Rpb24gdmFsaWRhdGUodGFyZ2V0UGF5bG9hZCwgc2Vzc2lvbkRhdGEpIHsKCiAgY29uc3QgbWVzc2FnZSA9IHRhcmdldFBheWxvYWQubWVzc2FnZTsKICBjb25zdCBvcmRlciA9IG1lc3NhZ2Uub3JkZXI7CiAgY29uc3QgcGF5bWVudCA9IG9yZGVyLnBheW1lbnRzPy5bMF07CgogIC8vIENyb3NzLXN0ZXAgdmVyaWZpY2F0aW9uIChza2lwcGVkIHdoZW4gdGhlIHBheWxvYWQgYmVsb25ncyB0byBhbm90aGVyIHRyYW5zYWN0aW9uKQogIGNvbnN0IGFjdGl2ZVR4SWQgPSBzZXNzaW9uRGF0YS50cmFuc2FjdGlvbklkPy5bMF07CiAgY29uc3Qgc2tpcENyb3NzU3RlcCA9IEJvb2xlYW4oYWN0aXZlVHhJZCkgJiYgdGFyZ2V0UGF5bG9hZD8uY29udGV4dD8udHJhbnNhY3Rpb25faWQgIT09IGFjdGl2ZVR4SWQ7CgogIGlmICghc2tpcENyb3NzU3RlcCkgewogICAgY29uc3QgYmFzZU9yZGVyID0gc2Vzc2lvbkRhdGEuY29tcGxldGVkX29yZGVyPy5bMF07CiAgICBpZiAoYmFzZU9yZGVyICYmIGJhc2VPcmRlci5wcm92aWRlciAmJiBvcmRlci5wcm92aWRlci5pZCAhPT0gYmFzZU9yZGVyLnByb3ZpZGVyLmlkKSB7CiAgICAgIHJldHVybiB7IHZhbGlkOiBmYWxzZSwgY29kZTogNDAwLCBkZXNjcmlwdGlvbjogIlByb3ZpZGVyIElEIGRvZXMgbm90IG1hdGNoIHRoZSBiYXNlIG9yZGVyIHByb3ZpZGVyIiB9OwogICAgfQoKICAgIGNvbnN0IGV4cGVjdGVkUmVmID0gc2Vzc2lvbkRhdGEuZHJhd2Rvd25fcmVmX29yZGVyX2lkPy5bMF07CiAgICBpZiAoZXhwZWN0ZWRSZWYgJiYgb3JkZXIucmVmX29yZGVyX2lkcz8uWzBdICE9PSBleHBlY3RlZFJlZikgewogICAgICByZXR1cm4geyB2YWxpZDogZmFsc2UsIGNvZGU6IDQwMCwgZGVzY3JpcHRpb246ICJyZWZfb3JkZXJfaWRzWzBdIGRvZXMgbm90IG1hdGNoIHRoZSBiYXNlIG9yZGVyIHJlZmVyZW5jZWQgaW4gaW5pdCIgfTsKICAgIH0KCiAgICBjb25zdCBleHBlY3RlZEFtb3VudCA9IHNlc3Npb25EYXRhLmRyYXdkb3duX2Ftb3VudD8uWzBdOwogICAgaWYgKGV4cGVjdGVkQW1vdW50ICYmIHBheW1lbnQucGFyYW1zLmFtb3VudCAhPT0gZXhwZWN0ZWRBbW91bnQpIHsKICAgICAgcmV0dXJuIHsgdmFsaWQ6IGZhbHNlLCBjb2RlOiA0MDAsIGRlc2NyaXB0aW9uOiAiRGlzYnVyc2VtZW50IGFtb3VudCBkb2VzIG5vdCBtYXRjaCB0aGUgYW1vdW50IHJlcXVlc3RlZCBpbiBpbml0IiB9OwogICAgfQogIH0KCiAgcmV0dXJuIHsgdmFsaWQ6IHRydWUsIGNvZGU6IDIwMCwgZGVzY3JpcHRpb246ICJWYWxpZCByZXF1ZXN0IiB9Owp9Cg==
       requirements: ZnVuY3Rpb24gbWVldHNSZXF1aXJlbWVudHMoc2Vzc2lvbkRhdGEpIHsKCgogIGlmICghc2Vzc2lvbkRhdGEudHJhbnNhY3Rpb25JZD8ubGVuZ3RoKSB7CiAgICByZXR1cm4geyB2YWxpZDogZmFsc2UsIGNvZGU6IDQwMCwgZGVzY3JpcHRpb246ICJNaXNzaW5nIHRyYW5zYWN0aW9uIElEIGluIHNlc3Npb24iIH07CiAgfQoKICBpZiAoIXNlc3Npb25EYXRhLmRyYXdkb3duX3JlZl9vcmRlcl9pZD8ubGVuZ3RoKSB7CiAgICByZXR1cm4geyB2YWxpZDogZmFsc2UsIGNvZGU6IDQwMCwgZGVzY3JpcHRpb246ICJNaXNzaW5nIGRyYXdkb3duX3JlZl9vcmRlcl9pZCBpbiBzZXNzaW9uIOKAlCBpbml0IGhhcyBub3QgY29tcGxldGVkIiB9OwogIH0KCiAgaWYgKCFzZXNzaW9uRGF0YS5kcmF3ZG93bl9hbW91bnQ/Lmxlbmd0aCkgewogICAgcmV0dXJuIHsgdmFsaWQ6IGZhbHNlLCBjb2RlOiA0MDAsIGRlc2NyaXB0aW9uOiAiTWlzc2luZyBkcmF3ZG93bl9hbW91bnQgaW4gc2Vzc2lvbiDigJQgaW5pdCBoYXMgbm90IGNvbXBsZXRlZCIgfTsKICB9CgogIHJldHVybiB7IHZhbGlkOiB0cnVlLCBjb2RlOiAyMDAsIGRlc2NyaXB0aW9uOiAiUmVxdWlyZW1lbnRzIG1ldCIgfTsKfQo=
       defaultPayload:
@@ -186,11 +186,11 @@ steps:
               id: PROVIDER_ID
               descriptor:
                 images:
-                - url: https://www.icicibank.com/content/dam/icicibank/india/assets/images/header/logo.png
+                - url: https://placehold.co/300x100?text=Bank+1
                   size_type: sm
-                name: ICICI Bank
-                short_desc: ICICI Bank Ltd
-                long_desc: ICICI Bank Ltd, India.
+                name: Bank 1
+                short_desc: Bank 1 Ltd
+                long_desc: Bank 1 Ltd, India.
             items:
             - id: ITEM_ID_LAMF_DRAWDOWN
               parent_item_id: ITEM_ID_LAMF_5
@@ -427,11 +427,11 @@ steps:
               id: PROVIDER_ID
               descriptor:
                 images:
-                - url: https://www.icicibank.com/content/dam/icicibank/india/assets/images/header/logo.png
+                - url: https://placehold.co/300x100?text=Bank+1
                   size_type: sm
-                name: ICICI Bank
-                short_desc: ICICI Bank Ltd
-                long_desc: ICICI Bank Ltd, India.
+                name: Bank 1
+                short_desc: Bank 1 Ltd
+                long_desc: Bank 1 Ltd, India.
             items:
             - id: ITEM_ID_LAMF_DRAWDOWN
               parent_item_id: ITEM_ID_LAMF_5
@@ -587,11 +587,11 @@ steps:
               id: PROVIDER_ID
               descriptor:
                 images:
-                - url: https://www.icicibank.com/content/dam/icicibank/india/assets/images/header/logo.png
+                - url: https://placehold.co/300x100?text=Bank+1
                   size_type: sm
-                name: ICICI Bank
-                short_desc: ICICI Bank Ltd
-                long_desc: ICICI Bank Ltd, India.
+                name: Bank 1
+                short_desc: Bank 1 Ltd
+                long_desc: Bank 1 Ltd, India.
             items:
             - id: ITEM_ID_LAMF_DRAWDOWN
               parent_item_id: ITEM_ID_LAMF_5
@@ -711,11 +711,11 @@ steps:
             provider:
               descriptor:
                 images:
-                - url: https://www.icicibank.com/content/dam/icicibank/india/assets/images/header/logo.png
+                - url: https://placehold.co/300x100?text=Bank+1
                   size_type: sm
-                name: ICICI Bank
-                short_desc: ICICI Bank Ltd
-                long_desc: ICICI Bank Ltd, India.
+                name: Bank 1
+                short_desc: Bank 1 Ltd
+                long_desc: Bank 1 Ltd, India.
               tags:
               - descriptor:
                   code: CONTACT_INFO
@@ -724,11 +724,11 @@ steps:
                 - descriptor:
                     code: GRO_NAME
                     name: Gro name
-                  value: ICICI
+                  value: BANK1
                 - descriptor:
                     code: GRO_EMAIL
                     name: Gro email
-                  value: lifeline@iciciprulife.com
+                  value: lifeline@bank1.example.com
                 - descriptor:
                     code: GRO_CONTACT_NUMBER
                     name: Gro contact number
@@ -736,7 +736,7 @@ steps:
                 - descriptor:
                     code: CUSTOMER_SUPPORT_LINK
                     name: Customer support link
-                  value: https://buy.iciciprulife.com/buy/GrievanceRedStep.htm?execution=e1s1
+                  value: https://bank1.example.com/grievance/redressal?execution=e1s1
                 - descriptor:
                     code: CUSTOMER_SUPPORT_CONTACT_NUMBER
                     name: Customer support contact number
@@ -744,7 +744,7 @@ steps:
                 - descriptor:
                     code: CUSTOMER_SUPPORT_EMAIL
                     name: Customer support email
-                  value: customer.care@icicibank.com
+                  value: customer.care@bank1.example.com
               - descriptor:
                   code: LSP_INFO
                   name: Lsp Info
@@ -752,11 +752,11 @@ steps:
                 - descriptor:
                     code: LSP_NAME
                     name: Lsp name
-                  value: ICICI_LSP
+                  value: BANK1_LSP
                 - descriptor:
                     code: LSP_EMAIL
                     name: Lsp email
-                  value: lsp@iciciprulife.com
+                  value: lsp@bank1.example.com
                 - descriptor:
                     code: LSP_CONTACT_NUMBER
                     name: Lsp contact number
@@ -843,7 +843,7 @@ steps:
                     code: TNC_LINK
                     name: Terms & Conditions
                     short_desc: Terms and Conditions
-                  value: https://icicibank.com/loan/tnc.html
+                  value: https://bank1.example.com/loan/tnc.html
                 - descriptor:
                     code: COOL_OFF_PERIOD
                     name: cool off period
@@ -853,7 +853,7 @@ steps:
                     code: KFS_LINK
                     name: Key Facts Statement Link
                     short_desc: A link provided by the BPP points to a Key Fact Statement (KFS) document related to a loan. When accessed, the document is returned in text/html format, with the loan details organized in a standard HTML table. This format makes it easy for the buyer's app to read and reformat the information as needed. For more details, refer to the \"KFS_LINK format\" document in the \"feature-ui\" section.
-                  value: https://icicibank.com/loan/kfs-terms
+                  value: https://bank1.example.com/loan/kfs-terms
                 - descriptor:
                     code: LTV_PERCENT
                     name: ltv_percent
@@ -869,7 +869,7 @@ steps:
                 - descriptor:
                     code: AMC_CODE
                     name: amc code
-                  value: ICICIPRU
+                  value: BANK1PRU
                 - descriptor:
                     code: SCHEME_CODE
                     name: scheme_code
@@ -1093,11 +1093,11 @@ steps:
               id: PROVIDER_ID
               descriptor:
                 images:
-                - url: https://www.icicibank.com/content/dam/icicibank/india/assets/images/header/logo.png
+                - url: https://placehold.co/300x100?text=Bank+1
                   size_type: sm
-                name: ICICI Bank
-                short_desc: ICICI Bank Ltd
-                long_desc: ICICI Bank Ltd, India.
+                name: Bank 1
+                short_desc: Bank 1 Ltd
+                long_desc: Bank 1 Ltd, India.
               tags:
               - descriptor:
                   code: CONTACT_INFO
@@ -1106,11 +1106,11 @@ steps:
                 - descriptor:
                     code: GRO_NAME
                     name: Gro name
-                  value: ICICI
+                  value: BANK1
                 - descriptor:
                     code: GRO_EMAIL
                     name: Gro email
-                  value: lifeline@iciciprulife.com
+                  value: lifeline@bank1.example.com
                 - descriptor:
                     code: GRO_CONTACT_NUMBER
                     name: Gro contact number
@@ -1118,7 +1118,7 @@ steps:
                 - descriptor:
                     code: CUSTOMER_SUPPORT_LINK
                     name: Customer support link
-                  value: https://buy.iciciprulife.com/buy/GrievanceRedStep.htm?execution=e1s1
+                  value: https://bank1.example.com/grievance/redressal?execution=e1s1
                 - descriptor:
                     code: CUSTOMER_SUPPORT_CONTACT_NUMBER
                     name: Customer support contact number
@@ -1126,7 +1126,7 @@ steps:
                 - descriptor:
                     code: CUSTOMER_SUPPORT_EMAIL
                     name: Customer support email
-                  value: customer.care@icicibank.com
+                  value: customer.care@bank1.example.com
               - descriptor:
                   code: LSP_INFO
                   name: Lsp Info
@@ -1134,11 +1134,11 @@ steps:
                 - descriptor:
                     code: LSP_NAME
                     name: Lsp name
-                  value: ICICI_LSP
+                  value: BANK1_LSP
                 - descriptor:
                     code: LSP_EMAIL
                     name: Lsp email
-                  value: lsp@iciciprulife.com
+                  value: lsp@bank1.example.com
                 - descriptor:
                     code: LSP_CONTACT_NUMBER
                     name: Lsp contact number
@@ -1225,7 +1225,7 @@ steps:
                     code: TNC_LINK
                     name: Terms & Conditions
                     short_desc: Terms and Conditions
-                  value: https://icicibank.com/loan/tnc.html
+                  value: https://bank1.example.com/loan/tnc.html
                 - descriptor:
                     code: COOL_OFF_PERIOD
                     name: cool off period
@@ -1235,7 +1235,7 @@ steps:
                     code: KFS_LINK
                     name: Key Facts Statement Link
                     short_desc: A link provided by the BPP points to a Key Fact Statement (KFS) document related to a loan. When accessed, the document is returned in text/html format, with the loan details organized in a standard HTML table. This format makes it easy for the buyer's app to read and reformat the information as needed. For more details, refer to the \"KFS_LINK format\" document in the \"feature-ui\" section.
-                  value: https://icicibank.com/loan/kfs-terms
+                  value: https://bank1.example.com/loan/kfs-terms
                 - descriptor:
                     code: LTV_PERCENT
                     name: ltv_percent
@@ -1251,7 +1251,7 @@ steps:
                 - descriptor:
                     code: AMC_CODE
                     name: amc code
-                  value: ICICIPRU
+                  value: BANK1PRU
                 - descriptor:
                     code: SCHEME_CODE
                     name: scheme_code
