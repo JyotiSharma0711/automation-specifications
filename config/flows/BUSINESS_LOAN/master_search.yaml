@@ -120,16 +120,16 @@ steps:
         message:
           catalog:
             descriptor:
-              name: ICICI Bank
+              name: Bank 1
             providers:
               - id: PROVIDER_ID
                 descriptor:
                   images:
-                    - url: https://www.icicibank.com/content/dam/icicibank/india/assets/images/header/logo.png
+                    - url: https://placehold.co/300x100?text=Bank+1
                       size_type: sm
-                  name: ICICI Bank
-                  short_desc: ICICI Bank Ltd
-                  long_desc: ICICI Bank Ltd, India.
+                  name: Bank 1
+                  short_desc: Bank 1 Ltd
+                  long_desc: Bank 1 Ltd, India.
                 categories:
                   - id: "101110"
                     descriptor:
@@ -704,11 +704,11 @@ steps:
                       - descriptor:
                           code: GRO_NAME
                           name: Gro name
-                        value: ICICI
+                        value: BANK1
                       - descriptor:
                           code: GRO_EMAIL
                           name: Gro email
-                        value: lifeline@iciciprulife.com
+                        value: lifeline@bank1.example.com
                       - descriptor:
                           code: GRO_CONTACT_NUMBER
                           name: Gro contact number
@@ -716,7 +716,7 @@ steps:
                       - descriptor:
                           code: CUSTOMER_SUPPORT_LINK
                           name: Customer support link
-                        value: https://buy.iciciprulife.com/buy/GrievanceRedStep.htm?execution=e1s1
+                        value: https://bank1.example.com/grievance/redressal?execution=e1s1
                       - descriptor:
                           code: CUSTOMER_SUPPORT_CONTACT_NUMBER
                           name: Customer support contact number
@@ -724,7 +724,7 @@ steps:
                       - descriptor:
                           code: CUSTOMER_SUPPORT_EMAIL
                           name: Customer support email
-                        value: customer.care@icicibank.com
+                        value: customer.care@bank1.example.com
                   - descriptor:
                       code: LSP_INFO
                       name: Lsp Info
@@ -732,11 +732,11 @@ steps:
                       - descriptor:
                           code: LSP_NAME
                           name: Lsp name
-                        value: ICICI_LSP
+                        value: BANK1_LSP
                       - descriptor:
                           code: LSP_EMAIL
                           name: Lsp email
-                        value: lsp@iciciprulife.com
+                        value: lsp@bank1.example.com
                       - descriptor:
                           code: LSP_CONTACT_NUMBER
                           name: Lsp contact number
@@ -791,16 +791,16 @@ steps:
           message:
             catalog:
               descriptor:
-                name: ICICI Bank
+                name: Bank 1
               providers:
                 - id: PROVIDER_ID
                   descriptor:
                     images:
-                      - url: https://www.icicibank.com/content/dam/icicibank/india/assets/images/header/logo.png
+                      - url: https://placehold.co/300x100?text=Bank+1
                         size_type: sm
-                    name: ICICI Bank
-                    short_desc: ICICI Bank Ltd
-                    long_desc: ICICI Bank Ltd, India.
+                    name: Bank 1
+                    short_desc: Bank 1 Ltd
+                    long_desc: Bank 1 Ltd, India.
                   categories:
                     - id: "101110"
                       descriptor:
@@ -1375,11 +1375,11 @@ steps:
                         - descriptor:
                             code: GRO_NAME
                             name: Gro name
-                          value: ICICI
+                          value: BANK1
                         - descriptor:
                             code: GRO_EMAIL
                             name: Gro email
-                          value: lifeline@iciciprulife.com
+                          value: lifeline@bank1.example.com
                         - descriptor:
                             code: GRO_CONTACT_NUMBER
                             name: Gro contact number
@@ -1387,7 +1387,7 @@ steps:
                         - descriptor:
                             code: CUSTOMER_SUPPORT_LINK
                             name: Customer support link
-                          value: https://buy.iciciprulife.com/buy/GrievanceRedStep.htm?execution=e1s1
+                          value: https://bank1.example.com/grievance/redressal?execution=e1s1
                         - descriptor:
                             code: CUSTOMER_SUPPORT_CONTACT_NUMBER
                             name: Customer support contact number
@@ -1395,7 +1395,7 @@ steps:
                         - descriptor:
                             code: CUSTOMER_SUPPORT_EMAIL
                             name: Customer support email
-                          value: customer.care@icicibank.com
+                          value: customer.care@bank1.example.com
                     - descriptor:
                         code: LSP_INFO
                         name: Lsp Info
@@ -1403,11 +1403,11 @@ steps:
                         - descriptor:
                             code: LSP_NAME
                             name: Lsp name
-                          value: ICICI_LSP
+                          value: BANK1_LSP
                         - descriptor:
                             code: LSP_EMAIL
                             name: Lsp email
-                          value: lsp@iciciprulife.com
+                          value: lsp@bank1.example.com
                         - descriptor:
                             code: LSP_CONTACT_NUMBER
                             name: Lsp contact number
