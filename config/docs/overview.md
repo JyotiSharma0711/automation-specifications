@@ -4,7 +4,7 @@
 
 ## Overview
 
-Business Loans (BL) on ONDC currently cover unsecured business term loans for Sole Proprietors, Partnerships, Private Limited Companies, and other registered MSMEs. The protocol spans the full lifecycle: digital application, underwriting and offer generation, KYC and sanction, disbursal, and post-disbursal servicing through to closure. Lines of credit and working capital facilities are not currently live on BL, so this guide covers term loans only.
+Business Loans means (BL) on ONDC currently cover unsecured business term loans for Sole Proprietors, Partnerships, Private Limited Companies, and other registered MSMEs. The protocol spans the full lifecycle: digital application, underwriting and offer generation, KYC and sanction, disbursal, and post-disbursal servicing through to closure. Lines of credit and working capital facilities are not currently live on BL, so this guide covers term loans only.
 
 Each lender independently manages its own BL products, underwriting, pricing, and servicing. ONDC enables these lenders and lending apps to connect through a common, open protocol instead of building separate integrations with each other. A lending app integrates with the ONDC network as a Loan Service Provider (LSP) and can discover and offer BL products from participating lenders. Lenders integrate once with the network to make their BL products available to participating lending apps.
 
