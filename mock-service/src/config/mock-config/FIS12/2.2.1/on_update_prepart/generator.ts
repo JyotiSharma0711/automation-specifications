@@ -10,7 +10,7 @@
  */
 
 import { loadMockSessionData } from "../../../../../services/data-services";
-import { injectSettlementAmount, injectLoanDetails, applyPrepartInstallmentStatuses, injectBuyerFinderFees } from "../settlement-utils";
+import { injectSettlementAmount, injectLoanDetails, applyPrepartInstallmentStatuses, injectBuyerFinderFees, syncQuotePriceWithBreakup } from "../settlement-utils";
 export async function onUpdateDefaultGenerator(existingPayload: any, sessionData: any) {
   // Update context timestamp
   if (existingPayload.context) {
@@ -123,6 +123,7 @@ export async function onUpdateDefaultGenerator(existingPayload: any, sessionData
   sessionData.form_data = form_data
   // ── Dynamic Loan Details: quote breakup + item tags ───────────────────────────
   injectLoanDetails(existingPayload, sessionData);
+  syncQuotePriceWithBreakup(existingPayload);
   applyPrepartInstallmentStatuses(existingPayload, sessionData, false);
   // ── Dynamic SETTLEMENT_AMOUNT ──────────────────────────────────────────────
   injectSettlementAmount(existingPayload, sessionData);
