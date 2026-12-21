@@ -1282,6 +1282,7 @@ flows:
     tags:
       - WORKBENCH
       - WITH_AA
+      - REPORTABLE
       # - REPORTABLE
     description: End-to-end purchase finance journey where a buyer discovers financing options, completes Account Aggregator consent and financial data sharing,selects a lender, and initiates the financing against a purchase. The flow exercises offer discovery, form capture, loan initiation, confirmation, and subsequent status updates through fulfillment.
     config:
@@ -1312,6 +1313,7 @@ flows:
     tags:
       - WORKBENCH
       - WITHOUT_AA
+      - REPORTABLE
       # - REPORTABLE
     description: A purchase finance journey without Account Aggregator, where the buyer discovers financing offers, selects a lender, completes form-based eligibility and KYC capture, initiates the loan, and confirms the financed purchase through to post-order updates.
     config:
@@ -1342,6 +1344,7 @@ flows:
     tags:
       - WORKBENCH
       - WITHOUT_AA
+      - REPORTABLE
       # - REPORTABLE
     description: A buyer-side purchase finance journey where the participant discovers financing options, is redirected once to an Account Aggregator for consent and data sharing, and then completes lender selection, onboarding, loan initiation, confirmation, and subsequent status updates end to end.
     config:
@@ -1372,6 +1375,7 @@ flows:
     tags:
       - WORKBENCH
       - WITHOUT_AA
+      - REPORTABLE
       # - REPORTABLE
     description: End-to-end purchase finance journey without Account Aggregator, where the buyer searches and compares financing offers, completes the lender's single redirection application flow, and proceeds through selection, dynamic form capture, init, confirm, and post-confirmation updates. It exercises a reportable purchase finance transaction from discovery to fulfillment and status tracking.
     config:
