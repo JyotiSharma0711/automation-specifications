@@ -177,13 +177,14 @@ export interface LoanDetails {
 export function calculateLoanDetails(sessionData: any, existingPayload?: any): LoanDetails {
     console.log("sessionDataform_dataaaa", JSON.stringify(sessionData?.form_data))
     console.log("sessionDataaaa", JSON.stringify(sessionData))
+    // Guard against NaN: empty/non-numeric form or session values must not poison quote.price
     const downPayment = parseFloat(
         sessionData?.form_data?.down_payment_form?.updateDownpayment
         ?? sessionData?.down_payment
         ?? "0"
-    );
+    ) || 0;
 
-    const loanAmount = parseFloat(sessionData?.loan_amount ?? "70000");
+    const loanAmount = parseFloat(sessionData?.loan_amount ?? "70000") || 70000;
     const principalAmount = loanAmount - downPayment;
 
     let processingFee = 0;
@@ -307,6 +308,9 @@ export function injectLoanDetails(existingPayload: any, sessionData: any, detail
         const insuranceCharges = parseFloat((quote.breakup || []).find((b: any) => b.title === "INSURANCE_CHARGES")?.price?.value || "0");
         const totalLoan = d.principalAmount + d.totalInterest + processingFee + insuranceCharges;
         quote.price = { currency: "INR", value: String(Math.round(totalLoan)) };
+        // Keep session in sync so SETTLEMENT_AMOUNT (percent type = % of quote price) is computed
+        // from the final quote, not the stale one saved at on_select.
+        sessionData.quote_price = String(Math.round(totalLoan));
         console.log("[settlement-utils] Updated quote.price:", totalLoan);
     }
 
@@ -2065,4 +2069,22 @@ export function generateUpdatePayments(
         `outstandingInterest=${outstandingInterest}, specialCharge=${specialCharge}, ` +
         `specialPaymentAmount=${specialPaymentAmount}`
     );
+}
+
+
+/**
+ * Pre-part payment quotes carry PRE_PAYMENT_CHARGE / OUTSTANDING_PRINCIPAL / OUTSTANDING_INTEREST
+ * lines in quote.breakup, which the validator counts toward quote.price.value (NET_DISBURSED_AMOUNT is
+ * informational and excluded). injectLoanDetails resets quote.price to principal+interest+fees only,
+ * so re-sync it here after injectLoanDetails.
+ */
+export function syncQuotePriceWithBreakup(existingPayload: any): void {
+    const quote = existingPayload?.message?.order?.quote;
+    if (!quote || !Array.isArray(quote.breakup)) return;
+    const total = quote.breakup.reduce((sum: number, b: any) => {
+        if ((b?.title || "").toUpperCase() === "NET_DISBURSED_AMOUNT") return sum;
+        const v = parseFloat(b?.price?.value);
+        return sum + (Number.isNaN(v) ? 0 : v);
+    }, 0);
+    quote.price = { currency: quote.price?.currency || "INR", value: String(Math.round(total)) };
 }
