@@ -81,9 +81,9 @@ steps:
           context:
             domain: ONDC:FIS14
             action: search
-            timestamp: 2026-09-03T09:32:47.199Z
+            timestamp: 2026-12-23T07:55:14.722Z
             transaction_id: fa3d9290-0991-4a10-8ac2-4012f7d58d3f
-            message_id: 99df8a94-937d-4a07-9e73-9b1b62b80a70
+            message_id: dfb5687c-ba0d-4cb7-86a8-a139a6af510a
             bap_id: bap.example.com
             bap_uri: https://bap.example.com
             ttl: PT30S
@@ -141,437 +141,517 @@ steps:
       requirements: LyoqCiAqIENoZWNrcyBpZiB0aGUgcmVxdWlyZW1lbnRzIGZvciBwcm9jZWVkaW5nIHdpdGggdGhlIEFQSSBjYWxsIGFyZSBtZXQuCiAqIAogKiBAcGFyYW0ge09iamVjdH0gc2Vzc2lvbkRhdGEgLSBEYXRhIGNvbGxlY3RlZCBmcm9tIHByZXZpb3VzIHRyYW5zYWN0aW9uIHN0ZXBzLgogKiAKICogQHJldHVybnMge09iamVjdH0geyB2YWxpZDogYm9vbGVhbiwgY29kZTogbnVtYmVyLCBkZXNjcmlwdGlvbjogc3RyaW5nIH0KICovCmZ1bmN0aW9uIG1lZXRzUmVxdWlyZW1lbnRzKHNlc3Npb25EYXRhKSB7CiAgcmV0dXJuIHsgdmFsaWQ6IHRydWUsIGNvZGU6IDIwMCwgZGVzY3JpcHRpb246ICJSZXF1aXJlbWVudHMgbWV0IiB9Owp9
       defaultPayload:
         context:
-          action: on_search
-          bap_id: workbench.ondc.tech
-          bap_uri: https://workbench.ondc.tech/api-service/ONDC:FIS14/2.1.0/buyer
-          bpp_id: workbench.ondc.tech
-          bpp_uri: https://workbench.ondc.tech/api-service/ONDC:FIS14/2.1.0/seller
-          domain: ONDC:FIS14
           location:
-            city:
-              code: "*"
             country:
               code: IND
-          message_id: b1c67d46-dd56-43e1-a810-ad9053e6a3d5
-          timestamp: 2026-08-17T05:46:04.260Z
-          transaction_id: c39fb357-c1de-4652-a72b-4f1a0e464dc3
-          ttl: PT30S
+            city:
+              code: "*"
+          domain: ONDC:FIS14
+          timestamp: 2023-05-25T05:23:03.443Z
+          bap_id: api.buyerapp.com
+          bap_uri: https://api.buyerapp.com/ondc
+          transaction_id: a9aaecca-10b7-4d19-b640-b047a7c62196
+          message_id: bb579fb8-cb82-4824-be12-fcbc405b6608
           version: 2.1.0
+          ttl: PT10M
+          bpp_id: api.sellerapp.com
+          bpp_uri: https://api.sellerapp.com/ondc
+          action: on_search
         message:
           catalog:
             descriptor:
               name: BPP Name
             providers:
-              - categories:
-                  - descriptor:
-                      code: MUTUAL_FUNDS
-                      name: Mutual Funds
-                    id: CAT_MUTUAL_FUNDS_2235c0b9-d35c-4449-9a74-224c4061a830
-                  - descriptor:
-                      code: OPEN_ENDED
-                      name: Open Ended
-                    id: CAT_OPEN_ENDED_31ac353d-03b4-4acc-8a7e-2c2aa19f34ec
-                    parent_category_id: CAT_MUTUAL_FUNDS_2235c0b9-d35c-4449-9a74-224c4061a830
-                  - descriptor:
-                      code: OPEN_ENDED_EQUITY
-                      name: Equity
-                    id: CAT_OPEN_ENDED_EQUITY_7e4db459-167f-434f-8714-11d478a7b173
-                    parent_category_id: CAT_OPEN_ENDED_31ac353d-03b4-4acc-8a7e-2c2aa19f34ec
-                  - descriptor:
-                      code: OPEN_ENDED_EQUITY_MIDCAP
-                      name: Mid Cap Fund
-                    id: CAT_OPEN_ENDED_EQUITY_MIDCAP_86ae1811-48c0-446b-ad8c-0a4d96427900
-                    parent_category_id: CAT_OPEN_ENDED_EQUITY_7e4db459-167f-434f-8714-11d478a7b173
+              - id: sellerapp_id
                 descriptor:
                   name: Seller App Name
-                fulfillments:
-                  - id: FF_LUMPSUM_9d4c7bcd-3baf-4e8b-91fb-82fdf4666d26
-                    tags:
-                      - descriptor:
-                          code: THRESHOLDS
-                          name: Thresholds
-                        display: true
-                        list:
-                          - descriptor:
-                              code: AMOUNT_MIN
-                              name: Amount Minimum
-                            value: "1000"
-                          - descriptor:
-                              code: AMOUNT_MAX
-                              name: Amount Maximum
-                            value: "10000"
-                          - descriptor:
-                              code: AMOUNT_MULTIPLES
-                              name: Amount Multiples
-                            value: "1"
-                    type: LUMPSUM
-                  - id: FF_SIP_MONTHLY_07d6480f-1704-4000-b079-845db4085afd
-                    tags:
-                      - descriptor:
-                          code: THRESHOLDS
-                          name: Thresholds
-                        display: true
-                        list:
-                          - descriptor:
-                              code: FREQUENCY
-                              name: Frequency
-                            value: P1M
-                          - descriptor:
-                              code: FREQUENCY_DATES
-                              name: Frequency Dates
-                            value: 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28
-                          - descriptor:
-                              code: AMOUNT_MIN
-                              name: Amount Minimum
-                            value: "5000"
-                          - descriptor:
-                              code: AMOUNT_MAX
-                              name: Amount Maximum
-                            value: "50000"
-                          - descriptor:
-                              code: AMOUNT_MULTIPLES
-                              name: Amount Multiples
-                            value: "1"
-                          - descriptor:
-                              code: INSTALMENTS_COUNT_MIN
-                              name: Installments Count Minimum
-                            value: "6"
-                          - descriptor:
-                              code: INSTALMENTS_COUNT_MAX
-                              name: Installments Count Maximum
-                            value: "12"
-                          - descriptor:
-                              code: CUMULATIVE_AMOUNT_MIN
-                              name: Cumulative Amount Minimum
-                            value: "30000"
-                    type: SIP
-                  - id: FF_SIP_DAILY_BUSINESS_a2d9657f-21f8-42cf-9265-f9e6baa68cea
-                    tags:
-                      - descriptor:
-                          code: THRESHOLDS
-                          name: Thresholds
-                        display: true
-                        list:
-                          - descriptor:
-                              code: FREQUENCY
-                              name: Frequency
-                            value: P1D
-                          - descriptor:
-                              code: FREQUENCY_DAY_TYPE
-                              name: Frequency Day Type
-                            value: BUSINESS
-                          - descriptor:
-                              code: AMOUNT_MIN
-                              name: Amount Minimum
-                            value: "1000"
-                          - descriptor:
-                              code: AMOUNT_MAX
-                              name: Amount Maximum
-                            value: "10000"
-                          - descriptor:
-                              code: AMOUNT_MULTIPLES
-                              name: Amount Multiples
-                            value: "1"
-                          - descriptor:
-                              code: INSTALMENTS_COUNT_MIN
-                              name: Installments Count Minimum
-                            value: "30"
-                          - descriptor:
-                              code: INSTALMENTS_COUNT_MAX
-                              name: Installments Count Maximum
-                            value: "300"
-                          - descriptor:
-                              code: CUMULATIVE_AMOUNT_MIN
-                              name: Cumulative Amount Minimum
-                            value: "30000"
-                    type: SIP
-                  - id: FF_SIP_DAILY_CALENDAR_86a2e45a-4867-4dee-944c-0cb482f40796
-                    tags:
-                      - descriptor:
-                          code: THRESHOLDS
-                          name: Thresholds
-                        display: true
-                        list:
-                          - descriptor:
-                              code: FREQUENCY
-                              name: Frequency
-                            value: P1D
-                          - descriptor:
-                              code: FREQUENCY_DAY_TYPE
-                              name: Frequency Day Type
-                            value: CALENDAR
-                          - descriptor:
-                              code: AMOUNT_MIN
-                              name: Amount Minimum
-                            value: "1000"
-                          - descriptor:
-                              code: AMOUNT_MAX
-                              name: Amount Maximum
-                            value: "10000"
-                          - descriptor:
-                              code: AMOUNT_MULTIPLES
-                              name: Amount Multiples
-                            value: "1"
-                          - descriptor:
-                              code: INSTALMENTS_COUNT_MIN
-                              name: Installments Count Minimum
-                            value: "30"
-                          - descriptor:
-                              code: INSTALMENTS_COUNT_MAX
-                              name: Installments Count Maximum
-                            value: "300"
-                          - descriptor:
-                              code: CUMULATIVE_AMOUNT_MIN
-                              name: Cumulative Amount Minimum
-                            value: "30000"
-                    type: SIP
-                  - id: FF_REDEMPTION_fce201e7-cd68-4217-bb43-c183517fb4c4
-                    tags:
-                      - descriptor:
-                          code: THRESHOLDS
-                          name: Thresholds
-                        display: true
-                        list:
-                          - descriptor:
-                              code: AMOUNT_MIN
-                              name: Amount Minimum
-                            value: "1000"
-                          - descriptor:
-                              code: AMOUNT_MAX
-                              name: Amount Maximum
-                            value: "10000"
-                          - descriptor:
-                              code: AMOUNT_MULTIPLES
-                              name: Amount Multiples
-                            value: "1"
-                          - descriptor:
-                              code: UNITS_MIN
-                              name: Units Minimum
-                            value: "1"
-                          - descriptor:
-                              code: UNITS_MAX
-                              name: Units Maximum
-                            value: "500"
-                          - descriptor:
-                              code: UNITS_MULTIPLES
-                              name: Units Multiples
-                            value: "1"
-                    type: REDEMPTION
-                  - id: FF_INSTANT_REDEMPTION_16c0b3ab-f5f5-431b-aa22-b72a31ac587c
-                    tags:
-                      - descriptor:
-                          code: THRESHOLDS
-                          name: Thresholds
-                        display: true
-                        list:
-                          - descriptor:
-                              code: AMOUNT_MIN
-                              name: Amount Minimum
-                            value: "1000"
-                          - descriptor:
-                              code: AMOUNT_MAX
-                              name: Amount Maximum
-                            value: "50000"
-                    type: INSTANT_REDEMPTION
-                id: SCH_PROVIDER_eb2cae3b-2a43-4099-9539-db22ee198e0e
+                categories:
+                  - id: "0"
+                    descriptor:
+                      name: Mutual Funds
+                      code: MUTUAL_FUNDS
+                  - id: "1"
+                    descriptor:
+                      name: Open Ended
+                      code: OPEN_ENDED
+                    parent_category_id: "0"
+                  - id: "11"
+                    descriptor:
+                      name: Equity
+                      code: OPEN_ENDED_EQUITY
+                    parent_category_id: "1"
+                  - id: "1101"
+                    descriptor:
+                      name: Mid Cap Fund
+                      code: OPEN_ENDED_EQUITY_MIDCAP
+                    parent_category_id: "11"
                 items:
-                  - category_ids:
-                      - CAT_OPEN_ENDED_EQUITY_MIDCAP_86ae1811-48c0-446b-ad8c-0a4d96427900
+                  - id: "138"
+                    descriptor:
+                      name: ABC Mid Cap Fund
+                      code: SCHEME
+                    category_ids:
+                      - "1101"
                     creator:
                       descriptor:
                         name: ABC Mutual Fund
-                    descriptor:
-                      code: SCHEME
-                      name: ABC Mid Cap Fund
-                    id: SCH_ABC_MID_CAP_FUND_d76c5cfd-b777-422b-86d0-d37a44fa12fc
                     matched: true
                     tags:
-                      - descriptor:
-                          code: SCHEME_INFORMATION
+                      - display: true
+                        descriptor:
                           name: Scheme Information
-                        display: true
+                          code: SCHEME_INFORMATION
                         list:
                           - descriptor:
-                              code: STATUS
                               name: Status
+                              code: STATUS
                             value: active
                           - descriptor:
-                              code: LOCKIN_PERIOD_IN_DAYS
                               name: Lockin Period (days)
+                              code: LOCKIN_PERIOD_IN_DAYS
                             value: "365"
                           - descriptor:
-                              code: NFO_START_DATE
                               name: NFO Start
+                              code: NFO_START_DATE
                             value: 2024-07-25
                           - descriptor:
-                              code: NFO_END_DATE
                               name: NFO End
+                              code: NFO_END_DATE
                             value: 2024-08-10
                           - descriptor:
-                              code: NFO_ALLOTMENT_DATE
                               name: NFO Allotment Date
+                              code: NFO_ALLOTMENT_DATE
                             value: 2024-08-15
                           - descriptor:
-                              code: NFO_REOPEN_DATE
                               name: NFO Reopen Date
+                              code: NFO_REOPEN_DATE
                             value: 2024-08-16
                           - descriptor:
-                              code: ENTRY_LOAD
                               name: Entry Load
+                              code: ENTRY_LOAD
                             value: no entry load
                           - descriptor:
-                              code: EXIT_LOAD
                               name: Exit Load
+                              code: EXIT_LOAD
                             value: 1% on exit
                           - descriptor:
-                              code: OFFER_DOCUMENTS
                               name: Scheme Offer Documents
+                              code: OFFER_DOCUMENTS
                             value: https://sellerapp.com/docs/scheme-offer.pdf
                           - descriptor:
-                              code: INVESTOR_ALLOW_LIST
                               name: Investor Allow List
-                            value: empty
+                              code: INVESTOR_ALLOW_LIST
+                            value: ""
                           - descriptor:
-                              code: INVESTOR_BLACK_LIST
                               name: Investor Black List
-                            value: empty
-                  - category_ids:
-                      - CAT_OPEN_ENDED_EQUITY_MIDCAP_86ae1811-48c0-446b-ad8c-0a4d96427900
+                              code: INVESTOR_BLACK_LIST
+                            value: ""
+                  - id: "12391"
+                    descriptor:
+                      name: ABC Mid Cap Fund - Regular - Growth
+                      code: SCHEME_PLAN
                     creator:
                       descriptor:
                         name: ABC Mutual Fund
-                    descriptor:
-                      code: SCHEME_PLAN
-                      name: ABC Mid Cap Fund - Regular - Growth
+                    category_ids:
+                      - "1101"
+                    parent_item_id: "138"
                     fulfillment_ids:
-                      - FF_LUMPSUM_9d4c7bcd-3baf-4e8b-91fb-82fdf4666d26
-                      - FF_SIP_MONTHLY_07d6480f-1704-4000-b079-845db4085afd
-                      - FF_SIP_DAILY_BUSINESS_a2d9657f-21f8-42cf-9265-f9e6baa68cea
-                      - FF_SIP_DAILY_CALENDAR_86a2e45a-4867-4dee-944c-0cb482f40796
-                      - FF_INSTANT_REDEMPTION_16c0b3ab-f5f5-431b-aa22-b72a31ac587c
-                      - FF_REDEMPTION_fce201e7-cd68-4217-bb43-c183517fb4c4
-                    id: PLAN_ABC_MID_CAP_FUND_REGULAR_GROWT_43f90c53-723d-4916-961e-fc5971fe53fa
+                      - ff_122
+                      - ff_123
+                      - ff_124
+                      - ff_125
                     matched: true
-                    parent_item_id: SCH_ABC_MID_CAP_FUND_d76c5cfd-b777-422b-86d0-d37a44fa12fc
                     tags:
-                      - descriptor:
-                          code: PLAN_INFORMATION
+                      - display: true
+                        descriptor:
                           name: Plan Information
-                        display: true
+                          code: PLAN_INFORMATION
                         list:
                           - descriptor:
-                              code: CONSUMER_TNC
                               name: Consumer Terms & Conditions
+                              code: CONSUMER_TNC
                             value: https://sellerapp.com/legal/ondc:fis14/consumer_tnc.html
-                      - descriptor:
-                          code: PLAN_IDENTIFIERS
+                      - display: true
+                        descriptor:
                           name: Plan Identifiers
-                        display: true
+                          code: PLAN_IDENTIFIERS
                         list:
                           - descriptor:
-                              code: ISIN
                               name: ISIN
+                              code: ISIN
                             value: IN123214324
                           - descriptor:
-                              code: RTA_IDENTIFIER
                               name: RTA Identifier
+                              code: RTA_IDENTIFIER
                             value: 02BZ
                           - descriptor:
-                              code: AMFI_IDENTIFIER
                               name: AMFI Identifier
+                              code: AMFI_IDENTIFIER
                             value: "125487"
-                      - descriptor:
-                          code: PLAN_OPTIONS
+                      - display: true
+                        descriptor:
                           name: Plan Options
-                        display: true
+                          code: PLAN_OPTIONS
                         list:
                           - descriptor:
-                              code: PLAN
                               name: Plan
+                              code: PLAN
                             value: REGULAR
                           - descriptor:
-                              code: OPTION
                               name: Option
+                              code: OPTION
                             value: IDCW
                           - descriptor:
-                              code: IDCW_OPTION
                               name: IDCW Option
+                              code: IDCW_OPTION
                             value: PAYOUT
-                  - category_ids:
-                      - CAT_OPEN_ENDED_EQUITY_MIDCAP_86ae1811-48c0-446b-ad8c-0a4d96427900
-                    creator:
-                      descriptor:
-                        name: ABC Mutual Fund
-                    descriptor:
-                      code: SCHEME_PLAN
-                      name: ABC Mid Cap Fund - Regular - Growth
-                    fulfillment_ids:
-                      - FF_LUMPSUM_9d4c7bcd-3baf-4e8b-91fb-82fdf4666d26
-                      - FF_SIP_MONTHLY_07d6480f-1704-4000-b079-845db4085afd
-                      - FF_SIP_DAILY_BUSINESS_a2d9657f-21f8-42cf-9265-f9e6baa68cea
-                      - FF_SIP_DAILY_CALENDAR_86a2e45a-4867-4dee-944c-0cb482f40796
-                      - FF_INSTANT_REDEMPTION_16c0b3ab-f5f5-431b-aa22-b72a31ac587c
-                      - FF_REDEMPTION_fce201e7-cd68-4217-bb43-c183517fb4c4
-                    id: PLAN_ABC_MID_CAP_FUND_REGULAR_GROWT_43f90c53-723d-4916-96457586699
-                    matched: true
-                    parent_item_id: SCH_ABC_MID_CAP_FUND_d76c5cfd-b777-422b-86d0-d37a44fa12fc
+                fulfillments:
+                  - id: ff_122
+                    type: LUMPSUM
                     tags:
-                      - descriptor:
-                          code: PLAN_INFORMATION
-                          name: Plan Information
-                        display: true
+                      - display: true
+                        descriptor:
+                          name: Thresholds
+                          code: THRESHOLDS
                         list:
                           - descriptor:
-                              code: CONSUMER_TNC
-                              name: Consumer Terms & Conditions
-                            value: https://sellerapp.com/legal/ondc:fis14/consumer_tnc.html
-                      - descriptor:
-                          code: PLAN_IDENTIFIERS
-                          name: Plan Identifiers
-                        display: true
+                              name: Amount Minimum
+                              code: AMOUNT_MIN
+                            value: "1000"
+                          - descriptor:
+                              name: Amount Maximum
+                              code: AMOUNT_MAX
+                            value: "10000"
+                          - descriptor:
+                              name: Amount Multiples
+                              code: AMOUNT_MULTIPLES
+                            value: "1"
+                  - id: ff_123
+                    type: SIP
+                    tags:
+                      - display: true
+                        descriptor:
+                          name: Thresholds
+                          code: THRESHOLDS
                         list:
                           - descriptor:
-                              code: ISIN
-                              name: ISIN
-                            value: IN123233324
+                              name: Frequency
+                              code: FREQUENCY
+                            value: P1M
                           - descriptor:
-                              code: RTA_IDENTIFIER
-                              name: RTA Identifier
-                            value: 01BZ
+                              name: Frequency Dates
+                              code: FREQUENCY_DATES
+                            value: 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28
                           - descriptor:
-                              code: AMFI_IDENTIFIER
-                              name: AMFI Identifier
-                            value: "123487"
-                      - descriptor:
-                          code: PLAN_OPTIONS
-                          name: Plan Options
-                        display: true
+                              name: Amount Minimum
+                              code: AMOUNT_MIN
+                            value: "5000"
+                          - descriptor:
+                              name: Amount Maximum
+                              code: AMOUNT_MAX
+                            value: "50000"
+                          - descriptor:
+                              name: Amount Multiples
+                              code: AMOUNT_MULTIPLES
+                            value: "1"
+                          - descriptor:
+                              name: Installments Count Minimum
+                              code: INSTALMENTS_COUNT_MIN
+                            value: "6"
+                          - descriptor:
+                              name: Installments Count Maximum
+                              code: INSTALMENTS_COUNT_MAX
+                            value: "12"
+                          - descriptor:
+                              name: Cumulative Amount Minimum
+                              code: CUMULATIVE_AMOUNT_MIN
+                            value: "30000"
+                  - id: ff_124
+                    type: SIP
+                    tags:
+                      - display: true
+                        descriptor:
+                          name: Thresholds
+                          code: THRESHOLDS
                         list:
                           - descriptor:
-                              code: PLAN
-                              name: Plan
-                            value: REGULAR
+                              name: Frequency
+                              code: FREQUENCY
+                            value: P1D
                           - descriptor:
-                              code: OPTION
-                              name: Option
-                            value: IDCW
+                              name: Frequency Day Type
+                              code: FREQUENCY_DAY_TYPE
+                            value: BUSINESS
                           - descriptor:
-                              code: IDCW_OPTION
-                              name: IDCW Option
-                            value: PAYOUT
+                              name: Amount Minimum
+                              code: AMOUNT_MIN
+                            value: "1000"
+                          - descriptor:
+                              name: Amount Maximum
+                              code: AMOUNT_MAX
+                            value: "10000"
+                          - descriptor:
+                              name: Amount Multiples
+                              code: AMOUNT_MULTIPLES
+                            value: "1"
+                          - descriptor:
+                              name: Installments Count Minimum
+                              code: INSTALMENTS_COUNT_MIN
+                            value: "30"
+                          - descriptor:
+                              name: Installments Count Maximum
+                              code: INSTALMENTS_COUNT_MAX
+                            value: "300"
+                          - descriptor:
+                              name: Cumulative Amount Minimum
+                              code: CUMULATIVE_AMOUNT_MIN
+                            value: "30000"
+                  - id: ff_125
+                    type: SIP
+                    tags:
+                      - display: true
+                        descriptor:
+                          name: Thresholds
+                          code: THRESHOLDS
+                        list:
+                          - descriptor:
+                              name: Frequency
+                              code: FREQUENCY
+                            value: P1D
+                          - descriptor:
+                              name: Frequency Day Type
+                              code: FREQUENCY_DAY_TYPE
+                            value: CALENDAR
+                          - descriptor:
+                              name: Amount Minimum
+                              code: AMOUNT_MIN
+                            value: "1000"
+                          - descriptor:
+                              name: Amount Maximum
+                              code: AMOUNT_MAX
+                            value: "10000"
+                          - descriptor:
+                              name: Amount Multiples
+                              code: AMOUNT_MULTIPLES
+                            value: "1"
+                          - descriptor:
+                              name: Installments Count Minimum
+                              code: INSTALMENTS_COUNT_MIN
+                            value: "30"
+                          - descriptor:
+                              name: Installments Count Maximum
+                              code: INSTALMENTS_COUNT_MAX
+                            value: "300"
+                          - descriptor:
+                              name: Cumulative Amount Minimum
+                              code: CUMULATIVE_AMOUNT_MIN
+                            value: "30000"
+                  - id: ff_789
+                    type: REDEMPTION
+                    tags:
+                      - display: true
+                        descriptor:
+                          name: Thresholds
+                          code: THRESHOLDS
+                        list:
+                          - descriptor:
+                              name: Amount Minimum
+                              code: AMOUNT_MIN
+                            value: "1000"
+                          - descriptor:
+                              name: Amount Maximum
+                              code: AMOUNT_MAX
+                            value: "10000"
+                          - descriptor:
+                              name: Amount Multiples
+                              code: AMOUNT_MULTIPLES
+                            value: "1"
+                          - descriptor:
+                              name: Units Minimum
+                              code: UNITS_MIN
+                            value: "1"
+                          - descriptor:
+                              name: Units Maximum
+                              code: UNITS_MAX
+                            value: "500"
+                          - descriptor:
+                              name: Units Multiples
+                              code: UNITS_MULTIPLES
+                            value: "1"
+                  - id: ff_023
+                    type: INSTANT_REDEMPTION
+                    tags:
+                      - display: true
+                        descriptor:
+                          name: Thresholds
+                          code: THRESHOLDS
+                        list:
+                          - descriptor:
+                              name: Amount Minimum
+                              code: AMOUNT_MIN
+                            value: "1000"
+                          - descriptor:
+                              name: Amount Maximum
+                              code: AMOUNT_MAX
+                            value: "50000"
+                  - id: ff_789
+                    type: SWITCH_OUT
+                    tags:
+                      - display: true
+                        descriptor:
+                          name: Thresholds
+                          code: THRESHOLDS
+                        list:
+                          - descriptor:
+                              name: Amount Minimum
+                              code: AMOUNT_MIN
+                            value: "1000"
+                          - descriptor:
+                              name: Amount Maximum
+                              code: AMOUNT_MAX
+                            value: "10000"
+                          - descriptor:
+                              name: Amount Multiples
+                              code: AMOUNT_MULTIPLES
+                            value: "1"
+                          - descriptor:
+                              name: Units Minimum
+                              code: UNITS_MIN
+                            value: "1"
+                          - descriptor:
+                              name: Units Maximum
+                              code: UNITS_MAX
+                            value: "500"
+                          - descriptor:
+                              name: Units Multiples
+                              code: UNITS_MULTIPLES
+                            value: "1"
+                  - id: ff_124
+                    type: SWITCH_IN
+                    tags:
+                      - display: true
+                        descriptor:
+                          name: Thresholds
+                          code: THRESHOLDS
+                        list:
+                          - descriptor:
+                              name: Amount Minimum
+                              code: AMOUNT_MIN
+                            value: "1000"
+                          - descriptor:
+                              name: Amount Maximum
+                              code: AMOUNT_MAX
+                            value: "10000"
+                          - descriptor:
+                              name: Amount Multiples
+                              code: AMOUNT_MULTIPLES
+                            value: "1"
+                  - id: ff_789
+                    type: SWP
+                    tags:
+                      - display: true
+                        descriptor:
+                          name: Thresholds
+                          code: THRESHOLDS
+                        list:
+                          - descriptor:
+                              name: Frequency
+                              code: FREQUENCY
+                            value: P1M
+                          - descriptor:
+                              name: Frequency Dates
+                              code: FREQUENCY_DATES
+                            value: 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28
+                          - descriptor:
+                              name: Amount Minimum
+                              code: AMOUNT_MIN
+                            value: "1000"
+                          - descriptor:
+                              name: Amount Maximum
+                              code: AMOUNT_MAX
+                            value: "10000"
+                          - descriptor:
+                              name: Amount Multiples
+                              code: AMOUNT_MULTIPLES
+                            value: "1"
+                          - descriptor:
+                              name: Installments Count Minimum
+                              code: INSTALMENTS_COUNT_MIN
+                            value: "6"
+                  - id: ff_789
+                    type: STP_OUT
+                    tags:
+                      - display: true
+                        descriptor:
+                          name: Thresholds
+                          code: THRESHOLDS
+                        list:
+                          - descriptor:
+                              name: Frequency
+                              code: FREQUENCY
+                            value: P1M
+                          - descriptor:
+                              name: Frequency Dates
+                              code: FREQUENCY_DATES
+                            value: 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28
+                          - descriptor:
+                              name: Amount Minimum
+                              code: AMOUNT_MIN
+                            value: "1000"
+                          - descriptor:
+                              name: Amount Maximum
+                              code: AMOUNT_MAX
+                            value: "10000"
+                          - descriptor:
+                              name: Amount Multiples
+                              code: AMOUNT_MULTIPLES
+                            value: "1"
+                          - descriptor:
+                              name: Units Minimum
+                              code: UNITS_MIN
+                            value: "1"
+                          - descriptor:
+                              name: Units Maximum
+                              code: UNITS_MAX
+                            value: "500"
+                          - descriptor:
+                              name: Units Multiples
+                              code: UNITS_MULTIPLES
+                            value: "1"
+                  - id: ff_124
+                    type: STP_IN
+                    tags:
+                      - display: true
+                        descriptor:
+                          name: Thresholds
+                          code: THRESHOLDS
+                        list:
+                          - descriptor:
+                              name: Amount Minimum
+                              code: AMOUNT_MIN
+                            value: "1000"
+                          - descriptor:
+                              name: Amount Maximum
+                              code: AMOUNT_MAX
+                            value: "10000"
+                          - descriptor:
+                              name: Amount Multiples
+                              code: AMOUNT_MULTIPLES
+                            value: "1"
             tags:
-              - descriptor:
-                  code: BPP_TERMS
+              - display: false
+                descriptor:
                   name: BPP Terms of Engagement
-                display: false
+                  code: BPP_TERMS
                 list:
                   - descriptor:
-                      code: STATIC_TERMS
                       name: Static Terms (Transaction Level)
+                      code: STATIC_TERMS
                     value: https://sellerapp.com/legal/ondc:fis14/static_terms?v=0.1
                   - descriptor:
-                      code: OFFLINE_CONTRACT
                       name: Offline Contract
+                      code: OFFLINE_CONTRACT
                     value: "true"
       inputs: {}
     examples:
@@ -580,9 +660,9 @@ steps:
           context:
             domain: ONDC:FIS14
             action: on_search
-            timestamp: 2026-09-03T09:32:47.227Z
+            timestamp: 2026-12-23T07:55:14.845Z
             transaction_id: fa3d9290-0991-4a10-8ac2-4012f7d58d3f
-            message_id: 99df8a94-937d-4a07-9e73-9b1b62b80a70
+            message_id: dfb5687c-ba0d-4cb7-86a8-a139a6af510a
             bap_id: bap.example.com
             bap_uri: https://bap.example.com
             ttl: PT30S
@@ -599,416 +679,496 @@ steps:
               descriptor:
                 name: BPP Name
               providers:
-                - categories:
-                    - descriptor:
-                        code: MUTUAL_FUNDS
-                        name: Mutual Funds
-                      id: CAT_MUTUAL_FUNDS_fa3bf404-cb55-4b20-9b5e-82f44802a3f9
-                    - descriptor:
-                        code: OPEN_ENDED
-                        name: Open Ended
-                      id: CAT_OPEN_ENDED_6e475a0f-74d4-487d-9a03-1a03f4d28402
-                      parent_category_id: CAT_MUTUAL_FUNDS_fa3bf404-cb55-4b20-9b5e-82f44802a3f9
-                    - descriptor:
-                        code: OPEN_ENDED_EQUITY
-                        name: Equity
-                      id: CAT_OPEN_ENDED_EQUITY_19420a38-6c9c-49bb-8dae-5943dc11591c
-                      parent_category_id: CAT_OPEN_ENDED_6e475a0f-74d4-487d-9a03-1a03f4d28402
-                    - descriptor:
-                        code: OPEN_ENDED_EQUITY_MIDCAP
-                        name: Mid Cap Fund
-                      id: CAT_OPEN_ENDED_EQUITY_MIDCAP_cce734a2-a8b4-43a2-9cfe-905183a221e2
-                      parent_category_id: CAT_OPEN_ENDED_EQUITY_19420a38-6c9c-49bb-8dae-5943dc11591c
+                - id: SCH_PROVIDER_e150d3f3-fa9b-45ec-838d-3dad25e9a3a9
                   descriptor:
                     name: Seller App Name
-                  fulfillments:
-                    - id: FF_LUMPSUM_63938cf2-1f50-4ee5-8876-695c993b988f
-                      tags:
-                        - descriptor:
-                            code: THRESHOLDS
-                            name: Thresholds
-                          display: true
-                          list:
-                            - descriptor:
-                                code: AMOUNT_MIN
-                                name: Amount Minimum
-                              value: "1000"
-                            - descriptor:
-                                code: AMOUNT_MAX
-                                name: Amount Maximum
-                              value: "10000"
-                            - descriptor:
-                                code: AMOUNT_MULTIPLES
-                                name: Amount Multiples
-                              value: "1"
-                      type: LUMPSUM
-                    - id: FF_SIP_MONTHLY_077333bd-b09e-4f14-af91-39f34ebdd7ea
-                      tags:
-                        - descriptor:
-                            code: THRESHOLDS
-                            name: Thresholds
-                          display: true
-                          list:
-                            - descriptor:
-                                code: FREQUENCY
-                                name: Frequency
-                              value: P1M
-                            - descriptor:
-                                code: FREQUENCY_DATES
-                                name: Frequency Dates
-                              value: 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28
-                            - descriptor:
-                                code: AMOUNT_MIN
-                                name: Amount Minimum
-                              value: "5000"
-                            - descriptor:
-                                code: AMOUNT_MAX
-                                name: Amount Maximum
-                              value: "50000"
-                            - descriptor:
-                                code: AMOUNT_MULTIPLES
-                                name: Amount Multiples
-                              value: "1"
-                            - descriptor:
-                                code: INSTALMENTS_COUNT_MIN
-                                name: Installments Count Minimum
-                              value: "6"
-                            - descriptor:
-                                code: INSTALMENTS_COUNT_MAX
-                                name: Installments Count Maximum
-                              value: "12"
-                            - descriptor:
-                                code: CUMULATIVE_AMOUNT_MIN
-                                name: Cumulative Amount Minimum
-                              value: "30000"
-                      type: SIP
-                    - id: FF_SIP_DAILY_BUSINESS_2a3c0337-4e3f-4d57-9add-354e5f282ef6
-                      tags:
-                        - descriptor:
-                            code: THRESHOLDS
-                            name: Thresholds
-                          display: true
-                          list:
-                            - descriptor:
-                                code: FREQUENCY
-                                name: Frequency
-                              value: P1D
-                            - descriptor:
-                                code: FREQUENCY_DAY_TYPE
-                                name: Frequency Day Type
-                              value: BUSINESS
-                            - descriptor:
-                                code: AMOUNT_MIN
-                                name: Amount Minimum
-                              value: "1000"
-                            - descriptor:
-                                code: AMOUNT_MAX
-                                name: Amount Maximum
-                              value: "10000"
-                            - descriptor:
-                                code: AMOUNT_MULTIPLES
-                                name: Amount Multiples
-                              value: "1"
-                            - descriptor:
-                                code: INSTALMENTS_COUNT_MIN
-                                name: Installments Count Minimum
-                              value: "30"
-                            - descriptor:
-                                code: INSTALMENTS_COUNT_MAX
-                                name: Installments Count Maximum
-                              value: "300"
-                            - descriptor:
-                                code: CUMULATIVE_AMOUNT_MIN
-                                name: Cumulative Amount Minimum
-                              value: "30000"
-                      type: SIP
-                    - id: FF_SIP_DAILY_CALENDAR_ab366458-6f1e-4aee-b275-4f2e09cc2ac8
-                      tags:
-                        - descriptor:
-                            code: THRESHOLDS
-                            name: Thresholds
-                          display: true
-                          list:
-                            - descriptor:
-                                code: FREQUENCY
-                                name: Frequency
-                              value: P1D
-                            - descriptor:
-                                code: FREQUENCY_DAY_TYPE
-                                name: Frequency Day Type
-                              value: CALENDAR
-                            - descriptor:
-                                code: AMOUNT_MIN
-                                name: Amount Minimum
-                              value: "1000"
-                            - descriptor:
-                                code: AMOUNT_MAX
-                                name: Amount Maximum
-                              value: "10000"
-                            - descriptor:
-                                code: AMOUNT_MULTIPLES
-                                name: Amount Multiples
-                              value: "1"
-                            - descriptor:
-                                code: INSTALMENTS_COUNT_MIN
-                                name: Installments Count Minimum
-                              value: "30"
-                            - descriptor:
-                                code: INSTALMENTS_COUNT_MAX
-                                name: Installments Count Maximum
-                              value: "300"
-                            - descriptor:
-                                code: CUMULATIVE_AMOUNT_MIN
-                                name: Cumulative Amount Minimum
-                              value: "30000"
-                      type: SIP
-                    - id: FF_REDEMPTION_01e83167-bfdb-49eb-822e-fd8fc1b7d018
-                      tags:
-                        - descriptor:
-                            code: THRESHOLDS
-                            name: Thresholds
-                          display: true
-                          list:
-                            - descriptor:
-                                code: AMOUNT_MIN
-                                name: Amount Minimum
-                              value: "1000"
-                            - descriptor:
-                                code: AMOUNT_MAX
-                                name: Amount Maximum
-                              value: "10000"
-                            - descriptor:
-                                code: AMOUNT_MULTIPLES
-                                name: Amount Multiples
-                              value: "1"
-                            - descriptor:
-                                code: UNITS_MIN
-                                name: Units Minimum
-                              value: "1"
-                            - descriptor:
-                                code: UNITS_MAX
-                                name: Units Maximum
-                              value: "500"
-                            - descriptor:
-                                code: UNITS_MULTIPLES
-                                name: Units Multiples
-                              value: "1"
-                      type: REDEMPTION
-                    - id: FF_INSTANT_REDEMPTION_748a7d3f-7a2e-4195-ab6d-699be43c9410
-                      tags:
-                        - descriptor:
-                            code: THRESHOLDS
-                            name: Thresholds
-                          display: true
-                          list:
-                            - descriptor:
-                                code: AMOUNT_MIN
-                                name: Amount Minimum
-                              value: "1000"
-                            - descriptor:
-                                code: AMOUNT_MAX
-                                name: Amount Maximum
-                              value: "50000"
-                      type: INSTANT_REDEMPTION
-                  id: SCH_PROVIDER_dc1a2811-30e6-4228-a9f4-a9f20e42c106
+                  categories:
+                    - id: CAT_MUTUAL_FUNDS_6c568ef1-0b27-48a8-b055-a32d8cb74fec
+                      descriptor:
+                        name: Mutual Funds
+                        code: MUTUAL_FUNDS
+                    - id: CAT_OPEN_ENDED_413c4bb4-4edd-43b1-a238-ecb99aae1578
+                      descriptor:
+                        name: Open Ended
+                        code: OPEN_ENDED
+                      parent_category_id: CAT_MUTUAL_FUNDS_6c568ef1-0b27-48a8-b055-a32d8cb74fec
+                    - id: CAT_OPEN_ENDED_EQUITY_f0402942-d077-4b0a-919e-147f5c50b344
+                      descriptor:
+                        name: Equity
+                        code: OPEN_ENDED_EQUITY
+                      parent_category_id: CAT_OPEN_ENDED_413c4bb4-4edd-43b1-a238-ecb99aae1578
+                    - id: CAT_OPEN_ENDED_EQUITY_MIDCAP_2e5cd74e-1e22-4378-a665-3a93793233fc
+                      descriptor:
+                        name: Mid Cap Fund
+                        code: OPEN_ENDED_EQUITY_MIDCAP
+                      parent_category_id: CAT_OPEN_ENDED_EQUITY_f0402942-d077-4b0a-919e-147f5c50b344
                   items:
-                    - category_ids:
-                        - CAT_OPEN_ENDED_EQUITY_MIDCAP_cce734a2-a8b4-43a2-9cfe-905183a221e2
+                    - id: SCH_ABC_MID_CAP_FUND_344790bd-c523-41f5-994c-d8403506afb1
+                      descriptor:
+                        name: ABC Mid Cap Fund
+                        code: SCHEME
+                      category_ids:
+                        - CAT_OPEN_ENDED_EQUITY_MIDCAP_2e5cd74e-1e22-4378-a665-3a93793233fc
                       creator:
                         descriptor:
                           name: ABC Mutual Fund
-                      descriptor:
-                        code: SCHEME
-                        name: ABC Mid Cap Fund
-                      id: SCH_ABC_MID_CAP_FUND_2dd2879c-25ae-470c-9eac-2153e83dba99
                       matched: true
                       tags:
-                        - descriptor:
-                            code: SCHEME_INFORMATION
+                        - display: true
+                          descriptor:
                             name: Scheme Information
-                          display: true
+                            code: SCHEME_INFORMATION
                           list:
                             - descriptor:
-                                code: STATUS
                                 name: Status
+                                code: STATUS
                               value: active
                             - descriptor:
-                                code: LOCKIN_PERIOD_IN_DAYS
                                 name: Lockin Period (days)
+                                code: LOCKIN_PERIOD_IN_DAYS
                               value: "365"
                             - descriptor:
-                                code: NFO_START_DATE
                                 name: NFO Start
+                                code: NFO_START_DATE
                               value: 2024-07-25
                             - descriptor:
-                                code: NFO_END_DATE
                                 name: NFO End
+                                code: NFO_END_DATE
                               value: 2024-08-10
                             - descriptor:
-                                code: NFO_ALLOTMENT_DATE
                                 name: NFO Allotment Date
+                                code: NFO_ALLOTMENT_DATE
                               value: 2024-08-15
                             - descriptor:
-                                code: NFO_REOPEN_DATE
                                 name: NFO Reopen Date
+                                code: NFO_REOPEN_DATE
                               value: 2024-08-16
                             - descriptor:
-                                code: ENTRY_LOAD
                                 name: Entry Load
+                                code: ENTRY_LOAD
                               value: no entry load
                             - descriptor:
-                                code: EXIT_LOAD
                                 name: Exit Load
+                                code: EXIT_LOAD
                               value: 1% on exit
                             - descriptor:
-                                code: OFFER_DOCUMENTS
                                 name: Scheme Offer Documents
+                                code: OFFER_DOCUMENTS
                               value: https://sellerapp.com/docs/scheme-offer.pdf
                             - descriptor:
-                                code: INVESTOR_ALLOW_LIST
                                 name: Investor Allow List
-                              value: empty
+                                code: INVESTOR_ALLOW_LIST
+                              value: ""
                             - descriptor:
-                                code: INVESTOR_BLACK_LIST
                                 name: Investor Black List
-                              value: empty
-                    - category_ids:
-                        - CAT_OPEN_ENDED_EQUITY_MIDCAP_cce734a2-a8b4-43a2-9cfe-905183a221e2
+                                code: INVESTOR_BLACK_LIST
+                              value: ""
+                    - id: PLAN_ABC_MID_CAP_FUND_REGULAR_GROWT_dedd739c-ef3a-4ef5-b98c-c46d23821741
+                      descriptor:
+                        name: ABC Mid Cap Fund - Regular - Growth
+                        code: SCHEME_PLAN
                       creator:
                         descriptor:
                           name: ABC Mutual Fund
-                      descriptor:
-                        code: SCHEME_PLAN
-                        name: ABC Mid Cap Fund - Regular - Growth
+                      category_ids:
+                        - CAT_OPEN_ENDED_EQUITY_MIDCAP_2e5cd74e-1e22-4378-a665-3a93793233fc
+                      parent_item_id: SCH_ABC_MID_CAP_FUND_344790bd-c523-41f5-994c-d8403506afb1
                       fulfillment_ids:
-                        - FF_LUMPSUM_63938cf2-1f50-4ee5-8876-695c993b988f
-                        - FF_SIP_MONTHLY_077333bd-b09e-4f14-af91-39f34ebdd7ea
-                        - FF_SIP_DAILY_BUSINESS_2a3c0337-4e3f-4d57-9add-354e5f282ef6
-                        - FF_SIP_DAILY_CALENDAR_ab366458-6f1e-4aee-b275-4f2e09cc2ac8
-                        - FF_INSTANT_REDEMPTION_748a7d3f-7a2e-4195-ab6d-699be43c9410
-                        - FF_REDEMPTION_01e83167-bfdb-49eb-822e-fd8fc1b7d018
-                      id: PLAN_ABC_MID_CAP_FUND_REGULAR_GROWT_0c772037-3856-4ca5-a4d5-942ee47b46f4
+                        - FF_LUMPSUM_2d9f2495-73f0-4631-a7dd-65d83bb9df54
+                        - FF_SIP_MONTHLY_6b230dc2-a23a-431f-b7d2-7d35d91d8d3e
+                        - FF_STP_IN_75b6f1c7-698e-4737-acea-95493dfbc2c8
+                        - FF_SIP_DAILY_CALENDAR_86094dba-5099-40c7-8681-ea5575883d4d
                       matched: true
-                      parent_item_id: SCH_ABC_MID_CAP_FUND_2dd2879c-25ae-470c-9eac-2153e83dba99
                       tags:
-                        - descriptor:
-                            code: PLAN_INFORMATION
+                        - display: true
+                          descriptor:
                             name: Plan Information
-                          display: true
+                            code: PLAN_INFORMATION
                           list:
                             - descriptor:
-                                code: CONSUMER_TNC
                                 name: Consumer Terms & Conditions
+                                code: CONSUMER_TNC
                               value: https://sellerapp.com/legal/ondc:fis14/consumer_tnc.html
-                        - descriptor:
-                            code: PLAN_IDENTIFIERS
+                        - display: true
+                          descriptor:
                             name: Plan Identifiers
-                          display: true
+                            code: PLAN_IDENTIFIERS
                           list:
                             - descriptor:
-                                code: ISIN
                                 name: ISIN
+                                code: ISIN
                               value: IN123214324
                             - descriptor:
-                                code: RTA_IDENTIFIER
                                 name: RTA Identifier
+                                code: RTA_IDENTIFIER
                               value: 02BZ
                             - descriptor:
-                                code: AMFI_IDENTIFIER
                                 name: AMFI Identifier
+                                code: AMFI_IDENTIFIER
                               value: "125487"
-                        - descriptor:
-                            code: PLAN_OPTIONS
+                        - display: true
+                          descriptor:
                             name: Plan Options
-                          display: true
+                            code: PLAN_OPTIONS
                           list:
                             - descriptor:
-                                code: PLAN
                                 name: Plan
+                                code: PLAN
                               value: REGULAR
                             - descriptor:
-                                code: OPTION
                                 name: Option
+                                code: OPTION
                               value: IDCW
                             - descriptor:
-                                code: IDCW_OPTION
                                 name: IDCW Option
+                                code: IDCW_OPTION
                               value: PAYOUT
-                    - category_ids:
-                        - CAT_OPEN_ENDED_EQUITY_MIDCAP_cce734a2-a8b4-43a2-9cfe-905183a221e2
-                      creator:
-                        descriptor:
-                          name: ABC Mutual Fund
-                      descriptor:
-                        code: SCHEME_PLAN
-                        name: ABC Mid Cap Fund - Regular - Growth
-                      fulfillment_ids:
-                        - FF_LUMPSUM_63938cf2-1f50-4ee5-8876-695c993b988f
-                        - FF_SIP_MONTHLY_077333bd-b09e-4f14-af91-39f34ebdd7ea
-                        - FF_SIP_DAILY_BUSINESS_2a3c0337-4e3f-4d57-9add-354e5f282ef6
-                        - FF_SIP_DAILY_CALENDAR_ab366458-6f1e-4aee-b275-4f2e09cc2ac8
-                        - FF_INSTANT_REDEMPTION_748a7d3f-7a2e-4195-ab6d-699be43c9410
-                        - FF_REDEMPTION_01e83167-bfdb-49eb-822e-fd8fc1b7d018
-                      id: PLAN_ABC_MID_CAP_FUND_REGULAR_GROWT_5dd81e3e-426f-49ef-9f07-5e4fad90c679
-                      matched: true
-                      parent_item_id: SCH_ABC_MID_CAP_FUND_2dd2879c-25ae-470c-9eac-2153e83dba99
+                  fulfillments:
+                    - id: FF_LUMPSUM_2d9f2495-73f0-4631-a7dd-65d83bb9df54
+                      type: LUMPSUM
                       tags:
-                        - descriptor:
-                            code: PLAN_INFORMATION
-                            name: Plan Information
-                          display: true
+                        - display: true
+                          descriptor:
+                            name: Thresholds
+                            code: THRESHOLDS
                           list:
                             - descriptor:
-                                code: CONSUMER_TNC
-                                name: Consumer Terms & Conditions
-                              value: https://sellerapp.com/legal/ondc:fis14/consumer_tnc.html
-                        - descriptor:
-                            code: PLAN_IDENTIFIERS
-                            name: Plan Identifiers
-                          display: true
+                                name: Amount Minimum
+                                code: AMOUNT_MIN
+                              value: "1000"
+                            - descriptor:
+                                name: Amount Maximum
+                                code: AMOUNT_MAX
+                              value: "10000"
+                            - descriptor:
+                                name: Amount Multiples
+                                code: AMOUNT_MULTIPLES
+                              value: "1"
+                    - id: FF_SIP_MONTHLY_6b230dc2-a23a-431f-b7d2-7d35d91d8d3e
+                      type: SIP
+                      tags:
+                        - display: true
+                          descriptor:
+                            name: Thresholds
+                            code: THRESHOLDS
                           list:
                             - descriptor:
-                                code: ISIN
-                                name: ISIN
-                              value: IN123214324
+                                name: Frequency
+                                code: FREQUENCY
+                              value: P1M
                             - descriptor:
-                                code: RTA_IDENTIFIER
-                                name: RTA Identifier
-                              value: 02BZ
+                                name: Frequency Dates
+                                code: FREQUENCY_DATES
+                              value: 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28
                             - descriptor:
-                                code: AMFI_IDENTIFIER
-                                name: AMFI Identifier
-                              value: "125487"
-                        - descriptor:
-                            code: PLAN_OPTIONS
-                            name: Plan Options
-                          display: true
+                                name: Amount Minimum
+                                code: AMOUNT_MIN
+                              value: "5000"
+                            - descriptor:
+                                name: Amount Maximum
+                                code: AMOUNT_MAX
+                              value: "50000"
+                            - descriptor:
+                                name: Amount Multiples
+                                code: AMOUNT_MULTIPLES
+                              value: "1"
+                            - descriptor:
+                                name: Installments Count Minimum
+                                code: INSTALMENTS_COUNT_MIN
+                              value: "6"
+                            - descriptor:
+                                name: Installments Count Maximum
+                                code: INSTALMENTS_COUNT_MAX
+                              value: "12"
+                            - descriptor:
+                                name: Cumulative Amount Minimum
+                                code: CUMULATIVE_AMOUNT_MIN
+                              value: "30000"
+                    - id: FF_SIP_DAILY_BUSINESS_4d09cfab-1585-465a-9d01-f33606c11205
+                      type: SIP
+                      tags:
+                        - display: true
+                          descriptor:
+                            name: Thresholds
+                            code: THRESHOLDS
                           list:
                             - descriptor:
-                                code: PLAN
-                                name: Plan
-                              value: REGULAR
+                                name: Frequency
+                                code: FREQUENCY
+                              value: P1D
                             - descriptor:
-                                code: OPTION
-                                name: Option
-                              value: IDCW
+                                name: Frequency Day Type
+                                code: FREQUENCY_DAY_TYPE
+                              value: BUSINESS
                             - descriptor:
-                                code: IDCW_OPTION
-                                name: IDCW Option
-                              value: PAYOUT
+                                name: Amount Minimum
+                                code: AMOUNT_MIN
+                              value: "1000"
+                            - descriptor:
+                                name: Amount Maximum
+                                code: AMOUNT_MAX
+                              value: "10000"
+                            - descriptor:
+                                name: Amount Multiples
+                                code: AMOUNT_MULTIPLES
+                              value: "1"
+                            - descriptor:
+                                name: Installments Count Minimum
+                                code: INSTALMENTS_COUNT_MIN
+                              value: "30"
+                            - descriptor:
+                                name: Installments Count Maximum
+                                code: INSTALMENTS_COUNT_MAX
+                              value: "300"
+                            - descriptor:
+                                name: Cumulative Amount Minimum
+                                code: CUMULATIVE_AMOUNT_MIN
+                              value: "30000"
+                    - id: FF_SIP_DAILY_CALENDAR_86094dba-5099-40c7-8681-ea5575883d4d
+                      type: SIP
+                      tags:
+                        - display: true
+                          descriptor:
+                            name: Thresholds
+                            code: THRESHOLDS
+                          list:
+                            - descriptor:
+                                name: Frequency
+                                code: FREQUENCY
+                              value: P1D
+                            - descriptor:
+                                name: Frequency Day Type
+                                code: FREQUENCY_DAY_TYPE
+                              value: CALENDAR
+                            - descriptor:
+                                name: Amount Minimum
+                                code: AMOUNT_MIN
+                              value: "1000"
+                            - descriptor:
+                                name: Amount Maximum
+                                code: AMOUNT_MAX
+                              value: "10000"
+                            - descriptor:
+                                name: Amount Multiples
+                                code: AMOUNT_MULTIPLES
+                              value: "1"
+                            - descriptor:
+                                name: Installments Count Minimum
+                                code: INSTALMENTS_COUNT_MIN
+                              value: "30"
+                            - descriptor:
+                                name: Installments Count Maximum
+                                code: INSTALMENTS_COUNT_MAX
+                              value: "300"
+                            - descriptor:
+                                name: Cumulative Amount Minimum
+                                code: CUMULATIVE_AMOUNT_MIN
+                              value: "30000"
+                    - id: FF_REDEMPTION_7410c3db-7e41-422a-8cf3-8d0ba1a63f9a
+                      type: REDEMPTION
+                      tags:
+                        - display: true
+                          descriptor:
+                            name: Thresholds
+                            code: THRESHOLDS
+                          list:
+                            - descriptor:
+                                name: Amount Minimum
+                                code: AMOUNT_MIN
+                              value: "1000"
+                            - descriptor:
+                                name: Amount Maximum
+                                code: AMOUNT_MAX
+                              value: "10000"
+                            - descriptor:
+                                name: Amount Multiples
+                                code: AMOUNT_MULTIPLES
+                              value: "1"
+                            - descriptor:
+                                name: Units Minimum
+                                code: UNITS_MIN
+                              value: "1"
+                            - descriptor:
+                                name: Units Maximum
+                                code: UNITS_MAX
+                              value: "500"
+                            - descriptor:
+                                name: Units Multiples
+                                code: UNITS_MULTIPLES
+                              value: "1"
+                    - id: FF_INSTANT_REDEMPTION_b2364d95-44fc-4c32-b259-ebc77921e9d9
+                      type: INSTANT_REDEMPTION
+                      tags:
+                        - display: true
+                          descriptor:
+                            name: Thresholds
+                            code: THRESHOLDS
+                          list:
+                            - descriptor:
+                                name: Amount Minimum
+                                code: AMOUNT_MIN
+                              value: "1000"
+                            - descriptor:
+                                name: Amount Maximum
+                                code: AMOUNT_MAX
+                              value: "50000"
+                    - id: FF_SWITCH_OUT_a1210281-9dbc-4955-af26-8b5ebdb6b914
+                      type: SWITCH_OUT
+                      tags:
+                        - display: true
+                          descriptor:
+                            name: Thresholds
+                            code: THRESHOLDS
+                          list:
+                            - descriptor:
+                                name: Amount Minimum
+                                code: AMOUNT_MIN
+                              value: "1000"
+                            - descriptor:
+                                name: Amount Maximum
+                                code: AMOUNT_MAX
+                              value: "10000"
+                            - descriptor:
+                                name: Amount Multiples
+                                code: AMOUNT_MULTIPLES
+                              value: "1"
+                            - descriptor:
+                                name: Units Minimum
+                                code: UNITS_MIN
+                              value: "1"
+                            - descriptor:
+                                name: Units Maximum
+                                code: UNITS_MAX
+                              value: "500"
+                            - descriptor:
+                                name: Units Multiples
+                                code: UNITS_MULTIPLES
+                              value: "1"
+                    - id: FF_SWITCH_IN_67254817-054c-493a-ae22-1df603114e00
+                      type: SWITCH_IN
+                      tags:
+                        - display: true
+                          descriptor:
+                            name: Thresholds
+                            code: THRESHOLDS
+                          list:
+                            - descriptor:
+                                name: Amount Minimum
+                                code: AMOUNT_MIN
+                              value: "1000"
+                            - descriptor:
+                                name: Amount Maximum
+                                code: AMOUNT_MAX
+                              value: "10000"
+                            - descriptor:
+                                name: Amount Multiples
+                                code: AMOUNT_MULTIPLES
+                              value: "1"
+                    - id: FF_SWP_MONTHLY_a8bf0d9b-0980-49ef-8ca9-08127532271e
+                      type: SWP
+                      tags:
+                        - display: true
+                          descriptor:
+                            name: Thresholds
+                            code: THRESHOLDS
+                          list:
+                            - descriptor:
+                                name: Frequency
+                                code: FREQUENCY
+                              value: P1M
+                            - descriptor:
+                                name: Frequency Dates
+                                code: FREQUENCY_DATES
+                              value: 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28
+                            - descriptor:
+                                name: Amount Minimum
+                                code: AMOUNT_MIN
+                              value: "1000"
+                            - descriptor:
+                                name: Amount Maximum
+                                code: AMOUNT_MAX
+                              value: "10000"
+                            - descriptor:
+                                name: Amount Multiples
+                                code: AMOUNT_MULTIPLES
+                              value: "1"
+                            - descriptor:
+                                name: Installments Count Minimum
+                                code: INSTALMENTS_COUNT_MIN
+                              value: "6"
+                    - id: FF_STP_OUT_MONTHLY_cf65210a-6a7c-422d-91b4-7dcfafdee94e
+                      type: STP_OUT
+                      tags:
+                        - display: true
+                          descriptor:
+                            name: Thresholds
+                            code: THRESHOLDS
+                          list:
+                            - descriptor:
+                                name: Frequency
+                                code: FREQUENCY
+                              value: P1M
+                            - descriptor:
+                                name: Frequency Dates
+                                code: FREQUENCY_DATES
+                              value: 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28
+                            - descriptor:
+                                name: Amount Minimum
+                                code: AMOUNT_MIN
+                              value: "1000"
+                            - descriptor:
+                                name: Amount Maximum
+                                code: AMOUNT_MAX
+                              value: "10000"
+                            - descriptor:
+                                name: Amount Multiples
+                                code: AMOUNT_MULTIPLES
+                              value: "1"
+                            - descriptor:
+                                name: Units Minimum
+                                code: UNITS_MIN
+                              value: "1"
+                            - descriptor:
+                                name: Units Maximum
+                                code: UNITS_MAX
+                              value: "500"
+                            - descriptor:
+                                name: Units Multiples
+                                code: UNITS_MULTIPLES
+                              value: "1"
+                    - id: FF_STP_IN_75b6f1c7-698e-4737-acea-95493dfbc2c8
+                      type: STP_IN
+                      tags:
+                        - display: true
+                          descriptor:
+                            name: Thresholds
+                            code: THRESHOLDS
+                          list:
+                            - descriptor:
+                                name: Amount Minimum
+                                code: AMOUNT_MIN
+                              value: "1000"
+                            - descriptor:
+                                name: Amount Maximum
+                                code: AMOUNT_MAX
+                              value: "10000"
+                            - descriptor:
+                                name: Amount Multiples
+                                code: AMOUNT_MULTIPLES
+                              value: "1"
               tags:
-                - descriptor:
-                    code: BPP_TERMS
+                - display: false
+                  descriptor:
                     name: BPP Terms of Engagement
-                  display: false
+                    code: BPP_TERMS
                   list:
                     - descriptor:
-                        code: STATIC_TERMS
                         name: Static Terms (Transaction Level)
+                        code: STATIC_TERMS
                       value: https://sellerapp.com/legal/ondc:fis14/static_terms?v=0.1
                     - descriptor:
-                        code: OFFLINE_CONTRACT
                         name: Offline Contract
+                        code: OFFLINE_CONTRACT
                       value: "true"
         type: request
         description: please add relevant description
