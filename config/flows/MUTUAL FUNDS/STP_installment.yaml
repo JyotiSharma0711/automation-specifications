@@ -54,13 +54,19 @@ steps:
                       value: "3000"
                       unit: INR
                 fulfillment_ids:
-                  - ff_123
+                  - ff_789
+              - id: "15031"
+                fulfillment_ids:
+                  - ff_124
             fulfillments:
-              - id: ff_123
-                type: SIP
+              - id: ff_789
+                type: STP_OUT
                 customer:
                   person:
                     id: pan:arrpp7771n
+                    creds:
+                      - id: 78953432/32
+                        type: FOLIO
                 agent:
                   person:
                     id: euin:E52432
@@ -74,6 +80,23 @@ steps:
                   - time:
                       schedule:
                         frequency: R6/2024-05-15/P1M
+              - id: ff_124
+                type: STP_IN
+                customer:
+                  person:
+                    id: pan:arrpp7771n
+                    creds:
+                      - id: 78953432/32
+                        type: FOLIO
+                agent:
+                  person:
+                    id: euin:E52432
+                  organization:
+                    creds:
+                      - id: ARN-124567
+                        type: ARN
+                      - id: ARN-123456
+                        type: SUB_BROKER_ARN
             xinput:
               form:
                 id: form_1
@@ -223,13 +246,13 @@ steps:
                 creator:
                   descriptor:
                     name: ABC Mutual Fund
-                fulfillment_ids:
-                  - ff_123
                 quantity:
                   selected:
                     measure:
                       value: "3000"
                       unit: INR
+                fulfillment_ids:
+                  - ff_789
                 tags:
                   - display: true
                     descriptor:
@@ -274,21 +297,62 @@ steps:
                           name: IDCW Option
                           code: IDCW_OPTION
                         value: PAYOUT
+              - id: "15031"
+                parent_item_id: "9773"
+                descriptor:
+                  name: XYZ Liquid Fund - Regular - Growth
+                  code: SCHEME_PLAN
+                fulfillment_ids:
+                  - ff_124
+                tags:
                   - display: true
                     descriptor:
-                      name: Checklists
-                      code: CHECKLISTS
+                      name: Plan Information
+                      code: PLAN_INFORMATION
                     list:
                       - descriptor:
-                          name: Application Form
-                          code: APPLICATION_FORM
-                        value: 6547-7456-7235-4386
+                          name: Consumer Terms & Conditions
+                          code: CONSUMER_TNC
+                        value: https://sellerapp.com/legal/ondc:fis14/consumer_tnc.html
+                  - display: true
+                    descriptor:
+                      name: Plan Identifiers
+                      code: PLAN_IDENTIFIERS
+                    list:
+                      - descriptor:
+                          name: ISIN
+                          code: ISIN
+                        value: IN912757345
+                      - descriptor:
+                          name: RTA Identifier
+                          code: RTA_IDENTIFIER
+                        value: 14BZ
+                      - descriptor:
+                          name: AMFI Identifier
+                          code: AMFI_IDENTIFIER
+                        value: "975342"
+                  - display: true
+                    descriptor:
+                      name: Plan Options
+                      code: PLAN_OPTIONS
+                    list:
+                      - descriptor:
+                          name: Plan
+                          code: PLAN
+                        value: REGULAR
+                      - descriptor:
+                          name: Option
+                          code: OPTION
+                        value: GROWTH
             fulfillments:
-              - id: ff_123
-                type: SIP
+              - id: ff_789
+                type: STP_OUT
                 customer:
                   person:
                     id: pan:arrpp7771n
+                    creds:
+                      - id: 78953432/32
+                        type: FOLIO
                 agent:
                   person:
                     id: euin:E52432
@@ -319,27 +383,62 @@ steps:
                       - descriptor:
                           name: Amount Minimum
                           code: AMOUNT_MIN
-                        value: "5000"
+                        value: "1000"
                       - descriptor:
                           name: Amount Maximum
                           code: AMOUNT_MAX
-                        value: "50000"
+                        value: "10000"
                       - descriptor:
                           name: Amount Multiples
                           code: AMOUNT_MULTIPLES
                         value: "1"
                       - descriptor:
-                          name: Installments Count Minimum
-                          code: INSTALMENTS_COUNT_MIN
-                        value: "6"
+                          name: Units Minimum
+                          code: UNITS_MIN
+                        value: "1"
                       - descriptor:
-                          name: Installments Count Maximum
-                          code: INSTALMENTS_COUNT_MAX
-                        value: "12"
+                          name: Units Maximum
+                          code: UNITS_MAX
+                        value: "500"
                       - descriptor:
-                          name: Cumulative Amount Minimum
-                          code: CUMULATIVE_AMOUNT_MIN
-                        value: "30000"
+                          name: Units Multiples
+                          code: UNITS_MULTIPLES
+                        value: "1"
+              - id: ff_124
+                type: STP_IN
+                customer:
+                  person:
+                    id: pan:arrpp7771n
+                    creds:
+                      - id: 78953432/32
+                        type: FOLIO
+                agent:
+                  person:
+                    id: euin:E52432
+                  organization:
+                    creds:
+                      - id: ARN-124567
+                        type: ARN
+                      - id: ARN-123456
+                        type: SUB_BROKER_ARN
+                tags:
+                  - display: true
+                    descriptor:
+                      name: Thresholds
+                      code: THRESHOLDS
+                    list:
+                      - descriptor:
+                          name: Amount Minimum
+                          code: AMOUNT_MIN
+                        value: "1000"
+                      - descriptor:
+                          name: Amount Maximum
+                          code: AMOUNT_MAX
+                        value: "10000"
+                      - descriptor:
+                          name: Amount Multiples
+                          code: AMOUNT_MULTIPLES
+                        value: "1"
             xinput:
               form:
                 id: form_1
@@ -919,14 +1018,19 @@ steps:
                       value: "3000"
                       unit: INR
                 fulfillment_ids:
-                  - ff_123
+                  - ff_789
+              - id: "15031"
+                fulfillment_ids:
+                  - ff_124
             fulfillments:
-              - id: ff_123
-                type: SIP
+              - id: ff_789
+                type: STP_OUT
                 customer:
                   person:
                     id: pan:arrpp7771n
                     creds:
+                      - id: 78953432/32
+                        type: FOLIO
                       - id: 115.245.207.90
                         type: IP_ADDRESS
                   contact:
@@ -944,6 +1048,27 @@ steps:
                   - time:
                       schedule:
                         frequency: R6/2024-05-15/P1M
+              - id: ff_124
+                type: STP_IN
+                customer:
+                  person:
+                    id: pan:arrpp7771n
+                    creds:
+                      - id: 78953432/32
+                        type: FOLIO
+                      - id: 115.245.207.90
+                        type: IP_ADDRESS
+                  contact:
+                    phone: "9916599123"
+                agent:
+                  person:
+                    id: euin:E52432
+                  organization:
+                    creds:
+                      - id: ARN-124567
+                        type: ARN
+                      - id: ARN-123456
+                        type: SUB_BROKER_ARN
             xinput:
               form:
                 id: form_1
@@ -1172,9 +1297,7 @@ steps:
                       value: "3000"
                       unit: INR
                 fulfillment_ids:
-                  - ff_123
-                payment_ids:
-                  - pmt_123
+                  - ff_789
                 tags:
                   - display: true
                     descriptor:
@@ -1219,22 +1342,62 @@ steps:
                           name: IDCW Option
                           code: IDCW_OPTION
                         value: PAYOUT
+              - id: "15031"
+                parent_item_id: "9773"
+                descriptor:
+                  name: XYZ Liquid Fund - Regular - Growth
+                  code: SCHEME_PLAN
+                fulfillment_ids:
+                  - ff_124
+                tags:
                   - display: true
                     descriptor:
-                      name: Checklists
-                      code: CHECKLISTS
+                      name: Plan Information
+                      code: PLAN_INFORMATION
                     list:
                       - descriptor:
-                          name: Application Form
-                          code: APPLICATION_FORM
-                        value: 6547-7456-7235-4386
+                          name: Consumer Terms & Conditions
+                          code: CONSUMER_TNC
+                        value: https://sellerapp.com/legal/ondc:fis14/consumer_tnc.html
+                  - display: true
+                    descriptor:
+                      name: Plan Identifiers
+                      code: PLAN_IDENTIFIERS
+                    list:
+                      - descriptor:
+                          name: ISIN
+                          code: ISIN
+                        value: IN912757345
+                      - descriptor:
+                          name: RTA Identifier
+                          code: RTA_IDENTIFIER
+                        value: 14BZ
+                      - descriptor:
+                          name: AMFI Identifier
+                          code: AMFI_IDENTIFIER
+                        value: "975342"
+                  - display: true
+                    descriptor:
+                      name: Plan Options
+                      code: PLAN_OPTIONS
+                    list:
+                      - descriptor:
+                          name: Plan
+                          code: PLAN
+                        value: REGULAR
+                      - descriptor:
+                          name: Option
+                          code: OPTION
+                        value: GROWTH
             fulfillments:
-              - id: ff_123
-                type: SIP
+              - id: ff_789
+                type: STP_OUT
                 customer:
                   person:
                     id: pan:arrpp7771n
                     creds:
+                      - id: 78953432/32
+                        type: FOLIO
                       - id: 115.245.207.90
                         type: IP_ADDRESS
                   contact:
@@ -1269,27 +1432,66 @@ steps:
                       - descriptor:
                           name: Amount Minimum
                           code: AMOUNT_MIN
-                        value: "5000"
+                        value: "1000"
                       - descriptor:
                           name: Amount Maximum
                           code: AMOUNT_MAX
-                        value: "50000"
+                        value: "10000"
                       - descriptor:
                           name: Amount Multiples
                           code: AMOUNT_MULTIPLES
                         value: "1"
                       - descriptor:
-                          name: Installments Count Minimum
-                          code: INSTALMENTS_COUNT_MIN
-                        value: "6"
+                          name: Units Minimum
+                          code: UNITS_MIN
+                        value: "1"
                       - descriptor:
-                          name: Installments Count Maximum
-                          code: INSTALMENTS_COUNT_MAX
-                        value: "12"
+                          name: Units Maximum
+                          code: UNITS_MAX
+                        value: "500"
                       - descriptor:
-                          name: Cumulative Amount Minimum
-                          code: CUMULATIVE_AMOUNT_MIN
-                        value: "30000"
+                          name: Units Multiples
+                          code: UNITS_MULTIPLES
+                        value: "1"
+              - id: ff_124
+                type: STP_IN
+                customer:
+                  person:
+                    id: pan:arrpp7771n
+                    creds:
+                      - id: 78953432/32
+                        type: FOLIO
+                      - id: 115.245.207.90
+                        type: IP_ADDRESS
+                  contact:
+                    phone: "9916599123"
+                agent:
+                  person:
+                    id: euin:E52432
+                  organization:
+                    creds:
+                      - id: ARN-124567
+                        type: ARN
+                      - id: ARN-123456
+                        type: SUB_BROKER_ARN
+                tags:
+                  - display: true
+                    descriptor:
+                      name: Thresholds
+                      code: THRESHOLDS
+                    list:
+                      - descriptor:
+                          name: Amount Minimum
+                          code: AMOUNT_MIN
+                        value: "1000"
+                      - descriptor:
+                          name: Amount Maximum
+                          code: AMOUNT_MAX
+                        value: "10000"
+                      - descriptor:
+                          name: Amount Multiples
+                          code: AMOUNT_MULTIPLES
+                        value: "1"
             xinput:
               form:
                 id: form_1
@@ -2333,16 +2535,19 @@ steps:
                       value: "3000"
                       unit: INR
                 fulfillment_ids:
-                  - ff_123
-                payment_ids:
-                  - pmt_123
+                  - ff_789
+              - id: "15031"
+                fulfillment_ids:
+                  - ff_124
             fulfillments:
-              - id: ff_123
-                type: SIP
+              - id: ff_789
+                type: STP_OUT
                 customer:
                   person:
                     id: pan:arrpp7771n
                     creds:
+                      - id: 78953432/32
+                        type: FOLIO
                       - id: 115.245.207.90
                         type: IP_ADDRESS
                   contact:
@@ -2360,6 +2565,27 @@ steps:
                   - time:
                       schedule:
                         frequency: R6/2024-05-15/P1M
+              - id: ff_124
+                type: STP_IN
+                customer:
+                  person:
+                    id: pan:arrpp7771n
+                    creds:
+                      - id: 78953432/32
+                        type: FOLIO
+                      - id: 115.245.207.90
+                        type: IP_ADDRESS
+                  contact:
+                    phone: "9916599123"
+                agent:
+                  person:
+                    id: euin:E52432
+                  organization:
+                    creds:
+                      - id: ARN-124567
+                        type: ARN
+                      - id: ARN-123456
+                        type: SUB_BROKER_ARN
             xinput:
               form:
                 id: form_1

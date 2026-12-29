@@ -57,10 +57,13 @@ steps:
                   - ff_123
             fulfillments:
               - id: ff_123
-                type: SIP
+                type: SWP
                 customer:
                   person:
                     id: pan:arrpp7771n
+                    creds:
+                      - id: 78953432/32
+                        type: FOLIO
                 agent:
                   person:
                     id: euin:E52432
@@ -142,10 +145,13 @@ steps:
                     - ff_123
               fulfillments:
                 - id: ff_123
-                  type: SIP
+                  type: SWP
                   customer:
                     person:
                       id: pan:arrpp7771n
+                      creds:
+                        - id: 78953432/32
+                          type: FOLIO
                   agent:
                     person:
                       id: euin:E52432
@@ -285,10 +291,13 @@ steps:
                         value: 6547-7456-7235-4386
             fulfillments:
               - id: ff_123
-                type: SIP
+                type: SWP
                 customer:
                   person:
                     id: pan:arrpp7771n
+                    creds:
+                      - id: 78953432/32
+                        type: FOLIO
                 agent:
                   person:
                     id: euin:E52432
@@ -640,10 +649,13 @@ steps:
                           value: 21169d41-1ad7-4a51-af3e-f928092e87af
               fulfillments:
                 - id: ff_123
-                  type: SIP
+                  type: SWP
                   customer:
                     person:
                       id: pan:arrpp7771n
+                      creds:
+                        - id: 78953432/32
+                          type: FOLIO
                   agent:
                     person:
                       id: euin:E52432
@@ -923,11 +935,13 @@ steps:
                   - ff_123
             fulfillments:
               - id: ff_123
-                type: SIP
+                type: SWP
                 customer:
                   person:
                     id: pan:arrpp7771n
                     creds:
+                      - id: 78953432/32
+                        type: FOLIO
                       - id: 115.245.207.90
                         type: IP_ADDRESS
                   contact:
@@ -1048,11 +1062,13 @@ steps:
                     - ff_123
               fulfillments:
                 - id: ff_123
-                  type: SIP
+                  type: SWP
                   customer:
                     person:
                       id: pan:arrpp7771n
                       creds:
+                        - id: 78953432/32
+                          type: FOLIO
                         - id: 115.245.207.90
                           type: IP_ADDRESS
                     contact:
@@ -1232,11 +1248,13 @@ steps:
                         value: 6547-7456-7235-4386
             fulfillments:
               - id: ff_123
-                type: SIP
+                type: SWP
                 customer:
                   person:
                     id: pan:arrpp7771n
                     creds:
+                      - id: 78953432/32
+                        type: FOLIO
                       - id: 115.245.207.90
                         type: IP_ADDRESS
                   contact:
@@ -1474,11 +1492,13 @@ steps:
                           value: 1a72405f-ff09-429d-8fc2-16f580b8ccf2
               fulfillments:
                 - id: ff_123
-                  type: SIP
+                  type: SWP
                   customer:
                     person:
                       id: pan:arrpp7771n
                       creds:
+                        - id: 78953432/32
+                          type: FOLIO
                         - id: 115.245.207.90
                           type: IP_ADDRESS
                     contact:
@@ -1713,8 +1733,8 @@ steps:
                           code: APPLICATION_FORM
                         value: 6547-7456-7235-4386
             fulfillments:
-              - id: ff_123
-                type: SIP
+              - id: ff_789
+                type: SWP_INSTALMENT
                 state:
                   descriptor:
                     name: Ongoing
@@ -1723,6 +1743,8 @@ steps:
                   person:
                     id: pan:arrpp7771n
                     creds:
+                      - id: 78953432/32
+                        type: FOLIO
                       - id: 115.245.207.90
                         type: IP_ADDRESS
                   contact:
@@ -1995,7 +2017,7 @@ steps:
                           value: 460db903-690f-4cd7-a300-d085977c4e60
               fulfillments:
                 - id: ff_123
-                  type: SIP
+                  type: SWP
                   state:
                     descriptor:
                       name: Ongoing
@@ -2004,6 +2026,8 @@ steps:
                     person:
                       id: pan:arrpp7771n
                       creds:
+                        - id: 78953432/32
+                          type: FOLIO
                         - id: 115.245.207.90
                           type: IP_ADDRESS
                     contact:
@@ -2219,11 +2243,13 @@ steps:
                   - pmt_123
             fulfillments:
               - id: ff_123
-                type: SIP
+                type: SWP
                 customer:
                   person:
                     id: pan:arrpp7771n
                     creds:
+                      - id: 78953432/32
+                        type: FOLIO
                       - id: 115.245.207.90
                         type: IP_ADDRESS
                   contact:
@@ -2362,11 +2388,13 @@ steps:
                     - pmt_123
               fulfillments:
                 - id: ff_123
-                  type: SIP
+                  type: SWP
                   customer:
                     person:
                       id: pan:arrpp7771n
                       creds:
+                        - id: 78953432/32
+                          type: FOLIO
                         - id: 115.245.207.90
                           type: IP_ADDRESS
                     contact:
@@ -2561,7 +2589,7 @@ steps:
                         value: 6547-7456-7235-4386
             fulfillments:
               - id: ff_123
-                type: SIP
+                type: SWP
                 state:
                   descriptor:
                     name: Pending
@@ -2570,6 +2598,8 @@ steps:
                   person:
                     id: pan:arrpp7771n
                     creds:
+                      - id: 78953432/32
+                        type: FOLIO
                       - id: 115.245.207.90
                         type: IP_ADDRESS
                   contact:
@@ -2832,7 +2862,7 @@ steps:
                           value: 2624e8b3-9ff8-4e3d-ad41-43c7a3fd2dd9
               fulfillments:
                 - id: ff_123
-                  type: SIP
+                  type: SWP
                   state:
                     descriptor:
                       name: Pending
@@ -2841,6 +2871,8 @@ steps:
                     person:
                       id: pan:arrpp7771n
                       creds:
+                        - id: 78953432/32
+                          type: FOLIO
                         - id: 115.245.207.90
                           type: IP_ADDRESS
                     contact:
@@ -3094,8 +3126,8 @@ steps:
                           code: APPLICATION_FORM
                         value: 6547-7456-7235-4386
             fulfillments:
-              - id: ff_123
-                type: SIP
+              - id: ff_789
+                type: SWP_INSTALMENT
                 state:
                   descriptor:
                     name: Pending
@@ -3104,6 +3136,8 @@ steps:
                   person:
                     id: pan:arrpp7771n
                     creds:
+                      - id: 78953432/32
+                        type: FOLIO
                       - id: 115.245.207.90
                         type: IP_ADDRESS
                   contact:
@@ -3369,7 +3403,7 @@ steps:
                           value: 4a3b28d2-5bf8-43e0-97f2-168b6179ed87
               fulfillments:
                 - id: ff_123
-                  type: SIP
+                  type: SWP
                   state:
                     descriptor:
                       name: Pending
@@ -3378,6 +3412,8 @@ steps:
                     person:
                       id: pan:arrpp7771n
                       creds:
+                        - id: 78953432/32
+                          type: FOLIO
                         - id: 115.245.207.90
                           type: IP_ADDRESS
                     contact:
@@ -3630,8 +3666,8 @@ steps:
                           code: APPLICATION_FORM
                         value: 6547-7456-7235-4386
             fulfillments:
-              - id: ff_123
-                type: SIP
+              - id: ff_789
+                type: SWP_INSTALMENT
                 state:
                   descriptor:
                     name: Ongoing
@@ -3640,6 +3676,8 @@ steps:
                   person:
                     id: pan:arrpp7771n
                     creds:
+                      - id: 78953432/32
+                        type: FOLIO
                       - id: 115.245.207.90
                         type: IP_ADDRESS
                   contact:
@@ -3912,7 +3950,7 @@ steps:
                           value: 460db903-690f-4cd7-a300-d085977c4e60
               fulfillments:
                 - id: ff_123
-                  type: SIP
+                  type: SWP
                   state:
                     descriptor:
                       name: Ongoing
@@ -3921,6 +3959,8 @@ steps:
                     person:
                       id: pan:arrpp7771n
                       creds:
+                        - id: 78953432/32
+                          type: FOLIO
                         - id: 115.245.207.90
                           type: IP_ADDRESS
                     contact:

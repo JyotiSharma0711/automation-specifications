@@ -70,6 +70,10 @@ steps:
                         type: ARN
                       - id: ARN-123456
                         type: SUB_BROKER_ARN
+                stops:
+                  - time:
+                      schedule:
+                        frequency: R6/2024-05-15/P1M
             tags:
               - display: false
                 descriptor:

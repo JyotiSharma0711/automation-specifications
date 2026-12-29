@@ -70,6 +70,10 @@ steps:
                         type: ARN
                       - id: ARN-123456
                         type: SUB_BROKER_ARN
+                stops:
+                  - time:
+                      schedule:
+                        frequency: R6/2024-05-15/P1M
             tags:
               - display: false
                 descriptor:
@@ -3168,8 +3172,8 @@ steps:
                           code: APPLICATION_FORM
                         value: 6547-7456-7235-4386
             fulfillments:
-              - id: ff_123
-                type: SIP
+              - id: ff_789
+                type: SIP_INSTALMENT
                 state:
                   descriptor:
                     name: Pending
@@ -3178,7 +3182,7 @@ steps:
                   person:
                     id: pan:arrpp7771n
                     creds:
-                      - id: 115.245.207.90
+                      - id: ff_789
                         type: IP_ADDRESS
                   contact:
                     phone: "9916599123"
@@ -3187,9 +3191,9 @@ steps:
                     id: euin:E52432
                   organization:
                     creds:
-                      - id: ARN-124567
+                      - id: ff_789
                         type: ARN
-                      - id: ARN-123456
+                      - id: ff_789
                         type: SUB_BROKER_ARN
                 stops:
                   - time:
@@ -3710,8 +3714,8 @@ steps:
                           code: APPLICATION_FORM
                         value: 6547-7456-7235-4386
             fulfillments:
-              - id: ff_123
-                type: SIP
+              - id: ff_789
+                type: SIP_INSTALMENT
                 state:
                   descriptor:
                     name: Ongoing
@@ -3720,7 +3724,7 @@ steps:
                   person:
                     id: pan:arrpp7771n
                     creds:
-                      - id: 115.245.207.90
+                      - id: ff_789
                         type: IP_ADDRESS
                   contact:
                     phone: "9916599123"
@@ -3729,9 +3733,9 @@ steps:
                     id: euin:E52432
                   organization:
                     creds:
-                      - id: ARN-124567
+                      - id: ff_789
                         type: ARN
-                      - id: ARN-123456
+                      - id: ff_789
                         type: SUB_BROKER_ARN
                 stops:
                   - time:
@@ -4213,7 +4217,7 @@ steps:
           ttl: PT10M
           bpp_id: api.sellerapp.com
           bpp_uri: https://api.sellerapp.com/ondc
-          action: on_update
+          action: update
         message:
           order: {}
       saveData:

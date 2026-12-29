@@ -8,7 +8,7 @@ meta:
   flowName: Main Search
 transaction_data:
   transaction_id: fa3d9290-0991-4a10-8ac2-4012f7d58d3f
-  latest_timestamp: 1970-01-01 00:00:00+00:00
+  latest_timestamp: 1970-01-01T00:00:00.000Z
   bap_id: bap.example.com
   bap_uri: https://bap.example.com
   bpp_id: bpp.example.com
@@ -37,7 +37,7 @@ steps:
         context:
           domain: ONDC:FIS14
           action: search
-          timestamp: 2026-04-10 07:45:39.830000+00:00
+          timestamp: 2026-04-10T07:45:39.830Z
           transaction_id: fa3d9290-0991-4a10-8ac2-4012f7d58d3f
           message_id: e60dff92-29b6-498a-9895-102419251ebe
           bap_id: bap.example.com

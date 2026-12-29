@@ -8,7 +8,7 @@ meta:
   flowName: Redemption By Amount
 transaction_data:
   transaction_id: 223e1339-e6d3-4b6d-94fd-5f92835d038c
-  latest_timestamp: 1970-01-01 00:00:00+00:00
+  latest_timestamp: 1970-01-01T00:00:00.000Z
   bap_id: bap.example.com
   bap_uri: https://bap.example.com
   bpp_id: bpp.example.com
@@ -46,7 +46,7 @@ steps:
       context:
         domain: ONDC:FIS14
         action: select
-        timestamp: 2026-04-10 07:45:40.337000+00:00
+        timestamp: 2026-04-10T07:45:40.337Z
         transaction_id: 223e1339-e6d3-4b6d-94fd-5f92835d038c
         message_id: 7c99afeb-c733-4950-820b-6a512ea4d127
         bap_id: bap.example.com
@@ -71,12 +71,17 @@ steps:
                 measure:
                   value: '3000'
                   unit: INR
+            fulfillment_ids:
+            - ff_789
           fulfillments:
-          - id: ff_123
-            type: SIP
+          - id: ff_789
+            type: REDEMPTION
             customer:
               person:
                 id: pan:arrpp7771n
+                creds:
+                - id: 78953432/32
+                  type: FOLIO
             agent:
               person:
                 id: euin:E52432
@@ -86,10 +91,6 @@ steps:
                   type: ARN
                 - id: ARN-123456
                   type: SUB_BROKER_ARN
-            stops:
-            - time:
-                schedule:
-                  frequency: R6/2024-05-15/P1M
           tags:
           - display: false
             descriptor:
@@ -113,7 +114,7 @@ steps:
       context:
         domain: ONDC:FIS14
         action: select
-        timestamp: 2026-09-01 14:11:22.973000+00:00
+        timestamp: 2026-09-01T14:11:22.973Z
         transaction_id: 223e1339-e6d3-4b6d-94fd-5f92835d038c
         message_id: 56ee01d9-093a-438f-a768-600db229b4a0
         bap_id: bap.example.com
@@ -185,7 +186,7 @@ steps:
       context:
         domain: ONDC:FIS14
         action: on_select
-        timestamp: 2026-04-10 07:45:40.337000+00:00
+        timestamp: 2026-04-10T07:45:40.337Z
         transaction_id: 223e1339-e6d3-4b6d-94fd-5f92835d038c
         message_id: f3ccb900-6b54-417b-9057-1a289fc111b3
         bap_id: bap.example.com
@@ -414,7 +415,7 @@ steps:
       context:
         domain: ONDC:FIS14
         action: on_select
-        timestamp: 2026-09-01 14:11:23.001000+00:00
+        timestamp: 2026-09-01T14:11:23.001Z
         transaction_id: 223e1339-e6d3-4b6d-94fd-5f92835d038c
         message_id: 56ee01d9-093a-438f-a768-600db229b4a0
         bap_id: bap.example.com
@@ -666,7 +667,7 @@ steps:
       context:
         domain: ONDC:FIS14
         action: init
-        timestamp: 2026-04-10 07:45:40.337000+00:00
+        timestamp: 2026-04-10T07:45:40.337Z
         transaction_id: 223e1339-e6d3-4b6d-94fd-5f92835d038c
         message_id: b1d28557-b52c-43b4-b0de-ccc989bc9b07
         bap_id: bap.example.com
@@ -745,7 +746,7 @@ steps:
       context:
         domain: ONDC:FIS14
         action: init
-        timestamp: 2026-09-01 14:11:23.042000+00:00
+        timestamp: 2026-09-01T14:11:23.042Z
         transaction_id: 223e1339-e6d3-4b6d-94fd-5f92835d038c
         message_id: 85e8f358-7124-41c8-9d16-b45029556b8b
         bap_id: bap.example.com
@@ -847,7 +848,7 @@ steps:
       context:
         domain: ONDC:FIS14
         action: on_init
-        timestamp: 2026-04-10 07:45:40.337000+00:00
+        timestamp: 2026-04-10T07:45:40.337Z
         transaction_id: 223e1339-e6d3-4b6d-94fd-5f92835d038c
         message_id: ee08f815-17de-464c-9633-43574045f3ce
         bap_id: bap.example.com
@@ -1022,7 +1023,7 @@ steps:
       context:
         domain: ONDC:FIS14
         action: on_init
-        timestamp: 2026-09-01 14:11:23.128000+00:00
+        timestamp: 2026-09-01T14:11:23.128Z
         transaction_id: 223e1339-e6d3-4b6d-94fd-5f92835d038c
         message_id: 85e8f358-7124-41c8-9d16-b45029556b8b
         bap_id: bap.example.com
@@ -1219,7 +1220,7 @@ steps:
       context:
         domain: ONDC:FIS14
         action: confirm
-        timestamp: 2026-04-10 07:45:40.337000+00:00
+        timestamp: 2026-04-10T07:45:40.337Z
         transaction_id: 223e1339-e6d3-4b6d-94fd-5f92835d038c
         message_id: 7111567c-4b49-43d6-b550-50b0f2d7b5a1
         bap_id: bap.example.com
@@ -1312,7 +1313,7 @@ steps:
       context:
         domain: ONDC:FIS14
         action: confirm
-        timestamp: 2026-09-01 14:11:23.174000+00:00
+        timestamp: 2026-09-01T14:11:23.174Z
         transaction_id: 223e1339-e6d3-4b6d-94fd-5f92835d038c
         message_id: 70f80823-3426-4806-a00a-6bd132218774
         bap_id: bap.example.com
@@ -1428,7 +1429,7 @@ steps:
       context:
         domain: ONDC:FIS14
         action: on_confirm
-        timestamp: 2026-04-10 07:45:40.337000+00:00
+        timestamp: 2026-04-10T07:45:40.337Z
         transaction_id: 223e1339-e6d3-4b6d-94fd-5f92835d038c
         message_id: ae4b87de-2793-4f73-9fb5-0f71e722cd09
         bap_id: bap.example.com
@@ -1641,7 +1642,7 @@ steps:
       context:
         domain: ONDC:FIS14
         action: on_confirm
-        timestamp: 2026-09-01 14:11:23.275000+00:00
+        timestamp: 2026-09-01T14:11:23.275Z
         transaction_id: 223e1339-e6d3-4b6d-94fd-5f92835d038c
         message_id: 70f80823-3426-4806-a00a-6bd132218774
         bap_id: bap.example.com
@@ -1834,7 +1835,7 @@ steps:
       context:
         domain: ONDC:FIS14
         action: on_update
-        timestamp: 2026-04-10 07:45:40.337000+00:00
+        timestamp: 2026-04-10T07:45:40.337Z
         transaction_id: 223e1339-e6d3-4b6d-94fd-5f92835d038c
         message_id: 585eb492-30a1-4a1b-8fff-a78f2c64843c
         bap_id: bap.example.com
@@ -1926,7 +1927,7 @@ steps:
               listed_value: '20.2500'
             time:
               label: NAV Date
-              timestamp: 2024-07-23 00:00:00+05:30
+              timestamp: 2024-07-23T00:00:00+05:30
           fulfillments:
           - id: ff_008
             type: REDEMPTION
@@ -2071,7 +2072,7 @@ steps:
       context:
         domain: ONDC:FIS14
         action: on_update
-        timestamp: 2026-09-01 14:11:26.845000+00:00
+        timestamp: 2026-09-01T14:11:26.845Z
         transaction_id: 223e1339-e6d3-4b6d-94fd-5f92835d038c
         message_id: 8f5e0275-ed8e-4e32-ad61-e0dd0804b7e7
         bap_id: bap.example.com
@@ -2162,7 +2163,7 @@ steps:
               listed_value: '20.2500'
             time:
               label: NAV Date
-              timestamp: 2024-07-23 00:00:00+05:30
+              timestamp: 2024-07-23T00:00:00+05:30
           fulfillments:
           - id: ff_789
             type: REDEMPTION
