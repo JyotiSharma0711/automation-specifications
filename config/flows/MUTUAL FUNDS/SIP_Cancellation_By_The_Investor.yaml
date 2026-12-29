@@ -9,10 +9,10 @@ meta:
 transaction_data:
   transaction_id: c811550d-effb-435b-a62b-6eb30e355fb7
   latest_timestamp: 1970-01-01T00:00:00.000Z
-  bap_id: bap.example.com
-  bap_uri: https://bap.example.com
-  bpp_id: bpp.example.com
-  bpp_uri: https://bpp.example.com
+  bap_id: api.buyerapp.com
+  bap_uri: https://api.buyerapp.com/ondc
+  bpp_id: api.sellerapp.com
+  bpp_uri: https://api.sellerapp.com/ondc
 steps:
   - api: select
     action_id: select
@@ -31,11 +31,11 @@ steps:
           timestamp: 2026-04-10T07:45:38.226Z
           transaction_id: 0afdec5a-a1dd-4284-a493-b3eb9a6901d9
           message_id: a5ba6b6e-1fab-48ea-a023-1956f8adc59f
-          bap_id: bap.example.com
-          bap_uri: https://bap.example.com
+          bap_id: api.buyerapp.com
+          bap_uri: https://api.buyerapp.com/ondc
           ttl: PT30S
-          bpp_id: bpp.example.com
-          bpp_uri: https://bpp.example.com
+          bpp_id: api.sellerapp.com
+          bpp_uri: https://api.sellerapp.com/ondc
           version: 2.1.0
           location:
             country:
@@ -119,11 +119,11 @@ steps:
             timestamp: 2026-07-22T06:52:21.113Z
             transaction_id: c811550d-effb-435b-a62b-6eb30e355fb7
             message_id: d73b91b8-569d-4b95-b2b7-2165b1958395
-            bap_id: bap.example.com
-            bap_uri: https://bap.example.com
+            bap_id: api.buyerapp.com
+            bap_uri: https://api.buyerapp.com/ondc
             ttl: PT30S
-            bpp_id: bpp.example.com
-            bpp_uri: https://bpp.example.com
+            bpp_id: api.sellerapp.com
+            bpp_uri: https://api.sellerapp.com/ondc
             version: 2.1.0
             location:
               country:
@@ -358,11 +358,11 @@ steps:
             timestamp: 2026-07-22T06:52:21.143Z
             transaction_id: c811550d-effb-435b-a62b-6eb30e355fb7
             message_id: d73b91b8-569d-4b95-b2b7-2165b1958395
-            bap_id: bap.example.com
-            bap_uri: https://bap.example.com
+            bap_id: api.buyerapp.com
+            bap_uri: https://api.buyerapp.com/ondc
             ttl: PT30S
-            bpp_id: bpp.example.com
-            bpp_uri: https://bpp.example.com
+            bpp_id: api.sellerapp.com
+            bpp_uri: https://api.sellerapp.com/ondc
             version: 2.1.0
             location:
               country:
@@ -744,11 +744,11 @@ steps:
             timestamp: 2026-07-22T06:52:26.682Z
             transaction_id: c811550d-effb-435b-a62b-6eb30e355fb7
             message_id: d2ac6f5d-4801-4495-ada3-7df013048a72
-            bap_id: bap.example.com
-            bap_uri: https://bap.example.com
+            bap_id: api.buyerapp.com
+            bap_uri: https://api.buyerapp.com/ondc
             ttl: PT30S
-            bpp_id: bpp.example.com
-            bpp_uri: https://bpp.example.com
+            bpp_id: api.sellerapp.com
+            bpp_uri: https://api.sellerapp.com/ondc
             version: 2.1.0
             location:
               country:
@@ -1179,11 +1179,11 @@ steps:
             timestamp: 2026-07-22T06:52:26.703Z
             transaction_id: c811550d-effb-435b-a62b-6eb30e355fb7
             message_id: d2ac6f5d-4801-4495-ada3-7df013048a72
-            bap_id: bap.example.com
-            bap_uri: https://bap.example.com
+            bap_id: api.buyerapp.com
+            bap_uri: https://api.buyerapp.com/ondc
             ttl: PT30S
-            bpp_id: bpp.example.com
-            bpp_uri: https://bpp.example.com
+            bpp_id: api.sellerapp.com
+            bpp_uri: https://api.sellerapp.com/ondc
             version: 2.1.0
             location:
               country:
@@ -1649,11 +1649,11 @@ steps:
             timestamp: 2026-07-22T06:52:26.783Z
             transaction_id: c811550d-effb-435b-a62b-6eb30e355fb7
             message_id: 95cd08d5-3201-41f2-bf06-3cdb0351468f
-            bap_id: bap.example.com
-            bap_uri: https://bap.example.com
+            bap_id: api.buyerapp.com
+            bap_uri: https://api.buyerapp.com/ondc
             ttl: PT30S
-            bpp_id: bpp.example.com
-            bpp_uri: https://bpp.example.com
+            bpp_id: api.sellerapp.com
+            bpp_uri: https://api.sellerapp.com/ondc
             version: 2.1.0
             location:
               country:
@@ -2008,11 +2008,11 @@ steps:
             timestamp: 2026-07-22T06:52:26.837Z
             transaction_id: c811550d-effb-435b-a62b-6eb30e355fb7
             message_id: 95cd08d5-3201-41f2-bf06-3cdb0351468f
-            bap_id: bap.example.com
-            bap_uri: https://bap.example.com
+            bap_id: api.buyerapp.com
+            bap_uri: https://api.buyerapp.com/ondc
             ttl: PT30S
-            bpp_id: bpp.example.com
-            bpp_uri: https://bpp.example.com
+            bpp_id: api.sellerapp.com
+            bpp_uri: https://api.sellerapp.com/ondc
             version: 2.1.0
             location:
               country:
@@ -2391,11 +2391,11 @@ steps:
             timestamp: 2026-07-22T06:52:26.907Z
             transaction_id: c811550d-effb-435b-a62b-6eb30e355fb7
             message_id: c8f010ee-1eee-4bb3-8c92-5e83f99ea7c9
-            bap_id: bap.example.com
-            bap_uri: https://bap.example.com
+            bap_id: api.buyerapp.com
+            bap_uri: https://api.buyerapp.com/ondc
             ttl: PT30S
-            bpp_id: bpp.example.com
-            bpp_uri: https://bpp.example.com
+            bpp_id: api.sellerapp.com
+            bpp_uri: https://api.sellerapp.com/ondc
             version: 2.1.0
             location:
               country:
@@ -2798,11 +2798,11 @@ steps:
             timestamp: 2026-07-22T06:52:26.954Z
             transaction_id: c811550d-effb-435b-a62b-6eb30e355fb7
             message_id: c8f010ee-1eee-4bb3-8c92-5e83f99ea7c9
-            bap_id: bap.example.com
-            bap_uri: https://bap.example.com
+            bap_id: api.buyerapp.com
+            bap_uri: https://api.buyerapp.com/ondc
             ttl: PT30S
-            bpp_id: bpp.example.com
-            bpp_uri: https://bpp.example.com
+            bpp_id: api.sellerapp.com
+            bpp_uri: https://api.sellerapp.com/ondc
             version: 2.1.0
             location:
               country:
@@ -3361,11 +3361,11 @@ steps:
             timestamp: 2026-07-22T06:52:30.300Z
             transaction_id: c811550d-effb-435b-a62b-6eb30e355fb7
             message_id: b6bc4755-629e-4020-addb-08411d85d137
-            bap_id: bap.example.com
-            bap_uri: https://bap.example.com
+            bap_id: api.buyerapp.com
+            bap_uri: https://api.buyerapp.com/ondc
             ttl: PT30S
-            bpp_id: bpp.example.com
-            bpp_uri: https://bpp.example.com
+            bpp_id: api.sellerapp.com
+            bpp_uri: https://api.sellerapp.com/ondc
             version: 2.1.0
             location:
               country:
@@ -3920,11 +3920,11 @@ steps:
             timestamp: 2026-07-22T06:52:30.326Z
             transaction_id: c811550d-effb-435b-a62b-6eb30e355fb7
             message_id: 3fe5d5ed-7b56-4df9-bb39-2f377b22fd15
-            bap_id: bap.example.com
-            bap_uri: https://bap.example.com
+            bap_id: api.buyerapp.com
+            bap_uri: https://api.buyerapp.com/ondc
             ttl: PT30S
-            bpp_id: bpp.example.com
-            bpp_uri: https://bpp.example.com
+            bpp_id: api.sellerapp.com
+            bpp_uri: https://api.sellerapp.com/ondc
             version: 2.1.0
             location:
               country:
@@ -4243,11 +4243,11 @@ steps:
             timestamp: 2026-07-22T06:52:30.398Z
             transaction_id: c811550d-effb-435b-a62b-6eb30e355fb7
             message_id: 54dc7c00-5859-4353-98bd-56736e5d5b47
-            bap_id: bap.example.com
-            bap_uri: https://bap.example.com
+            bap_id: api.buyerapp.com
+            bap_uri: https://api.buyerapp.com/ondc
             ttl: PT30S
-            bpp_id: bpp.example.com
-            bpp_uri: https://bpp.example.com
+            bpp_id: api.sellerapp.com
+            bpp_uri: https://api.sellerapp.com/ondc
             version: 2.1.0
             location:
               country:
@@ -4338,11 +4338,11 @@ steps:
             timestamp: 2026-07-22T06:52:30.460Z
             transaction_id: c811550d-effb-435b-a62b-6eb30e355fb7
             message_id: 54dc7c00-5859-4353-98bd-56736e5d5b47
-            bap_id: bap.example.com
-            bap_uri: https://bap.example.com
+            bap_id: api.buyerapp.com
+            bap_uri: https://api.buyerapp.com/ondc
             ttl: PT30S
-            bpp_id: bpp.example.com
-            bpp_uri: https://bpp.example.com
+            bpp_id: api.sellerapp.com
+            bpp_uri: https://api.sellerapp.com/ondc
             version: 2.1.0
             location:
               country:
