@@ -3197,7 +3197,7 @@ steps:
                       value: "3000"
                       unit: INR
                 fulfillment_ids:
-                  - ff_789
+                  - ff_123
                 payment_ids:
                   - pmt_123
                 tags:
@@ -3267,7 +3267,7 @@ steps:
                       value: "5000"
                       unit: INR
                 fulfillment_ids:
-                  - ff_790
+                  - ff_124
                 payment_ids:
                   - pmt_123
                 tags:
@@ -3324,8 +3324,8 @@ steps:
                           code: APPLICATION_FORM
                         value: 6547-7456-7235-4386
             fulfillments:
-              - id: ff_789
-                type: SIP_INSTALMENT
+              - id: ff_123
+                type: SIP
                 state:
                   descriptor:
                     name: Ongoing
@@ -3402,8 +3402,8 @@ steps:
                           name: Remaining Instalments
                           code: REMAINING_INSTALMENTS
                         value: "6"
-              - id: ff_790
-                type: SIP_INSTALMENT
+              - id: ff_124
+                type: SIP
                 state:
                   descriptor:
                     name: Ongoing
@@ -3541,7 +3541,7 @@ steps:
                 - item:
                     id: "12391"
                     fulfillment_ids:
-                      - ff_789
+                      - ff_123
                   title: SIP
                   price:
                     currency: INR
@@ -3549,7 +3549,7 @@ steps:
                 - item:
                     id: "15031"
                     fulfillment_ids:
-                      - ff_790
+                      - ff_124
                   title: SIP
                   price:
                     currency: INR
@@ -3643,7 +3643,7 @@ steps:
                         value: "3000"
                         unit: INR
                   fulfillment_ids:
-                    - ff_789
+                    - ff_124
                   payment_ids:
                     - pmt_123
                   tags:
@@ -3713,7 +3713,7 @@ steps:
                         value: "5000"
                         unit: INR
                   fulfillment_ids:
-                    - ff_790
+                    - ff_124
                   payment_ids:
                     - pmt_123
                   tags:
@@ -3909,7 +3909,7 @@ steps:
                   - item:
                       id: "12391"
                       fulfillment_ids:
-                        - ff_789
+                        - ff_123
                     title: SIP
                     price:
                       currency: INR
@@ -3917,7 +3917,7 @@ steps:
                   - item:
                       id: "15031"
                       fulfillment_ids:
-                        - ff_790
+                        - ff_124
                     title: SIP
                     price:
                       currency: INR
@@ -5193,7 +5193,7 @@ steps:
                       value: "3000"
                       unit: INR
                 fulfillment_ids:
-                  - ff_789
+                  - ff_123
                 payment_ids:
                   - pmt_123
                 tags:
@@ -5263,7 +5263,7 @@ steps:
                       value: "5000"
                       unit: INR
                 fulfillment_ids:
-                  - ff_790
+                  - ff_124
                 payment_ids:
                   - pmt_123
                 tags:
@@ -5320,8 +5320,8 @@ steps:
                           code: APPLICATION_FORM
                         value: 6547-7456-7235-4386
             fulfillments:
-              - id: ff_789
-                type: SIP_INSTALMENT
+              - id: ff_123
+                type: SIP
                 state:
                   descriptor:
                     name: Pending
@@ -5385,8 +5385,8 @@ steps:
                           name: Cumulative Amount Minimum
                           code: CUMULATIVE_AMOUNT_MIN
                         value: "30000"
-              - id: ff_790
-                type: SIP_INSTALMENT
+              - id: ff_124
+                type: SIP
                 state:
                   descriptor:
                     name: Pending
@@ -5511,7 +5511,7 @@ steps:
                 - item:
                     id: "12391"
                     fulfillment_ids:
-                      - ff_789
+                      - ff_123
                   title: SIP
                   price:
                     currency: INR
@@ -5519,7 +5519,7 @@ steps:
                 - item:
                     id: "15031"
                     fulfillment_ids:
-                      - ff_790
+                      - ff_124
                   title: SIP
                   price:
                     currency: INR
@@ -5610,7 +5610,7 @@ steps:
                         value: "3000"
                         unit: INR
                   fulfillment_ids:
-                    - ff_123
+                    - ff_124
                   payment_ids:
                     - pmt_123
                   tags:
@@ -6015,7 +6015,7 @@ steps:
                       value: "3000"
                       unit: INR
                 fulfillment_ids:
-                  - ff_789
+                  - ff_123
                 payment_ids:
                   - pmt_123
                 tags:
@@ -6085,7 +6085,7 @@ steps:
                       value: "5000"
                       unit: INR
                 fulfillment_ids:
-                  - ff_790
+                  - ff_124
                 payment_ids:
                   - pmt_123
                 tags:
@@ -6142,8 +6142,8 @@ steps:
                           code: APPLICATION_FORM
                         value: 6547-7456-7235-4386
             fulfillments:
-              - id: ff_789
-                type: SIP_INSTALMENT
+              - id: ff_123
+                type: SIP
                 state:
                   descriptor:
                     name: Ongoing
@@ -6220,8 +6220,8 @@ steps:
                           name: Remaining Instalments
                           code: REMAINING_INSTALMENTS
                         value: "6"
-              - id: ff_790
-                type: SIP_INSTALMENT
+              - id: ff_124
+                type: SIP
                 state:
                   descriptor:
                     name: Ongoing
@@ -6359,7 +6359,7 @@ steps:
                 - item:
                     id: "12391"
                     fulfillment_ids:
-                      - ff_789
+                      - ff_123
                   title: SIP
                   price:
                     currency: INR
@@ -6367,7 +6367,7 @@ steps:
                 - item:
                     id: "15031"
                     fulfillment_ids:
-                      - ff_790
+                      - ff_124
                   title: SIP
                   price:
                     currency: INR
@@ -6452,7 +6452,7 @@ steps:
                         value: "3000"
                         unit: INR
                   fulfillment_ids:
-                    - ff_789
+                    - ff_124
                   payment_ids:
                     - pmt_123
                   tags:
@@ -6522,7 +6522,7 @@ steps:
                         value: "5000"
                         unit: INR
                   fulfillment_ids:
-                    - ff_790
+                    - ff_124
                   payment_ids:
                     - pmt_123
                   tags:
@@ -6718,7 +6718,7 @@ steps:
                   - item:
                       id: "12391"
                       fulfillment_ids:
-                        - ff_789
+                        - ff_123
                     title: SIP
                     price:
                       currency: INR
@@ -6726,7 +6726,7 @@ steps:
                   - item:
                       id: "15031"
                       fulfillment_ids:
-                        - ff_790
+                        - ff_124
                     title: SIP
                     price:
                       currency: INR

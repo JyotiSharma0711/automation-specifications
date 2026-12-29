@@ -415,9 +415,9 @@ steps:
                           code: AMOUNT_MULTIPLES
                         value: "1"
             payments:
-              - collected_by: BPP
+              - collected_by: BAP
                 type: PRE_FULFILLMENT
-              - collected_by: BPP
+              - collected_by: BAP
                 type: PRE_FULFILLMENT
                 tags:
                   - descriptor:
@@ -427,7 +427,7 @@ steps:
                       - descriptor:
                           code: MODE
                         value: NETBANKING
-              - collected_by: BPP
+              - collected_by: BAP
                 type: PRE_FULFILLMENT
                 tags:
                   - descriptor:
@@ -440,7 +440,7 @@ steps:
                       - descriptor:
                           code: AUTH
                         value: COLLECT
-              - collected_by: BPP
+              - collected_by: BAP
                 type: PRE_FULFILLMENT
                 tags:
                   - descriptor:
@@ -685,9 +685,9 @@ steps:
                             code: AMOUNT_MULTIPLES
                           value: "1"
               payments:
-                - collected_by: BPP
+                - collected_by: BAP
                   type: PRE_FULFILLMENT
-                - collected_by: BPP
+                - collected_by: BAP
                   type: PRE_FULFILLMENT
                   tags:
                     - descriptor:
@@ -697,7 +697,7 @@ steps:
                         - descriptor:
                             code: MODE
                           value: NETBANKING
-                - collected_by: BPP
+                - collected_by: BAP
                   type: PRE_FULFILLMENT
                   tags:
                     - descriptor:
@@ -710,7 +710,7 @@ steps:
                         - descriptor:
                             code: AUTH
                           value: COLLECT
-                - collected_by: BPP
+                - collected_by: BAP
                   type: PRE_FULFILLMENT
                   tags:
                     - descriptor:
@@ -828,7 +828,7 @@ steps:
               form_response:
                 submission_id: 6547-7456-7235-4386
             payments:
-              - collected_by: BPP
+              - collected_by: BAP
                 params:
                   amount: "3000"
                   currency: INR
@@ -932,7 +932,7 @@ steps:
                         - id: ARN-124567
                           type: ARN
               payments:
-                - collected_by: BPP
+                - collected_by: BAP
                   params:
                     amount: "3000"
                     currency: INR
@@ -1141,7 +1141,7 @@ steps:
                         value: "1"
             payments:
               - id: pmt_123
-                collected_by: BPP
+                collected_by: BAP
                 status: NOT-PAID
                 params:
                   amount: "5000"
@@ -1361,7 +1361,7 @@ steps:
               payments:
                 - id: e72af2ad-f346-4065-b963-2f41e425f9a7
                   status: NOT-PAID
-                  collected_by: BPP
+                  collected_by: BAP
                   params:
                     amount: "3000"
                     currency: INR
@@ -1496,7 +1496,7 @@ steps:
                 submission_id: 6547-7456-7235-4386
             payments:
               - id: pmt_123
-                collected_by: BPP
+                collected_by: BAP
                 status: NOT-PAID
                 params:
                   amount: "5000"
@@ -1616,7 +1616,7 @@ steps:
               payments:
                 - id: e72af2ad-f346-4065-b963-2f41e425f9a7
                   status: NOT-PAID
-                  collected_by: BPP
+                  collected_by: BAP
                   params:
                     amount: "3000"
                     currency: INR
@@ -1851,7 +1851,7 @@ steps:
                         value: "21432432"
             payments:
               - id: pmt_123
-                collected_by: BPP
+                collected_by: BAP
                 url: https://api.sellerapp.com/payment?k=abdafaf
                 status: NOT-PAID
                 params:
@@ -2111,7 +2111,7 @@ steps:
               payments:
                 - id: e72af2ad-f346-4065-b963-2f41e425f9a7
                   status: NOT-PAID
-                  collected_by: BPP
+                  collected_by: BAP
                   params:
                     amount: "3000"
                     currency: INR
@@ -2389,7 +2389,7 @@ steps:
                         value: "1"
             payments:
               - id: pmt_123
-                collected_by: BPP
+                collected_by: BAP
                 status: FAILED
                 params:
                   amount: "5000"
@@ -2656,7 +2656,7 @@ steps:
               payments:
                 - id: e72af2ad-f346-4065-b963-2f41e425f9a7
                   status: FAILED
-                  collected_by: BPP
+                  collected_by: BAP
                   params:
                     amount: "3000"
                     currency: INR
@@ -2783,7 +2783,7 @@ steps:
           order:
             id: mfpp_213adf123af
             payments:
-              - collected_by: BPP
+              - collected_by: BAP
                 params:
                   amount: "3000"
                   currency: INR
@@ -2855,7 +2855,7 @@ steps:
             order:
               id: mfpp_213adf123af
               payments:
-                - collected_by: BPP
+                - collected_by: BAP
                   params:
                     amount: "3000"
                     currency: INR
@@ -3058,7 +3058,7 @@ steps:
                         value: "1"
             payments:
               - id: pmt_123
-                collected_by: BPP
+                collected_by: BAP
                 status: FAILED
                 params:
                   amount: "3000"
@@ -3096,7 +3096,7 @@ steps:
                           code: REASON_MESSAGE
                         value: Daily debit limit threshold for the bank account is crossed.
               - id: pmt_587
-                collected_by: BPP
+                collected_by: BAP
                 url: upi://pay?pa=UPIID@oksbi&amp;pn=NAME&amp;&tr=123456789&amp;cu=INR&amp;am=3000
                 status: NOT-PAID
                 params:
@@ -3353,7 +3353,7 @@ steps:
               payments:
                 - id: e72af2ad-f346-4065-b963-2f41e425f9a7
                   status: FAILED
-                  collected_by: BPP
+                  collected_by: BAP
                   params:
                     amount: "3000"
                     currency: INR
@@ -3389,7 +3389,7 @@ steps:
                             name: Reason Message
                             code: REASON_MESSAGE
                           value: Daily debit limit threshold for the bank account is crossed.
-                - collected_by: BPP
+                - collected_by: BAP
                   params:
                     amount: "3000"
                     currency: INR
@@ -3707,7 +3707,7 @@ steps:
                 submission_id: 8745-1247-6587-8647
             payments:
               - id: pmt_123
-                collected_by: BPP
+                collected_by: BAP
                 status: FAILED
                 params:
                   amount: "3000"
@@ -3745,7 +3745,7 @@ steps:
                           code: REASON_MESSAGE
                         value: Daily debit limit threshold for the bank account is crossed.
               - id: pmt_587
-                collected_by: BPP
+                collected_by: BAP
                 status: PAID
                 params:
                   amount: "3000"
@@ -4005,7 +4005,7 @@ steps:
               payments:
                 - id: e72af2ad-f346-4065-b963-2f41e425f9a7
                   status: FAILED
-                  collected_by: BPP
+                  collected_by: BAP
                   params:
                     amount: "3000"
                     currency: INR
@@ -4041,7 +4041,7 @@ steps:
                             name: Reason Message
                             code: REASON_MESSAGE
                           value: Daily debit limit threshold for the bank account is crossed.
-                - collected_by: BPP
+                - collected_by: BAP
                   params:
                     amount: "3000"
                     currency: INR
@@ -4306,7 +4306,7 @@ steps:
                         value: "1"
             payments:
               - id: pmt_123
-                collected_by: BPP
+                collected_by: BAP
                 status: FAILED
                 params:
                   amount: "3000"
@@ -4344,7 +4344,7 @@ steps:
                           code: REASON_MESSAGE
                         value: Daily debit limit threshold for the bank account is crossed.
               - id: pmt_587
-                collected_by: BPP
+                collected_by: BAP
                 status: PAID
                 params:
                   amount: "3000"
@@ -4598,7 +4598,7 @@ steps:
               payments:
                 - id: e72af2ad-f346-4065-b963-2f41e425f9a7
                   status: FAILED
-                  collected_by: BPP
+                  collected_by: BAP
                   params:
                     amount: "3000"
                     currency: INR
@@ -4634,7 +4634,7 @@ steps:
                             name: Reason Message
                             code: REASON_MESSAGE
                           value: Daily debit limit threshold for the bank account is crossed.
-                - collected_by: BPP
+                - collected_by: BAP
                   params:
                     amount: "3000"
                     currency: INR

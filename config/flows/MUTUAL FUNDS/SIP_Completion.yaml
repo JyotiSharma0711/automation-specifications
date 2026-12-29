@@ -3115,7 +3115,7 @@ steps:
                       value: "3000"
                       unit: INR
                 fulfillment_ids:
-                  - ff_789
+                  - ff_123
                 payment_ids:
                   - pmt_123
                 tags:
@@ -3172,8 +3172,8 @@ steps:
                           code: APPLICATION_FORM
                         value: 6547-7456-7235-4386
             fulfillments:
-              - id: ff_789
-                type: SIP_INSTALMENT
+              - id: ff_123
+                type: SIP
                 state:
                   descriptor:
                     name: Pending
@@ -3298,7 +3298,7 @@ steps:
                 - item:
                     id: "12391"
                     fulfillment_ids:
-                      - ff_789
+                      - ff_123
                   title: SIP
                   price:
                     currency: INR
@@ -3657,7 +3657,7 @@ steps:
                       value: "3000"
                       unit: INR
                 fulfillment_ids:
-                  - ff_789
+                  - ff_123
                 payment_ids:
                   - pmt_123
                 tags:
@@ -3714,8 +3714,8 @@ steps:
                           code: APPLICATION_FORM
                         value: 6547-7456-7235-4386
             fulfillments:
-              - id: ff_789
-                type: SIP_INSTALMENT
+              - id: ff_123
+                type: SIP
                 state:
                   descriptor:
                     name: Ongoing
@@ -3853,7 +3853,7 @@ steps:
                 - item:
                     id: "12391"
                     fulfillment_ids:
-                      - ff_789
+                      - ff_123
                   title: SIP
                   price:
                     currency: INR
@@ -3954,7 +3954,7 @@ steps:
                         value: "3000"
                         unit: INR
                   fulfillment_ids:
-                    - ff_789
+                    - ff_123
                   payment_ids:
                     - pmt_123
                   tags:
@@ -4150,7 +4150,7 @@ steps:
                   - item:
                       id: "12391"
                       fulfillment_ids:
-                        - ff_789
+                        - ff_123
                     title: SIP
                     price:
                       currency: INR

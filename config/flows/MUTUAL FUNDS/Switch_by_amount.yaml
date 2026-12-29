@@ -617,11 +617,35 @@ steps:
                 - item:
                     id: "12391"
                     fulfillment_ids:
-                      - ff_123
-                  title: SIP
+                      - ff_789
+                  title: SWITCH_OUT
                   price:
                     currency: INR
-                    value: "0"
+                    value: "-3000"
+                - item:
+                    id: "12391"
+                    fulfillment_ids:
+                      - ff_789
+                  title: SECURITIES_TRANSACTION_TAX
+                  price:
+                    currency: INR
+                    value: "0.75"
+                - item:
+                    id: "15031"
+                    fulfillment_ids:
+                      - ff_124
+                  title: SWITCH_IN
+                  price:
+                    currency: INR
+                    value: "2999.1"
+                - item:
+                    id: "15031"
+                    fulfillment_ids:
+                      - ff_124
+                  title: STAMP_DUTY
+                  price:
+                    currency: INR
+                    value: "0.15"
       saveData:
         verification_status: $..form.url
         form_id: $.message.order.xinput.form.id
@@ -972,11 +996,35 @@ steps:
                   - item:
                       id: "12391"
                       fulfillment_ids:
-                        - ff_123
-                    title: SIP
+                        - ff_789
+                    title: SWITCH_OUT
                     price:
                       currency: INR
-                      value: "0"
+                      value: "-3000"
+                  - item:
+                      id: "12391"
+                      fulfillment_ids:
+                        - ff_789
+                    title: SECURITIES_TRANSACTION_TAX
+                    price:
+                      currency: INR
+                      value: "0.75"
+                  - item:
+                      id: "15031"
+                      fulfillment_ids:
+                        - ff_124
+                    title: SWITCH_IN
+                    price:
+                      currency: INR
+                      value: "2999.1"
+                  - item:
+                      id: "15031"
+                      fulfillment_ids:
+                        - ff_124
+                    title: STAMP_DUTY
+                    price:
+                      currency: INR
+                      value: "0.15"
         type: request
         description: please add relevant description
   - api: init
@@ -1556,11 +1604,35 @@ steps:
                 - item:
                     id: "12391"
                     fulfillment_ids:
-                      - ff_123
-                  title: SIP
+                      - ff_789
+                  title: SWITCH_OUT
                   price:
                     currency: INR
-                    value: "0"
+                    value: "-3000"
+                - item:
+                    id: "12391"
+                    fulfillment_ids:
+                      - ff_789
+                  title: SECURITIES_TRANSACTION_TAX
+                  price:
+                    currency: INR
+                    value: "0.75"
+                - item:
+                    id: "15031"
+                    fulfillment_ids:
+                      - ff_124
+                  title: SWITCH_IN
+                  price:
+                    currency: INR
+                    value: "2999.1"
+                - item:
+                    id: "15031"
+                    fulfillment_ids:
+                      - ff_124
+                  title: STAMP_DUTY
+                  price:
+                    currency: INR
+                    value: "0.15"
             created_at: 2023-05-25T05:23:03.443Z
             updated_at: 2023-05-25T05:23:03.443Z
       saveData:
@@ -1798,11 +1870,35 @@ steps:
                   - item:
                       id: "12391"
                       fulfillment_ids:
-                        - ff_123
-                    title: SIP
+                        - ff_789
+                    title: SWITCH_OUT
                     price:
                       currency: INR
-                      value: "0"
+                      value: "-3000"
+                  - item:
+                      id: "12391"
+                      fulfillment_ids:
+                        - ff_789
+                    title: SECURITIES_TRANSACTION_TAX
+                    price:
+                      currency: INR
+                      value: "0.75"
+                  - item:
+                      id: "15031"
+                      fulfillment_ids:
+                        - ff_124
+                    title: SWITCH_IN
+                    price:
+                      currency: INR
+                      value: "2999.1"
+                  - item:
+                      id: "15031"
+                      fulfillment_ids:
+                        - ff_124
+                    title: STAMP_DUTY
+                    price:
+                      currency: INR
+                      value: "0.15"
               created_at: 2026-07-13T06:55:14.052Z
               updated_at: 2026-07-13T06:55:14.052Z
         type: request
@@ -2459,11 +2555,35 @@ steps:
                 - item:
                     id: "12391"
                     fulfillment_ids:
-                      - ff_123
-                  title: SIP
+                      - ff_789
+                  title: SWITCH_OUT
                   price:
                     currency: INR
-                    value: "0"
+                    value: "-3000"
+                - item:
+                    id: "12391"
+                    fulfillment_ids:
+                      - ff_789
+                  title: SECURITIES_TRANSACTION_TAX
+                  price:
+                    currency: INR
+                    value: "0.75"
+                - item:
+                    id: "15031"
+                    fulfillment_ids:
+                      - ff_124
+                  title: SWITCH_IN
+                  price:
+                    currency: INR
+                    value: "2999.1"
+                - item:
+                    id: "15031"
+                    fulfillment_ids:
+                      - ff_124
+                  title: STAMP_DUTY
+                  price:
+                    currency: INR
+                    value: "0.15"
             created_at: 2023-05-25T05:23:03.443Z
             updated_at: 2023-05-25T05:23:03.443Z
       saveData:
@@ -2730,11 +2850,35 @@ steps:
                   - item:
                       id: "12391"
                       fulfillment_ids:
-                        - ff_123
-                    title: SIP
+                        - ff_789
+                    title: SWITCH_OUT
                     price:
                       currency: INR
-                      value: "0"
+                      value: "-3000"
+                  - item:
+                      id: "12391"
+                      fulfillment_ids:
+                        - ff_789
+                    title: SECURITIES_TRANSACTION_TAX
+                    price:
+                      currency: INR
+                      value: "0.75"
+                  - item:
+                      id: "15031"
+                      fulfillment_ids:
+                        - ff_124
+                    title: SWITCH_IN
+                    price:
+                      currency: INR
+                      value: "2999.1"
+                  - item:
+                      id: "15031"
+                      fulfillment_ids:
+                        - ff_124
+                    title: STAMP_DUTY
+                    price:
+                      currency: INR
+                      value: "0.15"
               created_at: 2026-07-13T06:55:14.327Z
               updated_at: 2026-07-13T06:55:14.327Z
         type: request
@@ -2770,7 +2914,7 @@ steps:
         message:
           order:
             id: mfpp_213adf123af
-            status: ACCEPTED
+            status: COMPLETED
             provider:
               id: sellerapp_id
               descriptor:
@@ -3092,10 +3236,34 @@ steps:
                     id: "12391"
                     fulfillment_ids:
                       - ff_789
-                  title: SIP
+                  title: SWITCH_OUT
                   price:
                     currency: INR
-                    value: "0"
+                    value: "-3000"
+                - item:
+                    id: "12391"
+                    fulfillment_ids:
+                      - ff_789
+                  title: SECURITIES_TRANSACTION_TAX
+                  price:
+                    currency: INR
+                    value: "0.75"
+                - item:
+                    id: "15031"
+                    fulfillment_ids:
+                      - ff_124
+                  title: SWITCH_IN
+                  price:
+                    currency: INR
+                    value: "2999.1"
+                - item:
+                    id: "15031"
+                    fulfillment_ids:
+                      - ff_124
+                  title: STAMP_DUTY
+                  price:
+                    currency: INR
+                    value: "0.15"
             tags:
               - display: false
                 descriptor:
@@ -3156,7 +3324,7 @@ steps:
           message:
             order:
               id: mfpp_213adf123af
-              status: ACCEPTED
+              status: COMPLETED
               provider:
                 id: sellerapp_id
                 descriptor:
@@ -3373,10 +3541,34 @@ steps:
                       id: "12391"
                       fulfillment_ids:
                         - ff_789
-                    title: SIP
+                    title: SWITCH_OUT
                     price:
                       currency: INR
-                      value: "0"
+                      value: "-3000"
+                  - item:
+                      id: "12391"
+                      fulfillment_ids:
+                        - ff_789
+                    title: SECURITIES_TRANSACTION_TAX
+                    price:
+                      currency: INR
+                      value: "0.75"
+                  - item:
+                      id: "15031"
+                      fulfillment_ids:
+                        - ff_124
+                    title: SWITCH_IN
+                    price:
+                      currency: INR
+                      value: "2999.1"
+                  - item:
+                      id: "15031"
+                      fulfillment_ids:
+                        - ff_124
+                    title: STAMP_DUTY
+                    price:
+                      currency: INR
+                      value: "0.15"
               tags:
                 - display: false
                   descriptor:

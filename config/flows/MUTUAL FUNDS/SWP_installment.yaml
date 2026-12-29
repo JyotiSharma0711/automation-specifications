@@ -528,7 +528,7 @@ steps:
                     id: "12391"
                     fulfillment_ids:
                       - ff_123
-                  title: SIP
+                  title: SWP
                   price:
                     currency: INR
                     value: "0"
@@ -886,7 +886,7 @@ steps:
                       id: "12391"
                       fulfillment_ids:
                         - ff_123
-                    title: SIP
+                    title: SWP
                     price:
                       currency: INR
                       value: "0"
@@ -1373,7 +1373,7 @@ steps:
                     id: "12391"
                     fulfillment_ids:
                       - ff_123
-                  title: SIP
+                  title: SWP
                   price:
                     currency: INR
                     value: "0"
@@ -1617,7 +1617,7 @@ steps:
                       id: "12391"
                       fulfillment_ids:
                         - ff_123
-                    title: SIP
+                    title: SWP
                     price:
                       currency: INR
                       value: "0"
@@ -1875,7 +1875,7 @@ steps:
                     id: "12391"
                     fulfillment_ids:
                       - ff_789
-                  title: SIP
+                  title: SWP
                   price:
                     currency: INR
                     value: "0"
@@ -2158,7 +2158,7 @@ steps:
                       id: "12391"
                       fulfillment_ids:
                         - ff_789
-                    title: SIP
+                    title: SWP
                     price:
                       currency: INR
                       value: "0"
@@ -2737,7 +2737,7 @@ steps:
                     id: "12391"
                     fulfillment_ids:
                       - ff_123
-                  title: SIP
+                  title: SWP
                   price:
                     currency: INR
                     value: "0"
@@ -3010,7 +3010,7 @@ steps:
                       id: "12391"
                       fulfillment_ids:
                         - ff_123
-                    title: SIP
+                    title: SWP
                     price:
                       currency: INR
                       value: "0"
@@ -3131,7 +3131,7 @@ steps:
                 state:
                   descriptor:
                     name: Pending
-                    code: PENDING
+                    code: INITIATED
                 customer:
                   person:
                     id: pan:arrpp7771n
@@ -3255,7 +3255,7 @@ steps:
                     id: "12391"
                     fulfillment_ids:
                       - ff_789
-                  title: SIP
+                  title: SWP
                   price:
                     currency: INR
                     value: "0"
@@ -3551,7 +3551,7 @@ steps:
                       id: "12391"
                       fulfillment_ids:
                         - ff_123
-                    title: SIP
+                    title: SWP
                     price:
                       currency: INR
                       value: "0"
@@ -3589,7 +3589,7 @@ steps:
         message:
           order:
             id: mfpp_213adf123af
-            status: ACCEPTED
+            status: COMPLETED
             provider:
               id: sellerapp_id
               descriptor:
@@ -3671,7 +3671,7 @@ steps:
                 state:
                   descriptor:
                     name: Ongoing
-                    code: ONGOING
+                    code: SUCCESSFUL
                 customer:
                   person:
                     id: pan:arrpp7771n
@@ -3808,7 +3808,7 @@ steps:
                     id: "12391"
                     fulfillment_ids:
                       - ff_789
-                  title: SIP
+                  title: SWP
                   price:
                     currency: INR
                     value: "0"
@@ -3872,7 +3872,7 @@ steps:
           message:
             order:
               id: mfpp_213adf123af
-              status: ACCEPTED
+              status: COMPLETED
               provider:
                 id: sellerapp_id
                 descriptor:
@@ -4091,7 +4091,7 @@ steps:
                       id: "12391"
                       fulfillment_ids:
                         - ff_789
-                    title: SIP
+                    title: SWP
                     price:
                       currency: INR
                       value: "0"

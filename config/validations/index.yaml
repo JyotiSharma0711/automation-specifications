@@ -817,6 +817,9 @@ _TESTS_:
           enumList:
             - IP_ADDRESS
             - FOLIO
+            - 2FA_EMAIL_OTP
+            - 2FA_PHONE_OTP
+            - INDIA_TAX_RESIDENCY_STATUS
           _RETURN_: attr all in enumList
         - _NAME_: REQUIRED_FULFILLMENT_AGENT
           attr: $.message.order.fulfillments[*].agent.person.id
@@ -1059,9 +1062,14 @@ _TESTS_:
         - _NAME_: VALID_ORDER_STATUS_ENUM
           attr: $.message.order.status
           enumList:
+            - CREATED
             - ACCEPTED
             - ACTIVE
             - PENDING
+            - REJECTED
+            - CANCELLED
+            - COMPLETED
+            - FAILED
           _RETURN_: attr any in enumList
         - _NAME_: REQUIRED_ORDER_PROVIDER_ID
           attr: $.message.order.provider.id

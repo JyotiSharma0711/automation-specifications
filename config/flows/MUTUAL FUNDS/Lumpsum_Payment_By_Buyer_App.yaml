@@ -354,9 +354,9 @@ steps:
                           code: AMOUNT_MULTIPLES
                         value: '1'
             payments:
-              - collected_by: BPP
+              - collected_by: BAP
                 type: PRE_FULFILLMENT
-              - collected_by: BPP
+              - collected_by: BAP
                 type: PRE_FULFILLMENT
                 tags:
                   - descriptor:
@@ -366,7 +366,7 @@ steps:
                       - descriptor:
                           code: MODE
                         value: NETBANKING
-              - collected_by: BPP
+              - collected_by: BAP
                 type: PRE_FULFILLMENT
                 tags:
                   - descriptor:
@@ -379,7 +379,7 @@ steps:
                       - descriptor:
                           code: AUTH
                         value: COLLECT
-              - collected_by: BPP
+              - collected_by: BAP
                 type: PRE_FULFILLMENT
                 tags:
                   - descriptor:
@@ -503,7 +503,7 @@ steps:
               form_response:
                 submission_id: 6547-7456-7235-4386
             payments:
-              - collected_by: BPP
+              - collected_by: BAP
                 params:
                   amount: '3000'
                   currency: INR
@@ -726,7 +726,7 @@ steps:
                         value: '1'
             payments:
               - id: pmt_123
-                collected_by: BPP
+                collected_by: BAP
                 status: NOT-PAID
                 params:
                   amount: '3000'
@@ -864,7 +864,7 @@ steps:
                 submission_id: 6547-7456-7235-4386
             payments:
               - id: pmt_123
-                collected_by: BPP
+                collected_by: BAP
                 status: NOT-PAID
                 params:
                   amount: '3000'
@@ -1110,7 +1110,7 @@ steps:
                         value: '21432432'
             payments:
               - id: pmt_123
-                collected_by: BPP
+                collected_by: BAP
                 url: 'https://api.sellerapp.com/payment?k=abdafaf'
                 status: NOT-PAID
                 params:
@@ -1787,7 +1787,7 @@ steps:
                         value: '21432432'
             payments:
               - id: pmt_123
-                collected_by: BPP
+                collected_by: BAP
                 status: PAID
                 params:
                   amount: '3000'

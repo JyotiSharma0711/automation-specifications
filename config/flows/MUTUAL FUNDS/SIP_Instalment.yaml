@@ -3179,7 +3179,7 @@ steps:
                 state:
                   descriptor:
                     name: Pending
-                    code: PENDING
+                    code: INITIATED
                 customer:
                   person:
                     id: pan:arrpp7771n
@@ -3633,7 +3633,7 @@ steps:
         message:
           order:
             id: mfpp_213adf123af
-            status: ACCEPTED
+            status: COMPLETED
             provider:
               id: sellerapp_id
               descriptor:
@@ -3715,7 +3715,7 @@ steps:
                 state:
                   descriptor:
                     name: Ongoing
-                    code: ONGOING
+                    code: SUCCESSFUL
                 customer:
                   person:
                     id: pan:arrpp7771n
@@ -3914,7 +3914,7 @@ steps:
           message:
             order:
               id: mfpp_213adf123af
-              status: ACCEPTED
+              status: COMPLETED
               provider:
                 id: sellerapp_id
                 descriptor:
