@@ -57,10 +57,13 @@ steps:
                   - ff_123
             fulfillments:
               - id: ff_123
-                type: SIP
+                type: SWP
                 customer:
                   person:
                     id: pan:arrpp7771n
+                    creds:
+                      - id: "115.245.207.90"
+                        type: IP_ADDRESS
                 agent:
                   person:
                     id: euin:E52432
@@ -142,10 +145,13 @@ steps:
                     - ff_123
               fulfillments:
                 - id: ff_123
-                  type: SIP
+                  type: SWP
                   customer:
                     person:
                       id: pan:arrpp7771n
+                      creds:
+                        - id: "115.245.207.90"
+                          type: IP_ADDRESS
                   agent:
                     person:
                       id: euin:E52432
@@ -285,10 +291,13 @@ steps:
                         value: 6547-7456-7235-4386
             fulfillments:
               - id: ff_123
-                type: SIP
+                type: SWP
                 customer:
                   person:
                     id: pan:arrpp7771n
+                    creds:
+                      - id: "115.245.207.90"
+                        type: IP_ADDRESS
                 agent:
                   person:
                     id: euin:E52432
@@ -640,10 +649,13 @@ steps:
                           value: 21169d41-1ad7-4a51-af3e-f928092e87af
               fulfillments:
                 - id: ff_123
-                  type: SIP
+                  type: SWP
                   customer:
                     person:
                       id: pan:arrpp7771n
+                      creds:
+                        - id: "115.245.207.90"
+                          type: IP_ADDRESS
                   agent:
                     person:
                       id: euin:E52432
@@ -923,7 +935,7 @@ steps:
                   - ff_123
             fulfillments:
               - id: ff_123
-                type: SIP
+                type: SWP
                 customer:
                   person:
                     id: pan:arrpp7771n
@@ -1048,7 +1060,7 @@ steps:
                     - ff_123
               fulfillments:
                 - id: ff_123
-                  type: SIP
+                  type: SWP
                   customer:
                     person:
                       id: pan:arrpp7771n
@@ -1232,7 +1244,7 @@ steps:
                         value: 6547-7456-7235-4386
             fulfillments:
               - id: ff_123
-                type: SIP
+                type: SWP
                 customer:
                   person:
                     id: pan:arrpp7771n
@@ -1474,7 +1486,7 @@ steps:
                           value: 1a72405f-ff09-429d-8fc2-16f580b8ccf2
               fulfillments:
                 - id: ff_123
-                  type: SIP
+                  type: SWP
                   customer:
                     person:
                       id: pan:arrpp7771n
@@ -1651,7 +1663,7 @@ steps:
                   - pmt_123
             fulfillments:
               - id: ff_123
-                type: SIP
+                type: SWP
                 customer:
                   person:
                     id: pan:arrpp7771n
@@ -1794,7 +1806,7 @@ steps:
                     - pmt_123
               fulfillments:
                 - id: ff_123
-                  type: SIP
+                  type: SWP
                   customer:
                     person:
                       id: pan:arrpp7771n
@@ -1993,7 +2005,7 @@ steps:
                         value: 6547-7456-7235-4386
             fulfillments:
               - id: ff_123
-                type: SIP
+                type: SWP
                 state:
                   descriptor:
                     name: Pending
@@ -2264,7 +2276,7 @@ steps:
                           value: 2624e8b3-9ff8-4e3d-ad41-43c7a3fd2dd9
               fulfillments:
                 - id: ff_123
-                  type: SIP
+                  type: SWP
                   state:
                     descriptor:
                       name: Pending
