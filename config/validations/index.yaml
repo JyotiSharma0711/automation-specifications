@@ -384,11 +384,14 @@ _TESTS_:
             - REDEMPTION
             - INSTANT_REDEMPTION
             - SWP
+            - SWP_INSTALMENT
             - STP
             - SWITCH_OUT
             - SWITCH_IN
             - STP_OUT
             - STP_IN
+            - STP_OUT_INSTALMENT
+            - STP_IN_INSTALMENT
           _RETURN_: attr all in enumList
         - _NAME_: REQUIRED_THRESHOLDS_TAG_GROUP
           validTags: &a9

@@ -851,7 +851,7 @@ steps:
                         value: GROWTH
             fulfillments:
               - id: ff_789
-                type: STP_OUT
+                type: STP_OUT_INSTALMENT
                 state:
                   descriptor:
                     name: Initiated
@@ -919,7 +919,7 @@ steps:
                           code: RTA_SOURCE_REF
                         value: "21432432"
               - id: ff_124
-                type: STP_IN
+                type: STP_IN_INSTALMENT
                 state:
                   descriptor:
                     name: Initiated
@@ -1185,7 +1185,7 @@ steps:
                           value: GROWTH
               fulfillments:
                 - id: ff_789
-                  type: SIP
+                  type: STP_OUT_INSTALMENT
                   state:
                     descriptor:
                       name: Initiated
@@ -1253,7 +1253,7 @@ steps:
                             code: RTA_SOURCE_REF
                           value: "21432432"
                 - id: ff_124
-                  type: STP_IN
+                  type: STP_IN_INSTALMENT
                   state:
                     descriptor:
                       name: Initiated
@@ -1534,7 +1534,7 @@ steps:
                   timestamp: 2024-07-23T00:00:00+05:30
             fulfillments:
               - id: ff_789
-                type: STP_OUT
+                type: STP_OUT_INSTALMENT
                 state:
                   descriptor:
                     name: Successful
@@ -1602,7 +1602,7 @@ steps:
                           code: RTA_SOURCE_REF
                         value: "21432432"
               - id: ff_124
-                type: STP_IN
+                type: STP_IN_INSTALMENT
                 state:
                   descriptor:
                     name: Successful
@@ -1872,7 +1872,7 @@ steps:
                     timestamp: 2024-07-23T00:00:00+05:30
               fulfillments:
                 - id: ff_789
-                  type: STP_OUT
+                  type: STP_OUT_INSTALMENT
                   state:
                     descriptor:
                       name: Successful
@@ -1940,7 +1940,7 @@ steps:
                             code: RTA_SOURCE_REF
                           value: "21432432"
                 - id: ff_124
-                  type: STP_IN
+                  type: STP_IN_INSTALMENT
                   state:
                     descriptor:
                       name: Successful
