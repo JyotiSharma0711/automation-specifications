@@ -696,8 +696,16 @@ steps:
                   - item:
                       id: "12391"
                       fulfillment_ids:
-                        - ff_123
-                    title: SIP
+                        - ff_789
+                    title: STP_OUT
+                    price:
+                      currency: INR
+                      value: "0"
+                  - item:
+                      id: "15031"
+                      fulfillment_ids:
+                        - ff_124
+                    title: STP_IN
                     price:
                       currency: INR
                       value: "0"
@@ -1345,17 +1353,17 @@ steps:
                       currency: INR
                       value: "0.75"
                   - item:
-                      id: "12391"
+                      id: "15031"
                       fulfillment_ids:
-                        - ff_789
+                        - ff_124
                     title: SWITCH_IN
                     price:
                       currency: INR
                       value: "2999.1"
                   - item:
-                      id: "12391"
+                      id: "15031"
                       fulfillment_ids:
-                        - ff_789
+                        - ff_124
                     title: STAMP_DUTY
                     price:
                       currency: INR
@@ -2032,17 +2040,17 @@ steps:
                       currency: INR
                       value: "0.75"
                   - item:
-                      id: "12391"
+                      id: "15031"
                       fulfillment_ids:
-                        - ff_789
+                        - ff_124
                     title: SWITCH_IN
                     price:
                       currency: INR
                       value: "2999.1"
                   - item:
-                      id: "12391"
+                      id: "15031"
                       fulfillment_ids:
-                        - ff_789
+                        - ff_124
                     title: STAMP_DUTY
                     price:
                       currency: INR
