@@ -2775,6 +2775,7 @@ steps:
         quote: $.message.order.quote
         payments: $.message.order.payments
         order_id: $.message.order.id
+        folio_number: $.message.order.items[0].tags[?(@.descriptor.code=='FOLIO_INFO')].list[?(@.descriptor.code=='FOLIO_NUMBER')].value
         created_at: $.message.order.created_at
         updated_at: $.message.order.updated_at
         payment_url_form: $.message.order.payments[0].url

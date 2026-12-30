@@ -54,13 +54,19 @@ steps:
                       value: "3000"
                       unit: INR
                 fulfillment_ids:
-                  - ff_123
+                  - ff_789
+              - id: "15031"
+                fulfillment_ids:
+                  - ff_124
             fulfillments:
-              - id: ff_123
-                type: SIP
+              - id: ff_789
+                type: SWITCH_OUT
                 customer:
                   person:
                     id: pan:arrpp7771n
+                    creds:
+                      - id: 78953432/32
+                        type: FOLIO
                 agent:
                   person:
                     id: euin:E52432
@@ -70,15 +76,23 @@ steps:
                         type: ARN
                       - id: ARN-123456
                         type: SUB_BROKER_ARN
-                stops:
-                  - time:
-                      schedule:
-                        frequency: R6/2024-05-15/P1M
-            xinput:
-              form:
-                id: form_1
-              form_response:
-                submission_id: 6547-7456-7235-4386
+              - id: ff_124
+                type: SWITCH_IN
+                customer:
+                  person:
+                    id: pan:arrpp7771n
+                    creds:
+                      - id: 78953432/32
+                        type: FOLIO
+                agent:
+                  person:
+                    id: euin:E52432
+                  organization:
+                    creds:
+                      - id: ARN-124567
+                        type: ARN
+                      - id: ARN-123456
+                        type: SUB_BROKER_ARN
             tags:
               - display: false
                 descriptor:
@@ -139,13 +153,19 @@ steps:
                         value: "3000"
                         unit: INR
                   fulfillment_ids:
-                    - ff_123
+                    - ff_789
+                - id: "15031"
+                  fulfillment_ids:
+                    - ff_124
               fulfillments:
-                - id: ff_123
-                  type: SIP
+                - id: ff_789
+                  type: SWITCH_OUT
                   customer:
                     person:
                       id: pan:arrpp7771n
+                      creds:
+                        - id: 78953432/32
+                          type: FOLIO
                   agent:
                     person:
                       id: euin:E52432
@@ -155,15 +175,23 @@ steps:
                           type: ARN
                         - id: ARN-123456
                           type: SUB_BROKER_ARN
-                  stops:
-                    - time:
-                        schedule:
-                          frequency: R6/2024-05-15/P1M
-              xinput:
-                form:
-                  id: investor_details_form
-                form_response:
-                  submission_id: 5eab36b8-f775-4f25-b566-ff21764dccf0
+                - id: ff_124
+                  type: SWITCH_IN
+                  customer:
+                    person:
+                      id: pan:arrpp7771n
+                      creds:
+                        - id: 78953432/32
+                          type: FOLIO
+                  agent:
+                    person:
+                      id: euin:E52432
+                    organization:
+                      creds:
+                        - id: ARN-124567
+                          type: ARN
+                        - id: ARN-123456
+                          type: SUB_BROKER_ARN
               tags:
                 - display: false
                   descriptor:
@@ -223,13 +251,13 @@ steps:
                 creator:
                   descriptor:
                     name: ABC Mutual Fund
-                fulfillment_ids:
-                  - ff_123
                 quantity:
                   selected:
                     measure:
                       value: "3000"
                       unit: INR
+                fulfillment_ids:
+                  - ff_789
                 tags:
                   - display: true
                     descriptor:
@@ -274,21 +302,62 @@ steps:
                           name: IDCW Option
                           code: IDCW_OPTION
                         value: PAYOUT
+              - id: "15031"
+                parent_item_id: "9773"
+                descriptor:
+                  name: XYZ Liquid Fund - Regular - Growth
+                  code: SCHEME_PLAN
+                fulfillment_ids:
+                  - ff_124
+                tags:
                   - display: true
                     descriptor:
-                      name: Checklists
-                      code: CHECKLISTS
+                      name: Plan Information
+                      code: PLAN_INFORMATION
                     list:
                       - descriptor:
-                          name: Application Form
-                          code: APPLICATION_FORM
-                        value: 6547-7456-7235-4386
+                          name: Consumer Terms & Conditions
+                          code: CONSUMER_TNC
+                        value: https://sellerapp.com/legal/ondc:fis14/consumer_tnc.html
+                  - display: true
+                    descriptor:
+                      name: Plan Identifiers
+                      code: PLAN_IDENTIFIERS
+                    list:
+                      - descriptor:
+                          name: ISIN
+                          code: ISIN
+                        value: IN912757345
+                      - descriptor:
+                          name: RTA Identifier
+                          code: RTA_IDENTIFIER
+                        value: 14BZ
+                      - descriptor:
+                          name: AMFI Identifier
+                          code: AMFI_IDENTIFIER
+                        value: "975342"
+                  - display: true
+                    descriptor:
+                      name: Plan Options
+                      code: PLAN_OPTIONS
+                    list:
+                      - descriptor:
+                          name: Plan
+                          code: PLAN
+                        value: REGULAR
+                      - descriptor:
+                          name: Option
+                          code: OPTION
+                        value: GROWTH
             fulfillments:
-              - id: ff_123
-                type: SIP
+              - id: ff_789
+                type: SWITCH_OUT
                 customer:
                   person:
                     id: pan:arrpp7771n
+                    creds:
+                      - id: 78953432/32
+                        type: FOLIO
                 agent:
                   person:
                     id: euin:E52432
@@ -298,10 +367,6 @@ steps:
                         type: ARN
                       - id: ARN-123456
                         type: SUB_BROKER_ARN
-                stops:
-                  - time:
-                      schedule:
-                        frequency: R6/2024-05-15/P1M
                 tags:
                   - display: true
                     descriptor:
@@ -309,192 +374,64 @@ steps:
                       code: THRESHOLDS
                     list:
                       - descriptor:
-                          name: Frequency
-                          code: FREQUENCY
-                        value: P1M
-                      - descriptor:
-                          name: Frequency Dates
-                          code: FREQUENCY_DATES
-                        value: 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28
-                      - descriptor:
                           name: Amount Minimum
                           code: AMOUNT_MIN
-                        value: "5000"
+                        value: "1000"
                       - descriptor:
                           name: Amount Maximum
                           code: AMOUNT_MAX
-                        value: "50000"
+                        value: "10000"
                       - descriptor:
                           name: Amount Multiples
                           code: AMOUNT_MULTIPLES
                         value: "1"
                       - descriptor:
-                          name: Installments Count Minimum
-                          code: INSTALMENTS_COUNT_MIN
-                        value: "6"
+                          name: Units Minimum
+                          code: UNITS_MIN
+                        value: "1"
                       - descriptor:
-                          name: Installments Count Maximum
-                          code: INSTALMENTS_COUNT_MAX
-                        value: "12"
+                          name: Units Maximum
+                          code: UNITS_MAX
+                        value: "500"
                       - descriptor:
-                          name: Cumulative Amount Minimum
-                          code: CUMULATIVE_AMOUNT_MIN
-                        value: "30000"
-            xinput:
-              form:
-                id: form_1
-              form_response:
-                status: SUCCESS
-                submission_id: 6547-7456-7235-4386
-            payments:
-              - collected_by: BPP
-                type: PRE_FULFILLMENT
-              - collected_by: BPP
-                type: PRE_FULFILLMENT
+                          name: Units Multiples
+                          code: UNITS_MULTIPLES
+                        value: "1"
+              - id: ff_124
+                type: SWITCH_IN
+                customer:
+                  person:
+                    id: pan:arrpp7771n
+                    creds:
+                      - id: 78953432/32
+                        type: FOLIO
+                agent:
+                  person:
+                    id: euin:E52432
+                  organization:
+                    creds:
+                      - id: ARN-124567
+                        type: ARN
+                      - id: ARN-123456
+                        type: SUB_BROKER_ARN
                 tags:
-                  - descriptor:
-                      name: Payment Method
-                      code: PAYMENT_METHOD
+                  - display: true
+                    descriptor:
+                      name: Thresholds
+                      code: THRESHOLDS
                     list:
                       - descriptor:
-                          code: MODE
-                        value: SKIP_PAYMENT
-              - collected_by: BPP
-                type: PRE_FULFILLMENT
-                tags:
-                  - descriptor:
-                      name: Payment Method
-                      code: PAYMENT_METHOD
-                    list:
+                          name: Amount Minimum
+                          code: AMOUNT_MIN
+                        value: "1000"
                       - descriptor:
-                          code: MODE
-                        value: UPI_AUTOPAY
+                          name: Amount Maximum
+                          code: AMOUNT_MAX
+                        value: "10000"
                       - descriptor:
-                          code: AUTH
-                        value: COLLECT
-                      - descriptor:
-                          code: MANDATE_LIMIT
-                        value: "50000"
-              - collected_by: BPP
-                type: PRE_FULFILLMENT
-                tags:
-                  - descriptor:
-                      name: Payment Method
-                      code: PAYMENT_METHOD
-                    list:
-                      - descriptor:
-                          code: MODE
-                        value: UPI_AUTOPAY
-                      - descriptor:
-                          code: AUTH
-                        value: URI
-                      - descriptor:
-                          code: MANDATE_LIMIT
-                        value: "50000"
-              - collected_by: BPP
-                type: PRE_FULFILLMENT
-                tags:
-                  - descriptor:
-                      name: Payment Method
-                      code: PAYMENT_METHOD
-                    list:
-                      - descriptor:
-                          code: MODE
-                        value: NACH
-                      - descriptor:
-                          code: AUTH
-                        value: NETBANKING
-                      - descriptor:
-                          code: MANDATE_LIMIT
-                        value: "50000"
-              - collected_by: BPP
-                type: PRE_FULFILLMENT
-                tags:
-                  - descriptor:
-                      name: Payment Method
-                      code: PAYMENT_METHOD
-                    list:
-                      - descriptor:
-                          code: MODE
-                        value: NACH
-                      - descriptor:
-                          code: AUTH
-                        value: DEBIT_CARD
-                      - descriptor:
-                          code: MANDATE_LIMIT
-                        value: "50000"
-              - collected_by: BPP
-                type: PRE_FULFILLMENT
-                tags:
-                  - descriptor:
-                      name: Payment Method
-                      code: PAYMENT_METHOD
-                    list:
-                      - descriptor:
-                          code: MODE
-                        value: NACH
-                      - descriptor:
-                          code: AUTH
-                        value: AADHAAR
-                      - descriptor:
-                          code: MANDATE_LIMIT
-                        value: "50000"
-              - collected_by: BPP
-                type: PRE_FULFILLMENT
-                tags:
-                  - descriptor:
-                      name: Payment Method
-                      code: PAYMENT_METHOD
-                    list:
-                      - descriptor:
-                          code: MODE
-                        value: NACH
-                      - descriptor:
-                          code: AUTH
-                        value: EXISTING_MANDATE
-                      - descriptor:
-                          code: MANDATE_IDENTIFIER
-                        value: "125487"
-                      - descriptor:
-                          code: MASKED_BANK_ACCOUNT_NUMBER
-                        value: "********3111"
-                      - descriptor:
-                          code: BANK_ACCOUNT_NAME
-                        value: Harish Gupta
-                      - descriptor:
-                          code: BANK_NAME
-                        value: Bank 1
-                      - descriptor:
-                          code: MANDATE_LIMIT
-                        value: "50000"
-              - collected_by: BPP
-                type: PRE_FULFILLMENT
-                tags:
-                  - descriptor:
-                      name: Payment Method
-                      code: PAYMENT_METHOD
-                    list:
-                      - descriptor:
-                          code: MODE
-                        value: UPI_AUTOPAY
-                      - descriptor:
-                          code: AUTH
-                        value: EXISTING_MANDATE
-                      - descriptor:
-                          code: MANDATE_IDENTIFIER
-                        value: "886985"
-                      - descriptor:
-                          code: MASKED_BANK_ACCOUNT_NUMBER
-                        value: "********3111"
-                      - descriptor:
-                          code: BANK_ACCOUNT_NAME
-                        value: Harish Gupta
-                      - descriptor:
-                          code: BANK_NAME
-                        value: Bank 1
-                      - descriptor:
-                          code: MANDATE_LIMIT
-                        value: "50000"
+                          name: Amount Multiples
+                          code: AMOUNT_MULTIPLES
+                        value: "1"
             tags:
               - display: false
                 descriptor:
@@ -518,11 +455,35 @@ steps:
                 - item:
                     id: "12391"
                     fulfillment_ids:
-                      - ff_123
-                  title: SIP
+                      - ff_789
+                  title: SWITCH_OUT
                   price:
                     currency: INR
-                    value: "0"
+                    value: "-3000"
+                - item:
+                    id: "12391"
+                    fulfillment_ids:
+                      - ff_789
+                  title: SECURITIES_TRANSACTION_TAX
+                  price:
+                    currency: INR
+                    value: "0.75"
+                - item:
+                    id: "15031"
+                    fulfillment_ids:
+                      - ff_124
+                  title: SWITCH_IN
+                  price:
+                    currency: INR
+                    value: "2999.1"
+                - item:
+                    id: "15031"
+                    fulfillment_ids:
+                      - ff_124
+                  title: STAMP_DUTY
+                  price:
+                    currency: INR
+                    value: "0.15"
       saveData:
         verification_status: $..form.url
         form_id: $.message.order.xinput.form.id
@@ -578,13 +539,13 @@ steps:
                   creator:
                     descriptor:
                       name: ABC Mutual Fund
-                  fulfillment_ids:
-                    - ff_123
                   quantity:
                     selected:
                       measure:
                         value: "3000"
                         unit: INR
+                  fulfillment_ids:
+                    - ff_789
                   tags:
                     - display: true
                       descriptor:
@@ -629,21 +590,62 @@ steps:
                             name: IDCW Option
                             code: IDCW_OPTION
                           value: PAYOUT
+                - id: "15031"
+                  parent_item_id: "9773"
+                  descriptor:
+                    name: XYZ Liquid Fund - Regular - Growth
+                    code: SCHEME_PLAN
+                  fulfillment_ids:
+                    - ff_124
+                  tags:
                     - display: true
                       descriptor:
-                        name: Checklists
-                        code: CHECKLISTS
+                        name: Plan Information
+                        code: PLAN_INFORMATION
                       list:
                         - descriptor:
-                            name: Application Form
-                            code: APPLICATION_FORM
-                          value: 21169d41-1ad7-4a51-af3e-f928092e87af
+                            name: Consumer Terms & Conditions
+                            code: CONSUMER_TNC
+                          value: https://sellerapp.com/legal/ondc:fis14/consumer_tnc.html
+                    - display: true
+                      descriptor:
+                        name: Plan Identifiers
+                        code: PLAN_IDENTIFIERS
+                      list:
+                        - descriptor:
+                            name: ISIN
+                            code: ISIN
+                          value: IN912757345
+                        - descriptor:
+                            name: RTA Identifier
+                            code: RTA_IDENTIFIER
+                          value: 14BZ
+                        - descriptor:
+                            name: AMFI Identifier
+                            code: AMFI_IDENTIFIER
+                          value: "975342"
+                    - display: true
+                      descriptor:
+                        name: Plan Options
+                        code: PLAN_OPTIONS
+                      list:
+                        - descriptor:
+                            name: Plan
+                            code: PLAN
+                          value: REGULAR
+                        - descriptor:
+                            name: Option
+                            code: OPTION
+                          value: GROWTH
               fulfillments:
-                - id: ff_123
-                  type: SIP
+                - id: ff_789
+                  type: SWITCH_OUT
                   customer:
                     person:
                       id: pan:arrpp7771n
+                      creds:
+                        - id: 78953432/32
+                          type: FOLIO
                   agent:
                     person:
                       id: euin:E52432
@@ -653,10 +655,6 @@ steps:
                           type: ARN
                         - id: ARN-123456
                           type: SUB_BROKER_ARN
-                  stops:
-                    - time:
-                        schedule:
-                          frequency: R6/2024-05-15/P1M
                   tags:
                     - display: true
                       descriptor:
@@ -664,192 +662,64 @@ steps:
                         code: THRESHOLDS
                       list:
                         - descriptor:
-                            name: Frequency
-                            code: FREQUENCY
-                          value: P1M
-                        - descriptor:
-                            name: Frequency Dates
-                            code: FREQUENCY_DATES
-                          value: 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28
-                        - descriptor:
                             name: Amount Minimum
                             code: AMOUNT_MIN
-                          value: "5000"
+                          value: "1000"
                         - descriptor:
                             name: Amount Maximum
                             code: AMOUNT_MAX
-                          value: "50000"
+                          value: "10000"
                         - descriptor:
                             name: Amount Multiples
                             code: AMOUNT_MULTIPLES
                           value: "1"
                         - descriptor:
-                            name: Installments Count Minimum
-                            code: INSTALMENTS_COUNT_MIN
-                          value: "6"
+                            name: Units Minimum
+                            code: UNITS_MIN
+                          value: "1"
                         - descriptor:
-                            name: Installments Count Maximum
-                            code: INSTALMENTS_COUNT_MAX
-                          value: "12"
+                            name: Units Maximum
+                            code: UNITS_MAX
+                          value: "500"
                         - descriptor:
-                            name: Cumulative Amount Minimum
-                            code: CUMULATIVE_AMOUNT_MIN
-                          value: "30000"
-              xinput:
-                form:
-                  id: investor_details_form
-                form_response:
-                  status: SUCCESS
-                  submission_id: 21169d41-1ad7-4a51-af3e-f928092e87af
-              payments:
-                - collected_by: BPP
-                  type: PRE_FULFILLMENT
-                - collected_by: BPP
-                  type: PRE_FULFILLMENT
+                            name: Units Multiples
+                            code: UNITS_MULTIPLES
+                          value: "1"
+                - id: ff_124
+                  type: SWITCH_IN
+                  customer:
+                    person:
+                      id: pan:arrpp7771n
+                      creds:
+                        - id: 78953432/32
+                          type: FOLIO
+                  agent:
+                    person:
+                      id: euin:E52432
+                    organization:
+                      creds:
+                        - id: ARN-124567
+                          type: ARN
+                        - id: ARN-123456
+                          type: SUB_BROKER_ARN
                   tags:
-                    - descriptor:
-                        name: Payment Method
-                        code: PAYMENT_METHOD
+                    - display: true
+                      descriptor:
+                        name: Thresholds
+                        code: THRESHOLDS
                       list:
                         - descriptor:
-                            code: MODE
-                          value: SKIP_PAYMENT
-                - collected_by: BPP
-                  type: PRE_FULFILLMENT
-                  tags:
-                    - descriptor:
-                        name: Payment Method
-                        code: PAYMENT_METHOD
-                      list:
+                            name: Amount Minimum
+                            code: AMOUNT_MIN
+                          value: "1000"
                         - descriptor:
-                            code: MODE
-                          value: UPI_AUTOPAY
+                            name: Amount Maximum
+                            code: AMOUNT_MAX
+                          value: "10000"
                         - descriptor:
-                            code: AUTH
-                          value: COLLECT
-                        - descriptor:
-                            code: MANDATE_LIMIT
-                          value: "50000"
-                - collected_by: BPP
-                  type: PRE_FULFILLMENT
-                  tags:
-                    - descriptor:
-                        name: Payment Method
-                        code: PAYMENT_METHOD
-                      list:
-                        - descriptor:
-                            code: MODE
-                          value: UPI_AUTOPAY
-                        - descriptor:
-                            code: AUTH
-                          value: URI
-                        - descriptor:
-                            code: MANDATE_LIMIT
-                          value: "50000"
-                - collected_by: BPP
-                  type: PRE_FULFILLMENT
-                  tags:
-                    - descriptor:
-                        name: Payment Method
-                        code: PAYMENT_METHOD
-                      list:
-                        - descriptor:
-                            code: MODE
-                          value: NACH
-                        - descriptor:
-                            code: AUTH
-                          value: NETBANKING
-                        - descriptor:
-                            code: MANDATE_LIMIT
-                          value: "50000"
-                - collected_by: BPP
-                  type: PRE_FULFILLMENT
-                  tags:
-                    - descriptor:
-                        name: Payment Method
-                        code: PAYMENT_METHOD
-                      list:
-                        - descriptor:
-                            code: MODE
-                          value: NACH
-                        - descriptor:
-                            code: AUTH
-                          value: DEBIT_CARD
-                        - descriptor:
-                            code: MANDATE_LIMIT
-                          value: "50000"
-                - collected_by: BPP
-                  type: PRE_FULFILLMENT
-                  tags:
-                    - descriptor:
-                        name: Payment Method
-                        code: PAYMENT_METHOD
-                      list:
-                        - descriptor:
-                            code: MODE
-                          value: NACH
-                        - descriptor:
-                            code: AUTH
-                          value: AADHAAR
-                        - descriptor:
-                            code: MANDATE_LIMIT
-                          value: "50000"
-                - collected_by: BPP
-                  type: PRE_FULFILLMENT
-                  tags:
-                    - descriptor:
-                        name: Payment Method
-                        code: PAYMENT_METHOD
-                      list:
-                        - descriptor:
-                            code: MODE
-                          value: NACH
-                        - descriptor:
-                            code: AUTH
-                          value: EXISTING_MANDATE
-                        - descriptor:
-                            code: MANDATE_IDENTIFIER
-                          value: "125487"
-                        - descriptor:
-                            code: MASKED_BANK_ACCOUNT_NUMBER
-                          value: "********3111"
-                        - descriptor:
-                            code: BANK_ACCOUNT_NAME
-                          value: Harish Gupta
-                        - descriptor:
-                            code: BANK_NAME
-                          value: Bank 1
-                        - descriptor:
-                            code: MANDATE_LIMIT
-                          value: "50000"
-                - collected_by: BPP
-                  type: PRE_FULFILLMENT
-                  tags:
-                    - descriptor:
-                        name: Payment Method
-                        code: PAYMENT_METHOD
-                      list:
-                        - descriptor:
-                            code: MODE
-                          value: UPI_AUTOPAY
-                        - descriptor:
-                            code: AUTH
-                          value: EXISTING_MANDATE
-                        - descriptor:
-                            code: MANDATE_IDENTIFIER
-                          value: "886985"
-                        - descriptor:
-                            code: MASKED_BANK_ACCOUNT_NUMBER
-                          value: "********3111"
-                        - descriptor:
-                            code: BANK_ACCOUNT_NAME
-                          value: Harish Gupta
-                        - descriptor:
-                            code: BANK_NAME
-                          value: Bank 1
-                        - descriptor:
-                            code: MANDATE_LIMIT
-                          value: "50000"
+                            name: Amount Multiples
+                            code: AMOUNT_MULTIPLES
+                          value: "1"
               tags:
                 - display: false
                   descriptor:
@@ -873,11 +743,35 @@ steps:
                   - item:
                       id: "12391"
                       fulfillment_ids:
-                        - ff_123
-                    title: SIP
+                        - ff_789
+                    title: SWITCH_OUT
                     price:
                       currency: INR
-                      value: "0"
+                      value: "-3000"
+                  - item:
+                      id: "12391"
+                      fulfillment_ids:
+                        - ff_789
+                    title: SECURITIES_TRANSACTION_TAX
+                    price:
+                      currency: INR
+                      value: "0.75"
+                  - item:
+                      id: "15031"
+                      fulfillment_ids:
+                        - ff_124
+                    title: SWITCH_IN
+                    price:
+                      currency: INR
+                      value: "2999.1"
+                  - item:
+                      id: "15031"
+                      fulfillment_ids:
+                        - ff_124
+                    title: STAMP_DUTY
+                    price:
+                      currency: INR
+                      value: "0.15"
         type: request
         description: please add relevant description
   - api: init
@@ -887,7 +781,7 @@ steps:
     unsolicited: false
     description: please add relevant description
     mock:
-      generate: YXN5bmMgZnVuY3Rpb24gZ2VuZXJhdGUoZXhpc3RpbmdQYXlsb2FkLCBzZXNzaW9uRGF0YSkgewoKICAvLyBVcGRhdGUgcHJvdmlkZXIgYW5kIGl0ZW0gSURzCiAgY2FycnlGb3J3YXJkT3JkZXIoZXhpc3RpbmdQYXlsb2FkLCBzZXNzaW9uRGF0YSkKCiAgLy8gVXBkYXRlIHF1b3RlIElEIGZyb20gc2Vzc2lvbgogIGlmIChzZXNzaW9uRGF0YS5xdW90ZV9pZD8uWzBdICYmIGV4aXN0aW5nUGF5bG9hZC5tZXNzYWdlPy5vcmRlcj8ucXVvdGUpIHsKICAgIGV4aXN0aW5nUGF5bG9hZC5tZXNzYWdlLm9yZGVyLnF1b3RlLmlkID0gc2Vzc2lvbkRhdGEucXVvdGVfaWRbMF0KICB9CgogIGNvbnN0IHN1Ym1pc3Npb25faWQgPSBzZXNzaW9uRGF0YT8uaW52ZXN0b3JfZGV0YWlsc19mb3JtCiAgaWYgKGV4aXN0aW5nUGF5bG9hZC5tZXNzYWdlPy5vcmRlcj8ueGlucHV0Py5mb3JtX3Jlc3BvbnNlKSB7CiAgICBpZiAoc3VibWlzc2lvbl9pZCkgewogICAgICBleGlzdGluZ1BheWxvYWQubWVzc2FnZS5vcmRlci54aW5wdXQuZm9ybV9yZXNwb25zZS5zdGF0dXMgPSAiU1VDQ0VTUyIKCiAgICAgIGV4aXN0aW5nUGF5bG9hZC5tZXNzYWdlLm9yZGVyLnhpbnB1dC5mb3JtX3Jlc3BvbnNlLnN1Ym1pc3Npb25faWQgPSBzdWJtaXNzaW9uX2lkCiAgICAgIGNvbnNvbGUubG9nKCJVcGRhdGVkIGZvcm1fcmVzcG9uc2Ugd2l0aCBzdWJtaXNzaW9uX2lkOiIsIHN1Ym1pc3Npb25faWQpCiAgICB9IGVsc2UgewogICAgICBjb25zb2xlLndhcm4oIuKaoO+4jyBObyBzdWJtaXNzaW9uX2lkIGZvdW5kIGZvciBFX3NpZ25fdmVyaWZpY2F0aW9uX3N0YXR1cyIpCiAgICB9CiAgfQoKICAvLyBFbnN1cmUgZm9ybSBJRCBtYXRjaGVzIGZyb20gb25fc2VsZWN0CiAgY29uc3QgZm9ybUlkID0gImludmVzdG9yX2RldGFpbHNfZm9ybSIKICBpZiAoZXhpc3RpbmdQYXlsb2FkLm1lc3NhZ2U/Lm9yZGVyPy54aW5wdXQ/LmZvcm0pIHsKICAgIGV4aXN0aW5nUGF5bG9hZC5tZXNzYWdlLm9yZGVyLnhpbnB1dC5mb3JtLmlkID0gZm9ybUlkCiAgfQoKICBjb25zb2xlLmxvZygiPT09IGluaXQgR2VuZXJhdG9yIEVuZCA9PT0iKQoKICByZXR1cm4gZXhpc3RpbmdQYXlsb2FkCn0K
+      generate: YXN5bmMgZnVuY3Rpb24gZ2VuZXJhdGUoZXhpc3RpbmdQYXlsb2FkLCBzZXNzaW9uRGF0YSkgewoKICAvLyBVcGRhdGUgcHJvdmlkZXIgYW5kIGl0ZW0gSURzCiAgY2FycnlGb3J3YXJkT3JkZXIoZXhpc3RpbmdQYXlsb2FkLCBzZXNzaW9uRGF0YSkKCiAgLy8gVXBkYXRlIHF1b3RlIElEIGZyb20gc2Vzc2lvbgogIGlmIChzZXNzaW9uRGF0YS5xdW90ZV9pZD8uWzBdICYmIGV4aXN0aW5nUGF5bG9hZC5tZXNzYWdlPy5vcmRlcj8ucXVvdGUpIHsKICAgIGV4aXN0aW5nUGF5bG9hZC5tZXNzYWdlLm9yZGVyLnF1b3RlLmlkID0gc2Vzc2lvbkRhdGEucXVvdGVfaWRbMF0KICB9CgogIGNvbnNvbGUubG9nKCI9PT0gaW5pdCBHZW5lcmF0b3IgRW5kID09PSIpCgogIHJldHVybiBleGlzdGluZ1BheWxvYWQKfQo=
       validate: LyoqCiAqIFZhbGlkYXRlcyB0aGF0IHByb3ZpZGVyL2l0ZW0vZnVsZmlsbG1lbnQvcXVvdGUvb3JkZXIgaWRzIGluIHRoZQogKiBvdXRnb2luZyBwYXlsb2FkIGFyZSBjb25zaXN0ZW50IHdpdGggd2hhdCBzZXNzaW9uIGRhdGEgaGFzIGFscmVhZHkKICogZXN0YWJsaXNoZWQgZWFybGllciBpbiB0aGlzIHRyYW5zYWN0aW9uLgogKgogKiBAcGFyYW0ge09iamVjdH0gdGFyZ2V0UGF5bG9hZCAtIFRoZSBvdXRnb2luZyByZXF1ZXN0L3Jlc3BvbnNlIHBheWxvYWQuCiAqIEBwYXJhbSB7T2JqZWN0fSBzZXNzaW9uRGF0YSAtIERhdGEgY29sbGVjdGVkIGZyb20gcHJldmlvdXMgdHJhbnNhY3Rpb24gc3RlcHMuCiAqIEByZXR1cm5zIHtPYmplY3R9IHsgdmFsaWQ6IGJvb2xlYW4sIGNvZGU6IG51bWJlciwgZGVzY3JpcHRpb246IHN0cmluZyB9CiAqLwpmdW5jdGlvbiB2YWxpZGF0ZSh0YXJnZXRQYXlsb2FkLCBzZXNzaW9uRGF0YSkgewogIGNvbnN0IG9yZGVyID0gdGFyZ2V0UGF5bG9hZD8ubWVzc2FnZT8ub3JkZXI7CiAgaWYgKCFvcmRlcikgewogICAgcmV0dXJuIHsgdmFsaWQ6IHRydWUsIGNvZGU6IDIwMCwgZGVzY3JpcHRpb246ICJWYWxpZCByZXF1ZXN0IiB9OwogIH0KICBjb25zdCBleHRyYWN0SWQgPSAodikgPT4gKHYgPT0gbnVsbCA/IHVuZGVmaW5lZCA6ICh0eXBlb2YgdiA9PT0gInN0cmluZyIgPyB2IDogdi5pZCkpOwoKICBjb25zdCBzZXNzaW9uUHJvdmlkZXJJZCA9IGV4dHJhY3RJZChzZXNzaW9uRGF0YS5zZWxlY3RlZF9wcm92aWRlcj8uWzBdKSB8fCBzZXNzaW9uRGF0YS5wcm92aWRlcl9pZD8uWzBdOwogIGNvbnN0IHBheWxvYWRQcm92aWRlcklkID0gb3JkZXIucHJvdmlkZXI/LmlkOwogIGlmIChzZXNzaW9uUHJvdmlkZXJJZCkgewogICAgaWYgKHBheWxvYWRQcm92aWRlcklkICE9PSBzZXNzaW9uUHJvdmlkZXJJZCkgewogICAgICByZXR1cm4geyB2YWxpZDogZmFsc2UsIGNvZGU6IDQwMCwgZGVzY3JpcHRpb246IGBwcm92aWRlci5pZCBtaXNtYXRjaDogcGF5bG9hZCBoYXMgIiR7cGF5bG9hZFByb3ZpZGVySWR9Iiwgc2Vzc2lvbiBoYXMgIiR7c2Vzc2lvblByb3ZpZGVySWR9ImAgfTsKICAgIH0KICB9CgogIGNvbnN0IHNlc3Npb25JdGVtSWQgPSBleHRyYWN0SWQoc2Vzc2lvbkRhdGEuc2VsZWN0ZWRfaXRlbV9pZD8uWzBdKSB8fCBleHRyYWN0SWQoc2Vzc2lvbkRhdGEuc2VsZWN0ZWRfaXRlbXM/LlswXSkgfHwgZXh0cmFjdElkKHNlc3Npb25EYXRhLml0ZW0/LlswXSk7CiAgY29uc3QgcGF5bG9hZEl0ZW1JZCA9IG9yZGVyLml0ZW1zPy5bMF0/LmlkOwogIGlmIChzZXNzaW9uSXRlbUlkKSB7CiAgICBpZiAocGF5bG9hZEl0ZW1JZCAhPT0gc2Vzc2lvbkl0ZW1JZCkgewogICAgICByZXR1cm4geyB2YWxpZDogZmFsc2UsIGNvZGU6IDQwMCwgZGVzY3JpcHRpb246IGBpdGVtc1swXS5pZCBtaXNtYXRjaDogcGF5bG9hZCBoYXMgIiR7cGF5bG9hZEl0ZW1JZH0iLCBzZXNzaW9uIGhhcyAiJHtzZXNzaW9uSXRlbUlkfSJgIH07CiAgICB9CiAgfQoKICBjb25zdCBzZXNzaW9uRnVsZmlsbG1lbnRJZCA9IGV4dHJhY3RJZChzZXNzaW9uRGF0YS5zaXBfZnVsZmlsbG1lbnQ/LlswXSkgfHwgZXh0cmFjdElkKHNlc3Npb25EYXRhLnJlZGVtcHRpb25fZnVsZmlsbG1lbnQ/LlswXSkgfHwgZXh0cmFjdElkKHNlc3Npb25EYXRhLnNlbGVjdGVkX2Z1bGZpbGxtZW50cz8uWzBdKSB8fCBleHRyYWN0SWQoc2Vzc2lvbkRhdGEuZnVsZmlsbG1lbnQ/LlswXSk7CiAgY29uc3QgcGF5bG9hZEZ1bGZpbGxtZW50SWQgPSBvcmRlci5mdWxmaWxsbWVudHM/LlswXT8uaWQ7CiAgaWYgKHNlc3Npb25GdWxmaWxsbWVudElkICYmIG9yZGVyLmZ1bGZpbGxtZW50cz8ubGVuZ3RoID09PSAxKSB7CiAgICBpZiAocGF5bG9hZEZ1bGZpbGxtZW50SWQgIT09IHNlc3Npb25GdWxmaWxsbWVudElkKSB7CiAgICAgIHJldHVybiB7IHZhbGlkOiBmYWxzZSwgY29kZTogNDAwLCBkZXNjcmlwdGlvbjogYGZ1bGZpbGxtZW50c1swXS5pZCBtaXNtYXRjaDogcGF5bG9hZCBoYXMgIiR7cGF5bG9hZEZ1bGZpbGxtZW50SWR9Iiwgc2Vzc2lvbiBoYXMgIiR7c2Vzc2lvbkZ1bGZpbGxtZW50SWR9ImAgfTsKICAgIH0KICB9CgogIGNvbnN0IHBheWxvYWRGdWxmaWxsbWVudElkcyA9IChvcmRlci5mdWxmaWxsbWVudHMgfHwgW10pLm1hcCgoZikgPT4gZj8uaWQpLmZpbHRlcihCb29sZWFuKTsKICBpZiAocGF5bG9hZEZ1bGZpbGxtZW50SWRzLmxlbmd0aCkgewogICAgZm9yIChjb25zdCBpdCBvZiBvcmRlci5pdGVtcyB8fCBbXSkgewogICAgICBpZiAoaXQ/LmZ1bGZpbGxtZW50X2lkcyAmJiAhaXQuZnVsZmlsbG1lbnRfaWRzLnNvbWUoKGZpZCkgPT4gcGF5bG9hZEZ1bGZpbGxtZW50SWRzLmluY2x1ZGVzKGZpZCkpKSB7CiAgICAgICAgcmV0dXJuIHsgdmFsaWQ6IGZhbHNlLCBjb2RlOiA0MDAsIGRlc2NyaXB0aW9uOiBgaXRlbXNbJHtvcmRlci5pdGVtcy5pbmRleE9mKGl0KX1dLmZ1bGZpbGxtZW50X2lkcyAke0pTT04uc3RyaW5naWZ5KGl0LmZ1bGZpbGxtZW50X2lkcyl9IGRvZXMgbm90IG1hdGNoIGFueSBvZiB0aGlzIG9yZGVyJ3MgZnVsZmlsbG1lbnRzICR7SlNPTi5zdHJpbmdpZnkocGF5bG9hZEZ1bGZpbGxtZW50SWRzKX1gIH07CiAgICAgIH0KICAgIH0KICAgIGlmIChvcmRlci5xdW90ZT8uYnJlYWt1cCkgewogICAgICBmb3IgKGNvbnN0IGIgb2Ygb3JkZXIucXVvdGUuYnJlYWt1cCkgewogICAgICAgIGlmIChiLml0ZW0/LmZ1bGZpbGxtZW50X2lkcyAmJiAhYi5pdGVtLmZ1bGZpbGxtZW50X2lkcy5zb21lKChmaWQpID0+IHBheWxvYWRGdWxmaWxsbWVudElkcy5pbmNsdWRlcyhmaWQpKSkgewogICAgICAgICAgcmV0dXJuIHsgdmFsaWQ6IGZhbHNlLCBjb2RlOiA0MDAsIGRlc2NyaXB0aW9uOiBgcXVvdGUuYnJlYWt1cCBpdGVtLmZ1bGZpbGxtZW50X2lkcyAke0pTT04uc3RyaW5naWZ5KGIuaXRlbS5mdWxmaWxsbWVudF9pZHMpfSBkb2VzIG5vdCBtYXRjaCBhbnkgb2YgdGhpcyBvcmRlcidzIGZ1bGZpbGxtZW50cyAke0pTT04uc3RyaW5naWZ5KHBheWxvYWRGdWxmaWxsbWVudElkcyl9YCB9OwogICAgICAgIH0KICAgICAgfQogICAgfQogIH0KCiAgcmV0dXJuIHsgdmFsaWQ6IHRydWUsIGNvZGU6IDIwMCwgZGVzY3JpcHRpb246ICJWYWxpZCByZXF1ZXN0IiB9Owp9
       requirements: LyoqCiAqIENoZWNrcyB0aGF0IHRoZSBzZXNzaW9uIGRhdGEgdGhpcyBzdGVwJ3MgZ2VuZXJhdGUoKSBkZXBlbmRzIG9uCiAqIChwcm92aWRlci9pdGVtL2Z1bGZpbGxtZW50L3F1b3RlL29yZGVyIGlkIGNhcnJ5LWZvcndhcmQpIGlzIHByZXNlbnQKICogYmVmb3JlIHRoaXMgc3RlcCBydW5zLgogKgogKiBAcGFyYW0ge09iamVjdH0gc2Vzc2lvbkRhdGEgLSBEYXRhIGNvbGxlY3RlZCBmcm9tIHByZXZpb3VzIHRyYW5zYWN0aW9uIHN0ZXBzLgogKiBAcmV0dXJucyB7T2JqZWN0fSB7IHZhbGlkOiBib29sZWFuLCBjb2RlOiBudW1iZXIsIGRlc2NyaXB0aW9uOiBzdHJpbmcgfQogKi8KZnVuY3Rpb24gbWVldHNSZXF1aXJlbWVudHMoc2Vzc2lvbkRhdGEpIHsKICBpZiAoIXNlc3Npb25EYXRhLnNlbGVjdGVkX2Z1bGZpbGxtZW50cz8ubGVuZ3RoKSB7CiAgICByZXR1cm4geyB2YWxpZDogZmFsc2UsIGNvZGU6IDQwMCwgZGVzY3JpcHRpb246ICJNaXNzaW5nIHNlbGVjdGVkX2Z1bGZpbGxtZW50cyBpbiBzZXNzaW9uIGRhdGEiIH07CiAgfQogIGlmICghc2Vzc2lvbkRhdGEucXVvdGVfaWQ/Lmxlbmd0aCkgewogICAgcmV0dXJuIHsgdmFsaWQ6IGZhbHNlLCBjb2RlOiA0MDAsIGRlc2NyaXB0aW9uOiAiTWlzc2luZyBxdW90ZV9pZCBpbiBzZXNzaW9uIGRhdGEiIH07CiAgfQogIHJldHVybiB7IHZhbGlkOiB0cnVlLCBjb2RlOiAyMDAsIGRlc2NyaXB0aW9uOiAiUmVxdWlyZW1lbnRzIG1ldCIgfTsKfQo=
       defaultPayload:
@@ -920,14 +814,19 @@ steps:
                       value: "3000"
                       unit: INR
                 fulfillment_ids:
-                  - ff_123
+                  - ff_789
+              - id: "15031"
+                fulfillment_ids:
+                  - ff_124
             fulfillments:
-              - id: ff_123
-                type: SIP
+              - id: ff_789
+                type: SWITCH_OUT
                 customer:
                   person:
                     id: pan:arrpp7771n
                     creds:
+                      - id: 78953432/32
+                        type: FOLIO
                       - id: 115.245.207.90
                         type: IP_ADDRESS
                   contact:
@@ -941,46 +840,27 @@ steps:
                         type: ARN
                       - id: ARN-123456
                         type: SUB_BROKER_ARN
-                stops:
-                  - time:
-                      schedule:
-                        frequency: R6/2024-05-15/P1M
-            xinput:
-              form:
-                id: form_1
-              form_response:
-                submission_id: 6547-7456-7235-4386
-            payments:
-              - collected_by: BPP
-                params:
-                  amount: "0"
-                  currency: INR
-                  source_bank_code: bnk10000047
-                  source_bank_account_number: "004701563111"
-                  source_bank_account_name: harish gupta
-                type: PRE_FULFILLMENT
-                tags:
-                  - descriptor:
-                      name: Source bank account
-                      code: SOURCE_BANK_ACCOUNT
-                    list:
-                      - descriptor:
-                          name: Account Type
-                          code: ACCOUNT_TYPE
-                        value: SAVINGS
-                  - descriptor:
-                      name: Payment Method
-                      code: PAYMENT_METHOD
-                    list:
-                      - descriptor:
-                          code: MODE
-                        value: NACH
-                      - descriptor:
-                          code: AUTH
-                        value: NETBANKING
-                      - descriptor:
-                          code: MANDATE_LIMIT
-                        value: "50000"
+              - id: ff_124
+                type: SWITCH_IN
+                customer:
+                  person:
+                    id: pan:arrpp7771n
+                    creds:
+                      - id: 78953432/32
+                        type: FOLIO
+                      - id: 115.245.207.90
+                        type: IP_ADDRESS
+                  contact:
+                    phone: "9916599123"
+                agent:
+                  person:
+                    id: euin:E52432
+                  organization:
+                    creds:
+                      - id: ARN-124567
+                        type: ARN
+                      - id: ARN-123456
+                        type: SUB_BROKER_ARN
             tags:
               - display: false
                 descriptor:
@@ -1045,14 +925,19 @@ steps:
                         value: "3000"
                         unit: INR
                   fulfillment_ids:
-                    - ff_123
+                    - ff_789
+                - id: "15031"
+                  fulfillment_ids:
+                    - ff_124
               fulfillments:
-                - id: ff_123
-                  type: SIP
+                - id: ff_789
+                  type: SWITCH_OUT
                   customer:
                     person:
                       id: pan:arrpp7771n
                       creds:
+                        - id: 78953432/32
+                          type: FOLIO
                         - id: 115.245.207.90
                           type: IP_ADDRESS
                     contact:
@@ -1066,47 +951,27 @@ steps:
                           type: ARN
                         - id: ARN-123456
                           type: SUB_BROKER_ARN
-                  stops:
-                    - time:
-                        schedule:
-                          frequency: R6/2024-05-15/P1M
-              xinput:
-                form:
-                  id: investor_details_form
-                form_response:
-                  submission_id: 12c0b40a-9d99-4708-a4d4-8e4d4d12a8e0
-                  status: SUCCESS
-              payments:
-                - collected_by: BPP
-                  params:
-                    amount: "0"
-                    currency: INR
-                    source_bank_code: bnk10000047
-                    source_bank_account_number: "004701563111"
-                    source_bank_account_name: harish gupta
-                  type: PRE_FULFILLMENT
-                  tags:
-                    - descriptor:
-                        name: Source bank account
-                        code: SOURCE_BANK_ACCOUNT
-                      list:
-                        - descriptor:
-                            name: Account Type
-                            code: ACCOUNT_TYPE
-                          value: SAVINGS
-                    - descriptor:
-                        name: Payment Method
-                        code: PAYMENT_METHOD
-                      list:
-                        - descriptor:
-                            code: MODE
-                          value: NACH
-                        - descriptor:
-                            code: AUTH
-                          value: NETBANKING
-                        - descriptor:
-                            code: MANDATE_LIMIT
-                          value: "50000"
+                - id: ff_124
+                  type: SWITCH_IN
+                  customer:
+                    person:
+                      id: pan:arrpp7771n
+                      creds:
+                        - id: 78953432/32
+                          type: FOLIO
+                        - id: 115.245.207.90
+                          type: IP_ADDRESS
+                    contact:
+                      phone: "9916599123"
+                  agent:
+                    person:
+                      id: euin:E52432
+                    organization:
+                      creds:
+                        - id: ARN-124567
+                          type: ARN
+                        - id: ARN-123456
+                          type: SUB_BROKER_ARN
               tags:
                 - display: false
                   descriptor:
@@ -1130,7 +995,7 @@ steps:
     unsolicited: false
     description: please add relevant description
     mock:
-      generate: YXN5bmMgZnVuY3Rpb24gZ2VuZXJhdGUoZXhpc3RpbmdQYXlsb2FkLCBzZXNzaW9uRGF0YSkgewoKICAvLyBVcGRhdGUgcHJvdmlkZXIgYW5kIGl0ZW0gSURzCiAgY2FycnlGb3J3YXJkT3JkZXIoZXhpc3RpbmdQYXlsb2FkLCBzZXNzaW9uRGF0YSkKCiAgLy8gR2VuZXJhdGUgb3JkZXIgSUQKICBpZiAoZXhpc3RpbmdQYXlsb2FkLm1lc3NhZ2U/Lm9yZGVyKSB7CiAgICAvLyBkZWZhdWx0UGF5bG9hZCBzaGlwcyBhIHN0YXRpYyBleGFtcGxlIGlkICgibWZwcF8uLi4iKSAtLSB0aGUgb2xkCiAgICAvLyBgLnN0YXJ0c1dpdGgoIk9SREVSIilgIHBsYWNlaG9sZGVyIGNoZWNrIG5ldmVyIG1hdGNoZWQgaXQsIHNvIGEgZnJlc2ggaWQKICAgIC8vIG5ldmVyIGdvdCBnZW5lcmF0ZWQuIEFsd2F5cyByZWdlbmVyYXRlIHVubGVzcyBzZXNzaW9uIGFscmVhZHkgaGFzIGEgcmVhbCBvbmUuCiAgICBleGlzdGluZ1BheWxvYWQubWVzc2FnZS5vcmRlci5pZCA9IHNlc3Npb25EYXRhLm9yZGVyX2lkPy5bMF0gfHwgYG9yZGVyXyR7dXVpZHY0KCl9YAogICAgY29uc29sZS5sb2coIkdlbmVyYXRlZCBvcmRlci5pZDoiLCBleGlzdGluZ1BheWxvYWQubWVzc2FnZS5vcmRlci5pZCkKICB9CgogIC8vIFVwZGF0ZSBxdW90ZSBJRAogIGlmIChzZXNzaW9uRGF0YS5xdW90ZV9pZCAmJiBleGlzdGluZ1BheWxvYWQubWVzc2FnZT8ub3JkZXI/LnF1b3RlKSB7CiAgICBleGlzdGluZ1BheWxvYWQubWVzc2FnZS5vcmRlci5xdW90ZS5pZCA9IHNlc3Npb25EYXRhLnF1b3RlX2lkWzBdCiAgfQoKICAvLyBHZW5lcmF0ZSBwYXltZW50IFVSTAogIGlmIChleGlzdGluZ1BheWxvYWQubWVzc2FnZT8ub3JkZXI/LnBheW1lbnRzPy5bMF0pIHsKICAgIGNvbnN0IHBheW1lbnQgPSBleGlzdGluZ1BheWxvYWQubWVzc2FnZS5vcmRlci5wYXltZW50c1swXQoKICAgIC8vIFVwZGF0ZSBjb2xsZWN0ZWRfYnkgZnJvbSBzZXNzaW9uCiAgICBpZiAoc2Vzc2lvbkRhdGEucGF5bWVudF9jb2xsZWN0ZWRfYnkpIHsKICAgICAgcGF5bWVudC5jb2xsZWN0ZWRfYnkgPSBzZXNzaW9uRGF0YS5wYXltZW50X2NvbGxlY3RlZF9ieVswXQogICAgfQoKICAgIC8vIGlmIChwYXltZW50LnVybCAmJiBwYXltZW50LnVybC5zdGFydHNXaXRoKCJodHRwIikpIHsKICAgIC8vICAgLy8gR2VuZXJhdGUgZHluYW1pYyBwYXltZW50IFVSTAogICAgLy8gICBwYXltZW50LnVybCA9IGAke3Byb2Nlc3MuZW52LlBBWU1FTlRfU0VSVklDRSB8fAogICAgLy8gICAgICJodHRwczovL3BheW1lbnQuZXhhbXBsZS5jb20ifS9wYXkvJHtleGlzdGluZ1BheWxvYWQubWVzc2FnZS5vcmRlci5pZH1gCiAgICAvLyAgIGNvbnNvbGUubG9nKCJHZW5lcmF0ZWQgcGF5bWVudCBVUkw6IiwgcGF5bWVudC51cmwpCiAgICAvLyB9CiAgfQoKICAvLyBVcGRhdGUgZnVsZmlsbG1lbnQgdHlwZSBiYXNlZCBvbiBmbG93X2lkCiAgaWYgKAogICAgZXhpc3RpbmdQYXlsb2FkLm1lc3NhZ2U/Lm9yZGVyPy5mdWxmaWxsbWVudHM/LlswXQogICkgewogICAgICBleGlzdGluZ1BheWxvYWQubWVzc2FnZS5vcmRlci5mdWxmaWxsbWVudHNbMF0udHlwZSA9ICJTSVAiCiAgICAgIGNvbnNvbGUubG9nKCJVcGRhdGVkIGZ1bGZpbGxtZW50IHR5cGUgdG8gU0lQIGJhc2VkIG9uIGZsb3dfaWQiKQogIH0KCiAgLy8gSGFuZGxlIGZvcm0gcmVzcG9uc2UKCiAgaWYgKGV4aXN0aW5nUGF5bG9hZC5tZXNzYWdlPy5vcmRlcikgewogICAgY29uc3Qgbm93ID0gbmV3IERhdGUoKS50b0lTT1N0cmluZygpCiAgICBleGlzdGluZ1BheWxvYWQubWVzc2FnZS5vcmRlci5jcmVhdGVkX2F0ID0gbm93CiAgICBleGlzdGluZ1BheWxvYWQubWVzc2FnZS5vcmRlci51cGRhdGVkX2F0ID0gbm93CiAgfQoKICBjb25zdCBzdWJtaXNzaW9uX2lkID0KICAgIHNlc3Npb25EYXRhPy5mb3JtX2RhdGE/LkVfc2lnbl92ZXJpZmljYXRpb25fc3RhdHVzPy5mb3JtX3N1Ym1pc3Npb25faWQgfHwKICAgIHNlc3Npb25EYXRhPy5FX3NpZ25fdmVyaWZpY2F0aW9uX3N0YXR1cwoKICBpZiAoZXhpc3RpbmdQYXlsb2FkLm1lc3NhZ2U/Lm9yZGVyPy54aW5wdXQ/LmZvcm1fcmVzcG9uc2UpIHsKICAgIGlmIChzdWJtaXNzaW9uX2lkKSB7CiAgICAgIGV4aXN0aW5nUGF5bG9hZC5tZXNzYWdlLm9yZGVyLnhpbnB1dC5mb3JtX3Jlc3BvbnNlLnN0YXR1cyA9ICJTVUNDRVNTIgoKICAgICAgZXhpc3RpbmdQYXlsb2FkLm1lc3NhZ2Uub3JkZXIueGlucHV0LmZvcm1fcmVzcG9uc2Uuc3VibWlzc2lvbl9pZCA9IHN1Ym1pc3Npb25faWQKICAgICAgY29uc29sZS5sb2coIlVwZGF0ZWQgZm9ybV9yZXNwb25zZSB3aXRoIHN1Ym1pc3Npb25faWQ6Iiwgc3VibWlzc2lvbl9pZCkKICAgIH0gZWxzZSB7CiAgICAgIGNvbnNvbGUud2Fybigi4pqg77iPIE5vIHN1Ym1pc3Npb25faWQgZm91bmQgZm9yIEVfc2lnbl92ZXJpZmljYXRpb25fc3RhdHVzIikKICAgIH0KICB9CgogIC8vIEVuc3VyZSBmb3JtIElEIG1hdGNoZXMgZnJvbSBvbl9zZWxlY3QKICBpZiAoZXhpc3RpbmdQYXlsb2FkLm1lc3NhZ2U/Lm9yZGVyPy54aW5wdXQ/LmZvcm0pIHsKICAgIGV4aXN0aW5nUGF5bG9hZC5tZXNzYWdlLm9yZGVyLnhpbnB1dC5mb3JtLmlkID0gImludmVzdG9yX2RldGFpbHNfZm9ybSIKICAgIGV4aXN0aW5nUGF5bG9hZC5tZXNzYWdlLm9yZGVyLnhpbnB1dC5mb3JtX3Jlc3BvbnNlLnN1Ym1pc3Npb25faWQgPQogICAgICBzZXNzaW9uRGF0YT8uaW52ZXN0b3JfZGV0YWlsc19mb3JtCiAgfQoKICAvLyBSZWZsZWN0IHRoZSBhY3R1YWxseSBzZWxlY3RlZCBpdGVtL2Z1bGZpbGxtZW50IGluIHRoZSBxdW90ZSBicmVha3VwLCBhbmQgZ2VuZXJhdGUKICAvLyBhIGZyZXNoIHBheW1lbnQgaWQgLS0gZGVmYXVsdFBheWxvYWQgc2hpcHMgc3RhdGljIGV4YW1wbGVzIChicmVha3VwIGl0ZW0gIjEyMzkxIiwKICAvLyBmdWxmaWxsbWVudCAiZmZfMTIzIi8iZmZfNzg5IiwgcGF5bWVudCBpZCAicG10XzEyMyIpIHRoYXQgbXVzdCBub3QgZ28gb3V0CiAgLy8gdW5jaGFuZ2VkIGZvciBldmVyeSB0cmFuc2FjdGlvbi4KICBpZiAoZXhpc3RpbmdQYXlsb2FkLm1lc3NhZ2U/Lm9yZGVyPy5xdW90ZT8uYnJlYWt1cCkgewogICAgY29uc3QgYWN0dWFsSXRlbUlkID0gZXhpc3RpbmdQYXlsb2FkLm1lc3NhZ2Uub3JkZXIuaXRlbXM/LlswXT8uaWQKICAgIGNvbnN0IGFjdHVhbEZ1bGZpbGxtZW50SWQgPSBleGlzdGluZ1BheWxvYWQubWVzc2FnZS5vcmRlci5mdWxmaWxsbWVudHM/LlswXT8uaWQKICAgIGV4aXN0aW5nUGF5bG9hZC5tZXNzYWdlLm9yZGVyLnF1b3RlLmJyZWFrdXAuZm9yRWFjaCgoYikgPT4gewogICAgICBpZiAoYi5pdGVtKSB7CiAgICAgICAgaWYgKGFjdHVhbEl0ZW1JZCkgYi5pdGVtLmlkID0gYWN0dWFsSXRlbUlkCiAgICAgICAgaWYgKGFjdHVhbEZ1bGZpbGxtZW50SWQpIGIuaXRlbS5mdWxmaWxsbWVudF9pZHMgPSBbYWN0dWFsRnVsZmlsbG1lbnRJZF0KICAgICAgfQogICAgfSkKICB9CiAgaWYgKGV4aXN0aW5nUGF5bG9hZC5tZXNzYWdlPy5vcmRlcj8ucGF5bWVudHM/LlswXSkgewogICAgZXhpc3RpbmdQYXlsb2FkLm1lc3NhZ2Uub3JkZXIucGF5bWVudHNbMF0uaWQgPSBgcG10XyR7dXVpZHY0KCl9YAogIH0KICBpZiAoZXhpc3RpbmdQYXlsb2FkLm1lc3NhZ2U/Lm9yZGVyPy5pdGVtcz8uWzBdKSB7CiAgICBjb25zdCBhY3R1YWxGdWxmaWxsbWVudElkMiA9IGV4aXN0aW5nUGF5bG9hZC5tZXNzYWdlLm9yZGVyLmZ1bGZpbGxtZW50cz8uWzBdPy5pZAogICAgaWYgKGFjdHVhbEZ1bGZpbGxtZW50SWQyKSB7CiAgICAgIGV4aXN0aW5nUGF5bG9hZC5tZXNzYWdlLm9yZGVyLml0ZW1zWzBdLmZ1bGZpbGxtZW50X2lkcyA9IFthY3R1YWxGdWxmaWxsbWVudElkMl0KICAgIH0KICB9CgogIGNvbnNvbGUubG9nKCI9PT0gb25fc2VsZWN0XzIgR2VuZXJhdG9yIEVuZCA9PT0iKQoKICBjb25zdCB1cGRhdGVzID0gewogICAgQVBQTElDQVRJT05fRk9STTogc2Vzc2lvbkRhdGE/LmludmVzdG9yX2RldGFpbHNfZm9ybSB8fCAiIgogIH0KICBjb25zdCB1cGRhdGVkT3JkZXIgPSB1cGRhdGVDaGVja2xpc3QoZXhpc3RpbmdQYXlsb2FkLm1lc3NhZ2Uub3JkZXIsIHVwZGF0ZXMpCiAgZXhpc3RpbmdQYXlsb2FkLm1lc3NhZ2Uub3JkZXIgPSB1cGRhdGVkT3JkZXIKCiAgcmV0dXJuIGV4aXN0aW5nUGF5bG9hZAp9Cg==
+      generate: YXN5bmMgZnVuY3Rpb24gZ2VuZXJhdGUoZXhpc3RpbmdQYXlsb2FkLCBzZXNzaW9uRGF0YSkgewoKICAvLyBVcGRhdGUgcHJvdmlkZXIgYW5kIGl0ZW0gSURzCiAgY2FycnlGb3J3YXJkT3JkZXIoZXhpc3RpbmdQYXlsb2FkLCBzZXNzaW9uRGF0YSkKCiAgLy8gR2VuZXJhdGUgb3JkZXIgSUQKICBpZiAoZXhpc3RpbmdQYXlsb2FkLm1lc3NhZ2U/Lm9yZGVyKSB7CiAgICBleGlzdGluZ1BheWxvYWQubWVzc2FnZS5vcmRlci5pZCA9IHNlc3Npb25EYXRhLm9yZGVyX2lkPy5bMF0gfHwgYG9yZGVyXyR7dXVpZHY0KCl9YAogICAgY29uc29sZS5sb2coIkdlbmVyYXRlZCBvcmRlci5pZDoiLCBleGlzdGluZ1BheWxvYWQubWVzc2FnZS5vcmRlci5pZCkKICB9CgogIC8vIFVwZGF0ZSBxdW90ZSBJRAogIGlmIChzZXNzaW9uRGF0YS5xdW90ZV9pZCAmJiBleGlzdGluZ1BheWxvYWQubWVzc2FnZT8ub3JkZXI/LnF1b3RlKSB7CiAgICBleGlzdGluZ1BheWxvYWQubWVzc2FnZS5vcmRlci5xdW90ZS5pZCA9IHNlc3Npb25EYXRhLnF1b3RlX2lkWzBdCiAgfQoKICBpZiAoZXhpc3RpbmdQYXlsb2FkLm1lc3NhZ2U/Lm9yZGVyKSB7CiAgICBjb25zdCBub3cgPSBuZXcgRGF0ZSgpLnRvSVNPU3RyaW5nKCkKICAgIGV4aXN0aW5nUGF5bG9hZC5tZXNzYWdlLm9yZGVyLmNyZWF0ZWRfYXQgPSBub3cKICAgIGV4aXN0aW5nUGF5bG9hZC5tZXNzYWdlLm9yZGVyLnVwZGF0ZWRfYXQgPSBub3cKICB9CgogIGNvbnNvbGUubG9nKCI9PT0gb25faW5pdCBHZW5lcmF0b3IgRW5kID09PSIpCgogIHJldHVybiBleGlzdGluZ1BheWxvYWQKfQo=
       validate: LyoqCiAqIFZhbGlkYXRlcyB0aGF0IHByb3ZpZGVyL2l0ZW0vZnVsZmlsbG1lbnQvcXVvdGUvb3JkZXIgaWRzIGluIHRoZQogKiBvdXRnb2luZyBwYXlsb2FkIGFyZSBjb25zaXN0ZW50IHdpdGggd2hhdCBzZXNzaW9uIGRhdGEgaGFzIGFscmVhZHkKICogZXN0YWJsaXNoZWQgZWFybGllciBpbiB0aGlzIHRyYW5zYWN0aW9uLgogKgogKiBAcGFyYW0ge09iamVjdH0gdGFyZ2V0UGF5bG9hZCAtIFRoZSBvdXRnb2luZyByZXF1ZXN0L3Jlc3BvbnNlIHBheWxvYWQuCiAqIEBwYXJhbSB7T2JqZWN0fSBzZXNzaW9uRGF0YSAtIERhdGEgY29sbGVjdGVkIGZyb20gcHJldmlvdXMgdHJhbnNhY3Rpb24gc3RlcHMuCiAqIEByZXR1cm5zIHtPYmplY3R9IHsgdmFsaWQ6IGJvb2xlYW4sIGNvZGU6IG51bWJlciwgZGVzY3JpcHRpb246IHN0cmluZyB9CiAqLwpmdW5jdGlvbiB2YWxpZGF0ZSh0YXJnZXRQYXlsb2FkLCBzZXNzaW9uRGF0YSkgewogIGNvbnN0IG9yZGVyID0gdGFyZ2V0UGF5bG9hZD8ubWVzc2FnZT8ub3JkZXI7CiAgaWYgKCFvcmRlcikgewogICAgcmV0dXJuIHsgdmFsaWQ6IHRydWUsIGNvZGU6IDIwMCwgZGVzY3JpcHRpb246ICJWYWxpZCByZXF1ZXN0IiB9OwogIH0KICBjb25zdCBleHRyYWN0SWQgPSAodikgPT4gKHYgPT0gbnVsbCA/IHVuZGVmaW5lZCA6ICh0eXBlb2YgdiA9PT0gInN0cmluZyIgPyB2IDogdi5pZCkpOwoKICBjb25zdCBzZXNzaW9uUHJvdmlkZXJJZCA9IGV4dHJhY3RJZChzZXNzaW9uRGF0YS5zZWxlY3RlZF9wcm92aWRlcj8uWzBdKSB8fCBzZXNzaW9uRGF0YS5wcm92aWRlcl9pZD8uWzBdOwogIGNvbnN0IHBheWxvYWRQcm92aWRlcklkID0gb3JkZXIucHJvdmlkZXI/LmlkOwogIGlmIChzZXNzaW9uUHJvdmlkZXJJZCkgewogICAgaWYgKHBheWxvYWRQcm92aWRlcklkICE9PSBzZXNzaW9uUHJvdmlkZXJJZCkgewogICAgICByZXR1cm4geyB2YWxpZDogZmFsc2UsIGNvZGU6IDQwMCwgZGVzY3JpcHRpb246IGBwcm92aWRlci5pZCBtaXNtYXRjaDogcGF5bG9hZCBoYXMgIiR7cGF5bG9hZFByb3ZpZGVySWR9Iiwgc2Vzc2lvbiBoYXMgIiR7c2Vzc2lvblByb3ZpZGVySWR9ImAgfTsKICAgIH0KICB9CgogIGNvbnN0IHNlc3Npb25JdGVtSWQgPSBleHRyYWN0SWQoc2Vzc2lvbkRhdGEuc2VsZWN0ZWRfaXRlbV9pZD8uWzBdKSB8fCBleHRyYWN0SWQoc2Vzc2lvbkRhdGEuc2VsZWN0ZWRfaXRlbXM/LlswXSkgfHwgZXh0cmFjdElkKHNlc3Npb25EYXRhLml0ZW0/LlswXSk7CiAgY29uc3QgcGF5bG9hZEl0ZW1JZCA9IG9yZGVyLml0ZW1zPy5bMF0/LmlkOwogIGlmIChzZXNzaW9uSXRlbUlkKSB7CiAgICBpZiAocGF5bG9hZEl0ZW1JZCAhPT0gc2Vzc2lvbkl0ZW1JZCkgewogICAgICByZXR1cm4geyB2YWxpZDogZmFsc2UsIGNvZGU6IDQwMCwgZGVzY3JpcHRpb246IGBpdGVtc1swXS5pZCBtaXNtYXRjaDogcGF5bG9hZCBoYXMgIiR7cGF5bG9hZEl0ZW1JZH0iLCBzZXNzaW9uIGhhcyAiJHtzZXNzaW9uSXRlbUlkfSJgIH07CiAgICB9CiAgfQoKICBjb25zdCBzZXNzaW9uRnVsZmlsbG1lbnRJZCA9IGV4dHJhY3RJZChzZXNzaW9uRGF0YS5zaXBfZnVsZmlsbG1lbnQ/LlswXSkgfHwgZXh0cmFjdElkKHNlc3Npb25EYXRhLnJlZGVtcHRpb25fZnVsZmlsbG1lbnQ/LlswXSkgfHwgZXh0cmFjdElkKHNlc3Npb25EYXRhLnNlbGVjdGVkX2Z1bGZpbGxtZW50cz8uWzBdKSB8fCBleHRyYWN0SWQoc2Vzc2lvbkRhdGEuZnVsZmlsbG1lbnQ/LlswXSk7CiAgY29uc3QgcGF5bG9hZEZ1bGZpbGxtZW50SWQgPSBvcmRlci5mdWxmaWxsbWVudHM/LlswXT8uaWQ7CiAgaWYgKHNlc3Npb25GdWxmaWxsbWVudElkICYmIG9yZGVyLmZ1bGZpbGxtZW50cz8ubGVuZ3RoID09PSAxKSB7CiAgICBpZiAocGF5bG9hZEZ1bGZpbGxtZW50SWQgIT09IHNlc3Npb25GdWxmaWxsbWVudElkKSB7CiAgICAgIHJldHVybiB7IHZhbGlkOiBmYWxzZSwgY29kZTogNDAwLCBkZXNjcmlwdGlvbjogYGZ1bGZpbGxtZW50c1swXS5pZCBtaXNtYXRjaDogcGF5bG9hZCBoYXMgIiR7cGF5bG9hZEZ1bGZpbGxtZW50SWR9Iiwgc2Vzc2lvbiBoYXMgIiR7c2Vzc2lvbkZ1bGZpbGxtZW50SWR9ImAgfTsKICAgIH0KICB9CgogIGNvbnN0IHBheWxvYWRGdWxmaWxsbWVudElkcyA9IChvcmRlci5mdWxmaWxsbWVudHMgfHwgW10pLm1hcCgoZikgPT4gZj8uaWQpLmZpbHRlcihCb29sZWFuKTsKICBpZiAocGF5bG9hZEZ1bGZpbGxtZW50SWRzLmxlbmd0aCkgewogICAgZm9yIChjb25zdCBpdCBvZiBvcmRlci5pdGVtcyB8fCBbXSkgewogICAgICBpZiAoaXQ/LmZ1bGZpbGxtZW50X2lkcyAmJiAhaXQuZnVsZmlsbG1lbnRfaWRzLnNvbWUoKGZpZCkgPT4gcGF5bG9hZEZ1bGZpbGxtZW50SWRzLmluY2x1ZGVzKGZpZCkpKSB7CiAgICAgICAgcmV0dXJuIHsgdmFsaWQ6IGZhbHNlLCBjb2RlOiA0MDAsIGRlc2NyaXB0aW9uOiBgaXRlbXNbJHtvcmRlci5pdGVtcy5pbmRleE9mKGl0KX1dLmZ1bGZpbGxtZW50X2lkcyAke0pTT04uc3RyaW5naWZ5KGl0LmZ1bGZpbGxtZW50X2lkcyl9IGRvZXMgbm90IG1hdGNoIGFueSBvZiB0aGlzIG9yZGVyJ3MgZnVsZmlsbG1lbnRzICR7SlNPTi5zdHJpbmdpZnkocGF5bG9hZEZ1bGZpbGxtZW50SWRzKX1gIH07CiAgICAgIH0KICAgIH0KICAgIGlmIChvcmRlci5xdW90ZT8uYnJlYWt1cCkgewogICAgICBmb3IgKGNvbnN0IGIgb2Ygb3JkZXIucXVvdGUuYnJlYWt1cCkgewogICAgICAgIGlmIChiLml0ZW0/LmZ1bGZpbGxtZW50X2lkcyAmJiAhYi5pdGVtLmZ1bGZpbGxtZW50X2lkcy5zb21lKChmaWQpID0+IHBheWxvYWRGdWxmaWxsbWVudElkcy5pbmNsdWRlcyhmaWQpKSkgewogICAgICAgICAgcmV0dXJuIHsgdmFsaWQ6IGZhbHNlLCBjb2RlOiA0MDAsIGRlc2NyaXB0aW9uOiBgcXVvdGUuYnJlYWt1cCBpdGVtLmZ1bGZpbGxtZW50X2lkcyAke0pTT04uc3RyaW5naWZ5KGIuaXRlbS5mdWxmaWxsbWVudF9pZHMpfSBkb2VzIG5vdCBtYXRjaCBhbnkgb2YgdGhpcyBvcmRlcidzIGZ1bGZpbGxtZW50cyAke0pTT04uc3RyaW5naWZ5KHBheWxvYWRGdWxmaWxsbWVudElkcyl9YCB9OwogICAgICAgIH0KICAgICAgfQogICAgfQogIH0KCiAgaWYgKG9yZGVyLnF1b3RlICYmIChvcmRlci5xdW90ZS5icmVha3VwPy5sZW5ndGggPz8gMSkgPT09IDEpIHsKICAgIGNvbnN0IHNlc3Npb25RdW90ZUlkID0gc2Vzc2lvbkRhdGEucXVvdGVfaWQ/LlswXSB8fCBleHRyYWN0SWQoc2Vzc2lvbkRhdGEucXVvdGU/LlswXSk7CiAgICBjb25zdCBwYXlsb2FkUXVvdGVJZCA9IG9yZGVyLnF1b3RlLmlkOwogICAgaWYgKHNlc3Npb25RdW90ZUlkKSB7CiAgICAgIGlmIChwYXlsb2FkUXVvdGVJZCAhPT0gc2Vzc2lvblF1b3RlSWQpIHsKICAgICAgICByZXR1cm4geyB2YWxpZDogZmFsc2UsIGNvZGU6IDQwMCwgZGVzY3JpcHRpb246IGBxdW90ZS5pZCBtaXNtYXRjaDogcGF5bG9hZCBoYXMgIiR7cGF5bG9hZFF1b3RlSWR9Iiwgc2Vzc2lvbiBoYXMgIiR7c2Vzc2lvblF1b3RlSWR9ImAgfTsKICAgICAgfQogICAgfQogIH0KCiAgY29uc3Qgc2Vzc2lvbk9yZGVySWQgPSBzZXNzaW9uRGF0YS5vcmRlcl9pZD8uWzBdOwogIGNvbnN0IHBheWxvYWRPcmRlcklkID0gb3JkZXIuaWQ7CiAgaWYgKHNlc3Npb25PcmRlcklkKSB7CiAgICBpZiAocGF5bG9hZE9yZGVySWQgIT09IHNlc3Npb25PcmRlcklkKSB7CiAgICAgIHJldHVybiB7IHZhbGlkOiBmYWxzZSwgY29kZTogNDAwLCBkZXNjcmlwdGlvbjogYG9yZGVyLmlkIG1pc21hdGNoOiBwYXlsb2FkIGhhcyAiJHtwYXlsb2FkT3JkZXJJZH0iLCBzZXNzaW9uIGhhcyAiJHtzZXNzaW9uT3JkZXJJZH0iYCB9OwogICAgfQogIH0KCiAgcmV0dXJuIHsgdmFsaWQ6IHRydWUsIGNvZGU6IDIwMCwgZGVzY3JpcHRpb246ICJWYWxpZCByZXF1ZXN0IiB9Owp9
       requirements: LyoqCiAqIENoZWNrcyB0aGF0IHRoZSBzZXNzaW9uIGRhdGEgdGhpcyBzdGVwJ3MgZ2VuZXJhdGUoKSBkZXBlbmRzIG9uCiAqIChwcm92aWRlci9pdGVtL2Z1bGZpbGxtZW50L3F1b3RlL29yZGVyIGlkIGNhcnJ5LWZvcndhcmQpIGlzIHByZXNlbnQKICogYmVmb3JlIHRoaXMgc3RlcCBydW5zLgogKgogKiBAcGFyYW0ge09iamVjdH0gc2Vzc2lvbkRhdGEgLSBEYXRhIGNvbGxlY3RlZCBmcm9tIHByZXZpb3VzIHRyYW5zYWN0aW9uIHN0ZXBzLgogKiBAcmV0dXJucyB7T2JqZWN0fSB7IHZhbGlkOiBib29sZWFuLCBjb2RlOiBudW1iZXIsIGRlc2NyaXB0aW9uOiBzdHJpbmcgfQogKi8KZnVuY3Rpb24gbWVldHNSZXF1aXJlbWVudHMoc2Vzc2lvbkRhdGEpIHsKICBpZiAoIXNlc3Npb25EYXRhLnNlbGVjdGVkX3Byb3ZpZGVyPy5sZW5ndGgpIHsKICAgIHJldHVybiB7IHZhbGlkOiBmYWxzZSwgY29kZTogNDAwLCBkZXNjcmlwdGlvbjogIk1pc3Npbmcgc2VsZWN0ZWRfcHJvdmlkZXIgaW4gc2Vzc2lvbiBkYXRhIiB9OwogIH0KICBpZiAoIXNlc3Npb25EYXRhLnNlbGVjdGVkX2l0ZW1zPy5sZW5ndGggJiYgIXNlc3Npb25EYXRhLml0ZW0/Lmxlbmd0aCkgewogICAgcmV0dXJuIHsgdmFsaWQ6IGZhbHNlLCBjb2RlOiA0MDAsIGRlc2NyaXB0aW9uOiAiTWlzc2luZyBzZWxlY3RlZF9pdGVtcy9pdGVtIGluIHNlc3Npb24gZGF0YSIgfTsKICB9CiAgaWYgKCFzZXNzaW9uRGF0YS5zZWxlY3RlZF9mdWxmaWxsbWVudHM/Lmxlbmd0aCkgewogICAgcmV0dXJuIHsgdmFsaWQ6IGZhbHNlLCBjb2RlOiA0MDAsIGRlc2NyaXB0aW9uOiAiTWlzc2luZyBzZWxlY3RlZF9mdWxmaWxsbWVudHMgaW4gc2Vzc2lvbiBkYXRhIiB9OwogIH0KICBpZiAoIXNlc3Npb25EYXRhLnF1b3RlX2lkPy5sZW5ndGgpIHsKICAgIHJldHVybiB7IHZhbGlkOiBmYWxzZSwgY29kZTogNDAwLCBkZXNjcmlwdGlvbjogIk1pc3NpbmcgcXVvdGVfaWQgaW4gc2Vzc2lvbiBkYXRhIiB9OwogIH0KICByZXR1cm4geyB2YWxpZDogdHJ1ZSwgY29kZTogMjAwLCBkZXNjcmlwdGlvbjogIlJlcXVpcmVtZW50cyBtZXQiIH07Cn0K
       defaultPayload:
@@ -1153,7 +1018,7 @@ steps:
           action: on_init
         message:
           order:
-            id: mfpp_213adf123af
+            id: mfs_213adf123af
             status: CREATED
             provider:
               id: sellerapp_id
@@ -1174,9 +1039,7 @@ steps:
                       value: "3000"
                       unit: INR
                 fulfillment_ids:
-                  - ff_123
-                payment_ids:
-                  - pmt_123
+                  - ff_789
                 tags:
                   - display: true
                     descriptor:
@@ -1221,22 +1084,62 @@ steps:
                           name: IDCW Option
                           code: IDCW_OPTION
                         value: PAYOUT
+              - id: "15031"
+                parent_item_id: "9773"
+                descriptor:
+                  name: XYZ Liquid Fund - Regular - Growth
+                  code: SCHEME_PLAN
+                fulfillment_ids:
+                  - ff_124
+                tags:
                   - display: true
                     descriptor:
-                      name: Checklists
-                      code: CHECKLISTS
+                      name: Plan Information
+                      code: PLAN_INFORMATION
                     list:
                       - descriptor:
-                          name: Application Form
-                          code: APPLICATION_FORM
-                        value: 6547-7456-7235-4386
+                          name: Consumer Terms & Conditions
+                          code: CONSUMER_TNC
+                        value: https://sellerapp.com/legal/ondc:fis14/consumer_tnc.html
+                  - display: true
+                    descriptor:
+                      name: Plan Identifiers
+                      code: PLAN_IDENTIFIERS
+                    list:
+                      - descriptor:
+                          name: ISIN
+                          code: ISIN
+                        value: IN912757345
+                      - descriptor:
+                          name: RTA Identifier
+                          code: RTA_IDENTIFIER
+                        value: 14BZ
+                      - descriptor:
+                          name: AMFI Identifier
+                          code: AMFI_IDENTIFIER
+                        value: "975342"
+                  - display: true
+                    descriptor:
+                      name: Plan Options
+                      code: PLAN_OPTIONS
+                    list:
+                      - descriptor:
+                          name: Plan
+                          code: PLAN
+                        value: REGULAR
+                      - descriptor:
+                          name: Option
+                          code: OPTION
+                        value: GROWTH
             fulfillments:
-              - id: ff_123
-                type: SIP
+              - id: ff_789
+                type: SWITCH_OUT
                 customer:
                   person:
                     id: pan:arrpp7771n
                     creds:
+                      - id: 78953432/32
+                        type: FOLIO
                       - id: 115.245.207.90
                         type: IP_ADDRESS
                   contact:
@@ -1250,10 +1153,6 @@ steps:
                         type: ARN
                       - id: ARN-123456
                         type: SUB_BROKER_ARN
-                stops:
-                  - time:
-                      schedule:
-                        frequency: R6/2024-05-15/P1M
                 tags:
                   - display: true
                     descriptor:
@@ -1261,76 +1160,68 @@ steps:
                       code: THRESHOLDS
                     list:
                       - descriptor:
-                          name: Frequency
-                          code: FREQUENCY
-                        value: P1M
-                      - descriptor:
-                          name: Frequency Dates
-                          code: FREQUENCY_DATES
-                        value: 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28
-                      - descriptor:
                           name: Amount Minimum
                           code: AMOUNT_MIN
-                        value: "5000"
+                        value: "1000"
                       - descriptor:
                           name: Amount Maximum
                           code: AMOUNT_MAX
-                        value: "50000"
+                        value: "10000"
                       - descriptor:
                           name: Amount Multiples
                           code: AMOUNT_MULTIPLES
                         value: "1"
                       - descriptor:
-                          name: Installments Count Minimum
-                          code: INSTALMENTS_COUNT_MIN
-                        value: "6"
+                          name: Units Minimum
+                          code: UNITS_MIN
+                        value: "1"
                       - descriptor:
-                          name: Installments Count Maximum
-                          code: INSTALMENTS_COUNT_MAX
-                        value: "12"
+                          name: Units Maximum
+                          code: UNITS_MAX
+                        value: "500"
                       - descriptor:
-                          name: Cumulative Amount Minimum
-                          code: CUMULATIVE_AMOUNT_MIN
-                        value: "30000"
-            xinput:
-              form:
-                id: form_1
-              form_response:
-                status: SUCCESS
-                submission_id: 6547-7456-7235-4386
-            payments:
-              - id: pmt_123
-                collected_by: BPP
-                status: NOT-PAID
-                params:
-                  amount: "0"
-                  currency: INR
-                  source_bank_code: bnk10000047
-                  source_bank_account_number: "004701563111"
-                  source_bank_account_name: harish gupta
-                type: PRE_FULFILLMENT
+                          name: Units Multiples
+                          code: UNITS_MULTIPLES
+                        value: "1"
+              - id: ff_124
+                type: SWITCH_IN
+                customer:
+                  person:
+                    id: pan:arrpp7771n
+                    creds:
+                      - id: 78953432/32
+                        type: FOLIO
+                      - id: 115.245.207.90
+                        type: IP_ADDRESS
+                  contact:
+                    phone: "9916599123"
+                agent:
+                  person:
+                    id: euin:E52432
+                  organization:
+                    creds:
+                      - id: ARN-124567
+                        type: ARN
+                      - id: ARN-123456
+                        type: SUB_BROKER_ARN
                 tags:
-                  - descriptor:
-                      name: Source bank account
-                      code: SOURCE_BANK_ACCOUNT
+                  - display: true
+                    descriptor:
+                      name: Thresholds
+                      code: THRESHOLDS
                     list:
                       - descriptor:
-                          name: Account Type
-                          code: ACCOUNT_TYPE
-                        value: SAVINGS
-                  - descriptor:
-                      name: Payment Method
-                      code: PAYMENT_METHOD
-                    list:
+                          name: Amount Minimum
+                          code: AMOUNT_MIN
+                        value: "1000"
                       - descriptor:
-                          code: MODE
-                        value: NACH
+                          name: Amount Maximum
+                          code: AMOUNT_MAX
+                        value: "10000"
                       - descriptor:
-                          code: AUTH
-                        value: NETBANKING
-                      - descriptor:
-                          code: MANDATE_LIMIT
-                        value: "50000"
+                          name: Amount Multiples
+                          code: AMOUNT_MULTIPLES
+                        value: "1"
             tags:
               - display: false
                 descriptor:
@@ -1354,13 +1245,35 @@ steps:
                 - item:
                     id: "12391"
                     fulfillment_ids:
-                      - ff_123
-                  title: SIP
+                      - ff_789
+                  title: SWITCH_OUT
                   price:
                     currency: INR
-                    value: "0"
-            created_at: 2023-05-25T05:23:03.443Z
-            updated_at: 2023-05-25T05:23:03.443Z
+                    value: "-3000"
+                - item:
+                    id: "12391"
+                    fulfillment_ids:
+                      - ff_789
+                  title: SECURITIES_TRANSACTION_TAX
+                  price:
+                    currency: INR
+                    value: "0.75"
+                - item:
+                    id: "15031"
+                    fulfillment_ids:
+                      - ff_124
+                  title: SWITCH_IN
+                  price:
+                    currency: INR
+                    value: "2999.1"
+                - item:
+                    id: "15031"
+                    fulfillment_ids:
+                      - ff_124
+                  title: STAMP_DUTY
+                  price:
+                    currency: INR
+                    value: "0.15"
       saveData:
         message_id: $.context.message_id
         order_id: $.message.order.id
@@ -1395,7 +1308,7 @@ steps:
                 code: "*"
           message:
             order:
-              id: mfpp_213adf123af
+              id: mfs_213adf123af
               status: CREATED
               provider:
                 id: sellerapp_id
@@ -1416,9 +1329,7 @@ steps:
                         value: "3000"
                         unit: INR
                   fulfillment_ids:
-                    - ff_123
-                  payment_ids:
-                    - pmt_123
+                    - ff_789
                   tags:
                     - display: true
                       descriptor:
@@ -1463,22 +1374,62 @@ steps:
                             name: IDCW Option
                             code: IDCW_OPTION
                           value: PAYOUT
+                - id: "15031"
+                  parent_item_id: "9773"
+                  descriptor:
+                    name: XYZ Liquid Fund - Regular - Growth
+                    code: SCHEME_PLAN
+                  fulfillment_ids:
+                    - ff_124
+                  tags:
                     - display: true
                       descriptor:
-                        name: Checklists
-                        code: CHECKLISTS
+                        name: Plan Information
+                        code: PLAN_INFORMATION
                       list:
                         - descriptor:
-                            name: Application Form
-                            code: APPLICATION_FORM
-                          value: 1a72405f-ff09-429d-8fc2-16f580b8ccf2
+                            name: Consumer Terms & Conditions
+                            code: CONSUMER_TNC
+                          value: https://sellerapp.com/legal/ondc:fis14/consumer_tnc.html
+                    - display: true
+                      descriptor:
+                        name: Plan Identifiers
+                        code: PLAN_IDENTIFIERS
+                      list:
+                        - descriptor:
+                            name: ISIN
+                            code: ISIN
+                          value: IN912757345
+                        - descriptor:
+                            name: RTA Identifier
+                            code: RTA_IDENTIFIER
+                          value: 14BZ
+                        - descriptor:
+                            name: AMFI Identifier
+                            code: AMFI_IDENTIFIER
+                          value: "975342"
+                    - display: true
+                      descriptor:
+                        name: Plan Options
+                        code: PLAN_OPTIONS
+                      list:
+                        - descriptor:
+                            name: Plan
+                            code: PLAN
+                          value: REGULAR
+                        - descriptor:
+                            name: Option
+                            code: OPTION
+                          value: GROWTH
               fulfillments:
-                - id: ff_123
-                  type: SIP
+                - id: ff_789
+                  type: SWITCH_OUT
                   customer:
                     person:
                       id: pan:arrpp7771n
                       creds:
+                        - id: 78953432/32
+                          type: FOLIO
                         - id: 115.245.207.90
                           type: IP_ADDRESS
                     contact:
@@ -1492,10 +1443,6 @@ steps:
                           type: ARN
                         - id: ARN-123456
                           type: SUB_BROKER_ARN
-                  stops:
-                    - time:
-                        schedule:
-                          frequency: R6/2024-05-15/P1M
                   tags:
                     - display: true
                       descriptor:
@@ -1503,76 +1450,68 @@ steps:
                         code: THRESHOLDS
                       list:
                         - descriptor:
-                            name: Frequency
-                            code: FREQUENCY
-                          value: P1M
-                        - descriptor:
-                            name: Frequency Dates
-                            code: FREQUENCY_DATES
-                          value: 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28
-                        - descriptor:
                             name: Amount Minimum
                             code: AMOUNT_MIN
-                          value: "5000"
+                          value: "1000"
                         - descriptor:
                             name: Amount Maximum
                             code: AMOUNT_MAX
-                          value: "50000"
+                          value: "10000"
                         - descriptor:
                             name: Amount Multiples
                             code: AMOUNT_MULTIPLES
                           value: "1"
                         - descriptor:
-                            name: Installments Count Minimum
-                            code: INSTALMENTS_COUNT_MIN
-                          value: "6"
+                            name: Units Minimum
+                            code: UNITS_MIN
+                          value: "1"
                         - descriptor:
-                            name: Installments Count Maximum
-                            code: INSTALMENTS_COUNT_MAX
-                          value: "12"
+                            name: Units Maximum
+                            code: UNITS_MAX
+                          value: "500"
                         - descriptor:
-                            name: Cumulative Amount Minimum
-                            code: CUMULATIVE_AMOUNT_MIN
-                          value: "30000"
-              xinput:
-                form:
-                  id: investor_details_form
-                form_response:
-                  status: SUCCESS
-                  submission_id: 1a72405f-ff09-429d-8fc2-16f580b8ccf2
-              payments:
-                - id: pmt_123
-                  collected_by: BPP
-                  status: NOT-PAID
-                  params:
-                    amount: "0"
-                    currency: INR
-                    source_bank_code: bnk10000047
-                    source_bank_account_number: "004701563111"
-                    source_bank_account_name: harish gupta
-                  type: PRE_FULFILLMENT
+                            name: Units Multiples
+                            code: UNITS_MULTIPLES
+                          value: "1"
+                - id: ff_124
+                  type: SWITCH_IN
+                  customer:
+                    person:
+                      id: pan:arrpp7771n
+                      creds:
+                        - id: 78953432/32
+                          type: FOLIO
+                        - id: 115.245.207.90
+                          type: IP_ADDRESS
+                    contact:
+                      phone: "9916599123"
+                  agent:
+                    person:
+                      id: euin:E52432
+                    organization:
+                      creds:
+                        - id: ARN-124567
+                          type: ARN
+                        - id: ARN-123456
+                          type: SUB_BROKER_ARN
                   tags:
-                    - descriptor:
-                        name: Source bank account
-                        code: SOURCE_BANK_ACCOUNT
+                    - display: true
+                      descriptor:
+                        name: Thresholds
+                        code: THRESHOLDS
                       list:
                         - descriptor:
-                            name: Account Type
-                            code: ACCOUNT_TYPE
-                          value: SAVINGS
-                    - descriptor:
-                        name: Payment Method
-                        code: PAYMENT_METHOD
-                      list:
+                            name: Amount Minimum
+                            code: AMOUNT_MIN
+                          value: "1000"
                         - descriptor:
-                            code: MODE
-                          value: NACH
+                            name: Amount Maximum
+                            code: AMOUNT_MAX
+                          value: "10000"
                         - descriptor:
-                            code: AUTH
-                          value: NETBANKING
-                        - descriptor:
-                            code: MANDATE_LIMIT
-                          value: "50000"
+                            name: Amount Multiples
+                            code: AMOUNT_MULTIPLES
+                          value: "1"
               tags:
                 - display: false
                   descriptor:
@@ -1596,13 +1535,35 @@ steps:
                   - item:
                       id: "12391"
                       fulfillment_ids:
-                        - ff_123
-                    title: SIP
+                        - ff_789
+                    title: SWITCH_OUT
                     price:
                       currency: INR
-                      value: "0"
-              created_at: 2026-07-13T06:55:14.052Z
-              updated_at: 2026-07-13T06:55:14.052Z
+                      value: "-3000"
+                  - item:
+                      id: "12391"
+                      fulfillment_ids:
+                        - ff_789
+                    title: SECURITIES_TRANSACTION_TAX
+                    price:
+                      currency: INR
+                      value: "0.75"
+                  - item:
+                      id: "15031"
+                      fulfillment_ids:
+                        - ff_124
+                    title: SWITCH_IN
+                    price:
+                      currency: INR
+                      value: "2999.1"
+                  - item:
+                      id: "15031"
+                      fulfillment_ids:
+                        - ff_124
+                    title: STAMP_DUTY
+                    price:
+                      currency: INR
+                      value: "0.15"
         type: request
         description: please add relevant description
   - api: confirm
@@ -1635,7 +1596,6 @@ steps:
           action: confirm
         message:
           order:
-            id: mfpp_213adf123af
             provider:
               id: sellerapp_id
             items:
@@ -1646,16 +1606,19 @@ steps:
                       value: "3000"
                       unit: INR
                 fulfillment_ids:
-                  - ff_123
-                payment_ids:
-                  - pmt_123
+                  - ff_789
+              - id: "15031"
+                fulfillment_ids:
+                  - ff_124
             fulfillments:
-              - id: ff_123
-                type: SIP
+              - id: ff_789
+                type: SWITCH_OUT
                 customer:
                   person:
                     id: pan:arrpp7771n
                     creds:
+                      - id: 78953432/32
+                        type: FOLIO
                       - id: 115.245.207.90
                         type: IP_ADDRESS
                   contact:
@@ -1669,48 +1632,27 @@ steps:
                         type: ARN
                       - id: ARN-123456
                         type: SUB_BROKER_ARN
-                stops:
-                  - time:
-                      schedule:
-                        frequency: R6/2024-05-15/P1M
-            xinput:
-              form:
-                id: form_1
-              form_response:
-                submission_id: 6547-7456-7235-4386
-            payments:
-              - id: pmt_123
-                collected_by: BPP
-                status: NOT-PAID
-                params:
-                  amount: "0"
-                  currency: INR
-                  source_bank_code: bnk10000047
-                  source_bank_account_number: "004701563111"
-                  source_bank_account_name: harish gupta
-                type: PRE_FULFILLMENT
-                tags:
-                  - descriptor:
-                      name: Source bank account
-                      code: SOURCE_BANK_ACCOUNT
-                    list:
-                      - descriptor:
-                          name: Account Type
-                          code: ACCOUNT_TYPE
-                        value: SAVINGS
-                  - descriptor:
-                      name: Payment Method
-                      code: PAYMENT_METHOD
-                    list:
-                      - descriptor:
-                          code: MODE
-                        value: NACH
-                      - descriptor:
-                          code: AUTH
-                        value: NETBANKING
-                      - descriptor:
-                          code: MANDATE_LIMIT
-                        value: "50000"
+              - id: ff_124
+                type: SWITCH_IN
+                customer:
+                  person:
+                    id: pan:arrpp7771n
+                    creds:
+                      - id: 78953432/32
+                        type: FOLIO
+                      - id: 115.245.207.90
+                        type: IP_ADDRESS
+                  contact:
+                    phone: "9916599123"
+                agent:
+                  person:
+                    id: euin:E52432
+                  organization:
+                    creds:
+                      - id: ARN-124567
+                        type: ARN
+                      - id: ARN-123456
+                        type: SUB_BROKER_ARN
             tags:
               - display: false
                 descriptor:
@@ -1721,19 +1663,6 @@ steps:
                       name: Static Terms (Transaction Level)
                       code: STATIC_TERMS
                     value: https://buyerapp.com/legal/ondc:fis14/static_terms?v=0.1
-                  - descriptor:
-                      name: Offline Contract
-                      code: OFFLINE_CONTRACT
-                    value: "true"
-              - display: false
-                descriptor:
-                  name: BPP Terms of Engagement
-                  code: BPP_TERMS
-                list:
-                  - descriptor:
-                      name: Static Terms (Transaction Level)
-                      code: STATIC_TERMS
-                    value: https://sellerapp.com/legal/ondc:fis14/static_terms?v=0.1
                   - descriptor:
                       name: Offline Contract
                       code: OFFLINE_CONTRACT
@@ -1778,7 +1707,6 @@ steps:
                 code: "*"
           message:
             order:
-              id: mfpp_213adf123af
               provider:
                 id: sellerapp_id
               items:
@@ -1789,16 +1717,19 @@ steps:
                         value: "3000"
                         unit: INR
                   fulfillment_ids:
-                    - ff_123
-                  payment_ids:
-                    - pmt_123
+                    - ff_789
+                - id: "15031"
+                  fulfillment_ids:
+                    - ff_124
               fulfillments:
-                - id: ff_123
-                  type: SIP
+                - id: ff_789
+                  type: SWITCH_OUT
                   customer:
                     person:
                       id: pan:arrpp7771n
                       creds:
+                        - id: 78953432/32
+                          type: FOLIO
                         - id: 115.245.207.90
                           type: IP_ADDRESS
                     contact:
@@ -1812,49 +1743,27 @@ steps:
                           type: ARN
                         - id: ARN-123456
                           type: SUB_BROKER_ARN
-                  stops:
-                    - time:
-                        schedule:
-                          frequency: R6/2024-05-15/P1M
-              xinput:
-                form:
-                  id: investor_details_form
-                form_response:
-                  submission_id: 45fefb56-4868-49da-bc34-d452ba400857
-                  status: SUCCESS
-              payments:
-                - id: pmt_123
-                  collected_by: BPP
-                  status: NOT-PAID
-                  params:
-                    amount: "0"
-                    currency: INR
-                    source_bank_code: bnk10000047
-                    source_bank_account_number: "004701563111"
-                    source_bank_account_name: harish gupta
-                  type: PRE_FULFILLMENT
-                  tags:
-                    - descriptor:
-                        name: Source bank account
-                        code: SOURCE_BANK_ACCOUNT
-                      list:
-                        - descriptor:
-                            name: Account Type
-                            code: ACCOUNT_TYPE
-                          value: SAVINGS
-                    - descriptor:
-                        name: Payment Method
-                        code: PAYMENT_METHOD
-                      list:
-                        - descriptor:
-                            code: MODE
-                          value: NACH
-                        - descriptor:
-                            code: AUTH
-                          value: NETBANKING
-                        - descriptor:
-                            code: MANDATE_LIMIT
-                          value: "50000"
+                - id: ff_124
+                  type: SWITCH_IN
+                  customer:
+                    person:
+                      id: pan:arrpp7771n
+                      creds:
+                        - id: 78953432/32
+                          type: FOLIO
+                        - id: 115.245.207.90
+                          type: IP_ADDRESS
+                    contact:
+                      phone: "9916599123"
+                  agent:
+                    person:
+                      id: euin:E52432
+                    organization:
+                      creds:
+                        - id: ARN-124567
+                          type: ARN
+                        - id: ARN-123456
+                          type: SUB_BROKER_ARN
               tags:
                 - display: false
                   descriptor:
@@ -1869,19 +1778,6 @@ steps:
                         name: Offline Contract
                         code: OFFLINE_CONTRACT
                       value: "true"
-                - display: false
-                  descriptor:
-                    name: BPP Terms of Engagement
-                    code: BPP_TERMS
-                  list:
-                    - descriptor:
-                        name: Static Terms (Transaction Level)
-                        code: STATIC_TERMS
-                      value: https://sellerapp.com/legal/ondc:fis14/static_terms?v=0.1
-                    - descriptor:
-                        name: Offline Contract
-                        code: OFFLINE_CONTRACT
-                      value: "true"
         type: request
         description: please add relevant description
   - api: on_confirm
@@ -1891,7 +1787,7 @@ steps:
     unsolicited: false
     description: please add relevant description
     mock:
-      generate: YXN5bmMgZnVuY3Rpb24gZ2VuZXJhdGUoZXhpc3RpbmdQYXlsb2FkLCBzZXNzaW9uRGF0YSkgewogIC8vIFVwZGF0ZSBwcm92aWRlciBhbmQgaXRlbSBJRHMKICBjYXJyeUZvcndhcmRPcmRlcihleGlzdGluZ1BheWxvYWQsIHNlc3Npb25EYXRhKQoKICAvLyBVcGRhdGUgb3JkZXIgSUQKICBpZiAoZXhpc3RpbmdQYXlsb2FkLm1lc3NhZ2U/Lm9yZGVyKSB7CiAgICBleGlzdGluZ1BheWxvYWQubWVzc2FnZS5vcmRlci5pZCA9IHNlc3Npb25EYXRhLm9yZGVyX2lkPy5bMF0gfHwgZXhpc3RpbmdQYXlsb2FkLm1lc3NhZ2U/Lm9yZGVyLmlkCiAgfQoKICAvLyBVcGRhdGUgcXVvdGUgSUQgZnJvbSBzZXNzaW9uIC0tIHByZXZpb3VzbHkgdGhpcyBmdW5jdGlvbiBuZXZlciB0b3VjaGVkCiAgLy8gcXVvdGUuaWQgYXQgYWxsLCBzbyBpdCBhbHdheXMgZWNob2VkIHRoZSBzdGF0aWMgZGVmYXVsdFBheWxvYWQgZXhhbXBsZQogIC8vICgicTEiKSBpbnN0ZWFkIG9mIHRoZSByZWFsIHF1b3RlIGlkIGdlbmVyYXRlZCBlYXJsaWVyIGluIHRoZSB0cmFuc2FjdGlvbi4KICBpZiAoc2Vzc2lvbkRhdGEucXVvdGVfaWQ/LlswXSAmJiBleGlzdGluZ1BheWxvYWQubWVzc2FnZT8ub3JkZXI/LnF1b3RlKSB7CiAgICBleGlzdGluZ1BheWxvYWQubWVzc2FnZS5vcmRlci5xdW90ZS5pZCA9IHNlc3Npb25EYXRhLnF1b3RlX2lkWzBdCiAgfQoKICAvLyBHZW5lcmF0ZSBmb2xpbyBudW1iZXIgKG11dHVhbCBmdW5kcyBzcGVjaWZpYykKICBpZiAoZXhpc3RpbmdQYXlsb2FkLm1lc3NhZ2U/Lm9yZGVyPy5pdGVtcz8uWzBdPy50YWdzKSB7CiAgICBjb25zdCBmb2xpb1RhZyA9IGV4aXN0aW5nUGF5bG9hZC5tZXNzYWdlLm9yZGVyLml0ZW1zWzBdLnRhZ3MuZmluZCgKICAgICAgdGFnID0+IHRhZy5kZXNjcmlwdG9yPy5jb2RlID09PSAiRk9MSU9fSU5GTyIKICAgICkKICAgIGlmIChmb2xpb1RhZyAmJiBmb2xpb1RhZy5saXN0KSB7CiAgICAgIGNvbnN0IGZvbGlvSXRlbSA9IGZvbGlvVGFnLmxpc3QuZmluZCgKICAgICAgICBpdGVtID0+IGl0ZW0uZGVzY3JpcHRvcj8uY29kZSA9PT0gIkZPTElPX05VTUJFUiIKICAgICAgKQogICAgICBpZiAoZm9saW9JdGVtKSB7CiAgICAgICAgLy8gR2VuZXJhdGUgb3IgdXNlIGV4aXN0aW5nIGZvbGlvIG51bWJlcgogICAgICAgIGNvbnN0IGZvbGlvTnVtYmVyID0gc2Vzc2lvbkRhdGEuZm9saW9fbnVtYmVyPy5bMF0gfHwgYEZOJHtEYXRlLm5vdygpfWAKICAgICAgICBmb2xpb0l0ZW0udmFsdWUgPSBmb2xpb051bWJlcgogICAgICAgIGNvbnNvbGUubG9nKCJHZW5lcmF0ZWQvVXBkYXRlZCBmb2xpbyBudW1iZXI6IiwgZm9saW9OdW1iZXIpCiAgICAgIH0KICAgIH0KICB9CiAgLy8gVXBkYXRlIGZ1bGZpbGxtZW50IHR5cGUgYmFzZWQgb24gZmxvd19pZAogIGlmICgKICAgIGV4aXN0aW5nUGF5bG9hZC5tZXNzYWdlPy5vcmRlcj8uZnVsZmlsbG1lbnRzPy5bMF0KICApIHsKICAgIGV4aXN0aW5nUGF5bG9hZC5tZXNzYWdlLm9yZGVyLmZ1bGZpbGxtZW50c1swXS50eXBlID0gIlNJUCIKICB9CgogIC8vIFVwZGF0ZSBwYXltZW50IGNvbGxlY3RlZF9ieSBmcm9tIHNlc3Npb24KICBpZiAoCiAgICBzZXNzaW9uRGF0YS5wYXltZW50X2NvbGxlY3RlZF9ieT8uWzBdICYmCiAgICBleGlzdGluZ1BheWxvYWQubWVzc2FnZT8ub3JkZXI/LnBheW1lbnRzPy5bMF0KICApIHsKICAgIGV4aXN0aW5nUGF5bG9hZC5tZXNzYWdlLm9yZGVyLnBheW1lbnRzWzBdLmNvbGxlY3RlZF9ieSA9CiAgICAgIHNlc3Npb25EYXRhLnBheW1lbnRfY29sbGVjdGVkX2J5WzBdCiAgICBjb25zdCBwYXltZW50VXJsID0gY3JlYXRlRm9ybVVSTCgiT05EQzpGSVMxNCIsICJwYXltZW50X3VybF9mb3JtIiwgc2Vzc2lvbkRhdGEpICsKICAgICAgIiZiYXBfdXJpPSIgKwogICAgICBlbmNvZGVVUklDb21wb25lbnQoZXhpc3RpbmdQYXlsb2FkPy5jb250ZXh0Py5iYXBfdXJpIHx8ICIiKTsKICAgIGV4aXN0aW5nUGF5bG9hZC5tZXNzYWdlLm9yZGVyLnBheW1lbnRzWzBdLnVybCA9IHBheW1lbnRVcmwKCiAgICBjb25zb2xlLmxvZygiZm9ybSB1cmwgMSIsIHBheW1lbnRVcmwpCiAgfQoKICBpZiAoZXhpc3RpbmdQYXlsb2FkLm1lc3NhZ2U/Lm9yZGVyKSB7CiAgICBjb25zdCBub3cgPSBuZXcgRGF0ZSgpLnRvSVNPU3RyaW5nKCkKICAgIGV4aXN0aW5nUGF5bG9hZC5tZXNzYWdlLm9yZGVyLmNyZWF0ZWRfYXQgPSBub3cKICAgIGV4aXN0aW5nUGF5bG9hZC5tZXNzYWdlLm9yZGVyLnVwZGF0ZWRfYXQgPSBub3cKICB9CgogIGlmIChleGlzdGluZ1BheWxvYWQubWVzc2FnZT8ub3JkZXI/LnhpbnB1dD8uZm9ybSkgewogICAgZXhpc3RpbmdQYXlsb2FkLm1lc3NhZ2Uub3JkZXIueGlucHV0LmZvcm0uaWQgPSAiaW52ZXN0b3JfZGV0YWlsc19mb3JtIgogICAgZXhpc3RpbmdQYXlsb2FkLm1lc3NhZ2Uub3JkZXIueGlucHV0LmZvcm1fcmVzcG9uc2Uuc3VibWlzc2lvbl9pZCA9CiAgICAgIHNlc3Npb25EYXRhPy5pbnZlc3Rvcl9kZXRhaWxzX2Zvcm0KICB9CgogIC8vIFJlZmxlY3QgdGhlIGFjdHVhbGx5IHNlbGVjdGVkIGl0ZW0vZnVsZmlsbG1lbnQgaW4gdGhlIHF1b3RlIGJyZWFrdXAsIGFuZCBnZW5lcmF0ZQogIC8vIGEgZnJlc2ggcGF5bWVudCBpZCAtLSBkZWZhdWx0UGF5bG9hZCBzaGlwcyBzdGF0aWMgZXhhbXBsZXMgKGJyZWFrdXAgaXRlbSAiMTIzOTEiLAogIC8vIGZ1bGZpbGxtZW50ICJmZl8xMjMiLyJmZl83ODkiLCBwYXltZW50IGlkICJwbXRfMTIzIikgdGhhdCBtdXN0IG5vdCBnbyBvdXQKICAvLyB1bmNoYW5nZWQgZm9yIGV2ZXJ5IHRyYW5zYWN0aW9uLgogIGlmIChleGlzdGluZ1BheWxvYWQubWVzc2FnZT8ub3JkZXI/LnF1b3RlPy5icmVha3VwKSB7CiAgICBjb25zdCBhY3R1YWxJdGVtSWQgPSBleGlzdGluZ1BheWxvYWQubWVzc2FnZS5vcmRlci5pdGVtcz8uWzBdPy5pZAogICAgY29uc3QgYWN0dWFsRnVsZmlsbG1lbnRJZCA9IGV4aXN0aW5nUGF5bG9hZC5tZXNzYWdlLm9yZGVyLmZ1bGZpbGxtZW50cz8uWzBdPy5pZAogICAgZXhpc3RpbmdQYXlsb2FkLm1lc3NhZ2Uub3JkZXIucXVvdGUuYnJlYWt1cC5mb3JFYWNoKChiKSA9PiB7CiAgICAgIGlmIChiLml0ZW0pIHsKICAgICAgICBpZiAoYWN0dWFsSXRlbUlkKSBiLml0ZW0uaWQgPSBhY3R1YWxJdGVtSWQKICAgICAgICBpZiAoYWN0dWFsRnVsZmlsbG1lbnRJZCkgYi5pdGVtLmZ1bGZpbGxtZW50X2lkcyA9IFthY3R1YWxGdWxmaWxsbWVudElkXQogICAgICB9CiAgICB9KQogIH0KICBpZiAoZXhpc3RpbmdQYXlsb2FkLm1lc3NhZ2U/Lm9yZGVyPy5wYXltZW50cz8uWzBdKSB7CiAgICBleGlzdGluZ1BheWxvYWQubWVzc2FnZS5vcmRlci5wYXltZW50c1swXS5pZCA9IGBwbXRfJHt1dWlkdjQoKX1gCiAgfQogIGlmIChleGlzdGluZ1BheWxvYWQubWVzc2FnZT8ub3JkZXI/Lml0ZW1zPy5bMF0pIHsKICAgIGNvbnN0IGFjdHVhbEZ1bGZpbGxtZW50SWQyID0gZXhpc3RpbmdQYXlsb2FkLm1lc3NhZ2Uub3JkZXIuZnVsZmlsbG1lbnRzPy5bMF0/LmlkCiAgICBpZiAoYWN0dWFsRnVsZmlsbG1lbnRJZDIpIHsKICAgICAgZXhpc3RpbmdQYXlsb2FkLm1lc3NhZ2Uub3JkZXIuaXRlbXNbMF0uZnVsZmlsbG1lbnRfaWRzID0gW2FjdHVhbEZ1bGZpbGxtZW50SWQyXQogICAgfQogIH0KCiAgY29uc3QgdXBkYXRlcyA9IHsKICAgIEFQUExJQ0FUSU9OX0ZPUk06IHNlc3Npb25EYXRhPy5pbnZlc3Rvcl9kZXRhaWxzX2Zvcm0gfHwgIiIKICB9CiAgY29uc29sZS5sb2coImV4aXN0aW5nUGF5bG9hZD8uY29udGV4dD8uYmFwX3VyaSIsIGV4aXN0aW5nUGF5bG9hZD8uY29udGV4dD8uYmFwX3VyaSkKCiAgY29uc3QgdXBkYXRlZE9yZGVyID0gdXBkYXRlQ2hlY2tsaXN0KGV4aXN0aW5nUGF5bG9hZC5tZXNzYWdlLm9yZGVyLCB1cGRhdGVzKQogIGV4aXN0aW5nUGF5bG9hZC5tZXNzYWdlLm9yZGVyID0gdXBkYXRlZE9yZGVyCiAgcmV0dXJuIGV4aXN0aW5nUGF5bG9hZAp9Cg==
+      generate: YXN5bmMgZnVuY3Rpb24gZ2VuZXJhdGUoZXhpc3RpbmdQYXlsb2FkLCBzZXNzaW9uRGF0YSkgewogIC8vIFVwZGF0ZSBwcm92aWRlciBhbmQgaXRlbSBJRHMKICBjYXJyeUZvcndhcmRPcmRlcihleGlzdGluZ1BheWxvYWQsIHNlc3Npb25EYXRhKQoKICAvLyBVcGRhdGUgb3JkZXIgSUQKICBpZiAoZXhpc3RpbmdQYXlsb2FkLm1lc3NhZ2U/Lm9yZGVyKSB7CiAgICBleGlzdGluZ1BheWxvYWQubWVzc2FnZS5vcmRlci5pZCA9IHNlc3Npb25EYXRhLm9yZGVyX2lkPy5bMF0gfHwgZXhpc3RpbmdQYXlsb2FkLm1lc3NhZ2U/Lm9yZGVyLmlkCiAgfQoKICAvLyBVcGRhdGUgcXVvdGUgSUQgZnJvbSBzZXNzaW9uCiAgaWYgKHNlc3Npb25EYXRhLnF1b3RlX2lkPy5bMF0gJiYgZXhpc3RpbmdQYXlsb2FkLm1lc3NhZ2U/Lm9yZGVyPy5xdW90ZSkgewogICAgZXhpc3RpbmdQYXlsb2FkLm1lc3NhZ2Uub3JkZXIucXVvdGUuaWQgPSBzZXNzaW9uRGF0YS5xdW90ZV9pZFswXQogIH0KCiAgaWYgKGV4aXN0aW5nUGF5bG9hZC5tZXNzYWdlPy5vcmRlcikgewogICAgY29uc3Qgbm93ID0gbmV3IERhdGUoKS50b0lTT1N0cmluZygpCiAgICBleGlzdGluZ1BheWxvYWQubWVzc2FnZS5vcmRlci5jcmVhdGVkX2F0ID0gbm93CiAgICBleGlzdGluZ1BheWxvYWQubWVzc2FnZS5vcmRlci51cGRhdGVkX2F0ID0gbm93CiAgfQoKICBjb25zb2xlLmxvZygiPT09IG9uX2NvbmZpcm0gR2VuZXJhdG9yIEVuZCA9PT0iKQoKICByZXR1cm4gZXhpc3RpbmdQYXlsb2FkCn0K
       validate: LyoqCiAqIFZhbGlkYXRlcyB0aGF0IHByb3ZpZGVyL2l0ZW0vZnVsZmlsbG1lbnQvcXVvdGUvb3JkZXIgaWRzIGluIHRoZQogKiBvdXRnb2luZyBwYXlsb2FkIGFyZSBjb25zaXN0ZW50IHdpdGggd2hhdCBzZXNzaW9uIGRhdGEgaGFzIGFscmVhZHkKICogZXN0YWJsaXNoZWQgZWFybGllciBpbiB0aGlzIHRyYW5zYWN0aW9uLgogKgogKiBAcGFyYW0ge09iamVjdH0gdGFyZ2V0UGF5bG9hZCAtIFRoZSBvdXRnb2luZyByZXF1ZXN0L3Jlc3BvbnNlIHBheWxvYWQuCiAqIEBwYXJhbSB7T2JqZWN0fSBzZXNzaW9uRGF0YSAtIERhdGEgY29sbGVjdGVkIGZyb20gcHJldmlvdXMgdHJhbnNhY3Rpb24gc3RlcHMuCiAqIEByZXR1cm5zIHtPYmplY3R9IHsgdmFsaWQ6IGJvb2xlYW4sIGNvZGU6IG51bWJlciwgZGVzY3JpcHRpb246IHN0cmluZyB9CiAqLwpmdW5jdGlvbiB2YWxpZGF0ZSh0YXJnZXRQYXlsb2FkLCBzZXNzaW9uRGF0YSkgewogIGNvbnN0IG9yZGVyID0gdGFyZ2V0UGF5bG9hZD8ubWVzc2FnZT8ub3JkZXI7CiAgaWYgKCFvcmRlcikgewogICAgcmV0dXJuIHsgdmFsaWQ6IHRydWUsIGNvZGU6IDIwMCwgZGVzY3JpcHRpb246ICJWYWxpZCByZXF1ZXN0IiB9OwogIH0KICBjb25zdCBleHRyYWN0SWQgPSAodikgPT4gKHYgPT0gbnVsbCA/IHVuZGVmaW5lZCA6ICh0eXBlb2YgdiA9PT0gInN0cmluZyIgPyB2IDogdi5pZCkpOwoKICBjb25zdCBzZXNzaW9uUHJvdmlkZXJJZCA9IGV4dHJhY3RJZChzZXNzaW9uRGF0YS5zZWxlY3RlZF9wcm92aWRlcj8uWzBdKSB8fCBzZXNzaW9uRGF0YS5wcm92aWRlcl9pZD8uWzBdOwogIGNvbnN0IHBheWxvYWRQcm92aWRlcklkID0gb3JkZXIucHJvdmlkZXI/LmlkOwogIGlmIChzZXNzaW9uUHJvdmlkZXJJZCkgewogICAgaWYgKHBheWxvYWRQcm92aWRlcklkICE9PSBzZXNzaW9uUHJvdmlkZXJJZCkgewogICAgICByZXR1cm4geyB2YWxpZDogZmFsc2UsIGNvZGU6IDQwMCwgZGVzY3JpcHRpb246IGBwcm92aWRlci5pZCBtaXNtYXRjaDogcGF5bG9hZCBoYXMgIiR7cGF5bG9hZFByb3ZpZGVySWR9Iiwgc2Vzc2lvbiBoYXMgIiR7c2Vzc2lvblByb3ZpZGVySWR9ImAgfTsKICAgIH0KICB9CgogIGNvbnN0IHNlc3Npb25JdGVtSWQgPSBleHRyYWN0SWQoc2Vzc2lvbkRhdGEuc2VsZWN0ZWRfaXRlbV9pZD8uWzBdKSB8fCBleHRyYWN0SWQoc2Vzc2lvbkRhdGEuc2VsZWN0ZWRfaXRlbXM/LlswXSkgfHwgZXh0cmFjdElkKHNlc3Npb25EYXRhLml0ZW0/LlswXSk7CiAgY29uc3QgcGF5bG9hZEl0ZW1JZCA9IG9yZGVyLml0ZW1zPy5bMF0/LmlkOwogIGlmIChzZXNzaW9uSXRlbUlkKSB7CiAgICBpZiAocGF5bG9hZEl0ZW1JZCAhPT0gc2Vzc2lvbkl0ZW1JZCkgewogICAgICByZXR1cm4geyB2YWxpZDogZmFsc2UsIGNvZGU6IDQwMCwgZGVzY3JpcHRpb246IGBpdGVtc1swXS5pZCBtaXNtYXRjaDogcGF5bG9hZCBoYXMgIiR7cGF5bG9hZEl0ZW1JZH0iLCBzZXNzaW9uIGhhcyAiJHtzZXNzaW9uSXRlbUlkfSJgIH07CiAgICB9CiAgfQoKICBjb25zdCBzZXNzaW9uRnVsZmlsbG1lbnRJZCA9IGV4dHJhY3RJZChzZXNzaW9uRGF0YS5zaXBfZnVsZmlsbG1lbnQ/LlswXSkgfHwgZXh0cmFjdElkKHNlc3Npb25EYXRhLnJlZGVtcHRpb25fZnVsZmlsbG1lbnQ/LlswXSkgfHwgZXh0cmFjdElkKHNlc3Npb25EYXRhLnNlbGVjdGVkX2Z1bGZpbGxtZW50cz8uWzBdKSB8fCBleHRyYWN0SWQoc2Vzc2lvbkRhdGEuZnVsZmlsbG1lbnQ/LlswXSk7CiAgY29uc3QgcGF5bG9hZEZ1bGZpbGxtZW50SWQgPSBvcmRlci5mdWxmaWxsbWVudHM/LlswXT8uaWQ7CiAgaWYgKHNlc3Npb25GdWxmaWxsbWVudElkICYmIG9yZGVyLmZ1bGZpbGxtZW50cz8ubGVuZ3RoID09PSAxKSB7CiAgICBpZiAocGF5bG9hZEZ1bGZpbGxtZW50SWQgIT09IHNlc3Npb25GdWxmaWxsbWVudElkKSB7CiAgICAgIHJldHVybiB7IHZhbGlkOiBmYWxzZSwgY29kZTogNDAwLCBkZXNjcmlwdGlvbjogYGZ1bGZpbGxtZW50c1swXS5pZCBtaXNtYXRjaDogcGF5bG9hZCBoYXMgIiR7cGF5bG9hZEZ1bGZpbGxtZW50SWR9Iiwgc2Vzc2lvbiBoYXMgIiR7c2Vzc2lvbkZ1bGZpbGxtZW50SWR9ImAgfTsKICAgIH0KICB9CgogIGNvbnN0IHBheWxvYWRGdWxmaWxsbWVudElkcyA9IChvcmRlci5mdWxmaWxsbWVudHMgfHwgW10pLm1hcCgoZikgPT4gZj8uaWQpLmZpbHRlcihCb29sZWFuKTsKICBpZiAocGF5bG9hZEZ1bGZpbGxtZW50SWRzLmxlbmd0aCkgewogICAgZm9yIChjb25zdCBpdCBvZiBvcmRlci5pdGVtcyB8fCBbXSkgewogICAgICBpZiAoaXQ/LmZ1bGZpbGxtZW50X2lkcyAmJiAhaXQuZnVsZmlsbG1lbnRfaWRzLnNvbWUoKGZpZCkgPT4gcGF5bG9hZEZ1bGZpbGxtZW50SWRzLmluY2x1ZGVzKGZpZCkpKSB7CiAgICAgICAgcmV0dXJuIHsgdmFsaWQ6IGZhbHNlLCBjb2RlOiA0MDAsIGRlc2NyaXB0aW9uOiBgaXRlbXNbJHtvcmRlci5pdGVtcy5pbmRleE9mKGl0KX1dLmZ1bGZpbGxtZW50X2lkcyAke0pTT04uc3RyaW5naWZ5KGl0LmZ1bGZpbGxtZW50X2lkcyl9IGRvZXMgbm90IG1hdGNoIGFueSBvZiB0aGlzIG9yZGVyJ3MgZnVsZmlsbG1lbnRzICR7SlNPTi5zdHJpbmdpZnkocGF5bG9hZEZ1bGZpbGxtZW50SWRzKX1gIH07CiAgICAgIH0KICAgIH0KICAgIGlmIChvcmRlci5xdW90ZT8uYnJlYWt1cCkgewogICAgICBmb3IgKGNvbnN0IGIgb2Ygb3JkZXIucXVvdGUuYnJlYWt1cCkgewogICAgICAgIGlmIChiLml0ZW0/LmZ1bGZpbGxtZW50X2lkcyAmJiAhYi5pdGVtLmZ1bGZpbGxtZW50X2lkcy5zb21lKChmaWQpID0+IHBheWxvYWRGdWxmaWxsbWVudElkcy5pbmNsdWRlcyhmaWQpKSkgewogICAgICAgICAgcmV0dXJuIHsgdmFsaWQ6IGZhbHNlLCBjb2RlOiA0MDAsIGRlc2NyaXB0aW9uOiBgcXVvdGUuYnJlYWt1cCBpdGVtLmZ1bGZpbGxtZW50X2lkcyAke0pTT04uc3RyaW5naWZ5KGIuaXRlbS5mdWxmaWxsbWVudF9pZHMpfSBkb2VzIG5vdCBtYXRjaCBhbnkgb2YgdGhpcyBvcmRlcidzIGZ1bGZpbGxtZW50cyAke0pTT04uc3RyaW5naWZ5KHBheWxvYWRGdWxmaWxsbWVudElkcyl9YCB9OwogICAgICAgIH0KICAgICAgfQogICAgfQogIH0KCiAgaWYgKG9yZGVyLnF1b3RlICYmIChvcmRlci5xdW90ZS5icmVha3VwPy5sZW5ndGggPz8gMSkgPT09IDEpIHsKICAgIGNvbnN0IHNlc3Npb25RdW90ZUlkID0gc2Vzc2lvbkRhdGEucXVvdGVfaWQ/LlswXSB8fCBleHRyYWN0SWQoc2Vzc2lvbkRhdGEucXVvdGU/LlswXSk7CiAgICBjb25zdCBwYXlsb2FkUXVvdGVJZCA9IG9yZGVyLnF1b3RlLmlkOwogICAgaWYgKHNlc3Npb25RdW90ZUlkKSB7CiAgICAgIGlmIChwYXlsb2FkUXVvdGVJZCAhPT0gc2Vzc2lvblF1b3RlSWQpIHsKICAgICAgICByZXR1cm4geyB2YWxpZDogZmFsc2UsIGNvZGU6IDQwMCwgZGVzY3JpcHRpb246IGBxdW90ZS5pZCBtaXNtYXRjaDogcGF5bG9hZCBoYXMgIiR7cGF5bG9hZFF1b3RlSWR9Iiwgc2Vzc2lvbiBoYXMgIiR7c2Vzc2lvblF1b3RlSWR9ImAgfTsKICAgICAgfQogICAgfQogIH0KCiAgY29uc3Qgc2Vzc2lvbk9yZGVySWQgPSBzZXNzaW9uRGF0YS5vcmRlcl9pZD8uWzBdOwogIGNvbnN0IHBheWxvYWRPcmRlcklkID0gb3JkZXIuaWQ7CiAgaWYgKHNlc3Npb25PcmRlcklkKSB7CiAgICBpZiAocGF5bG9hZE9yZGVySWQgIT09IHNlc3Npb25PcmRlcklkKSB7CiAgICAgIHJldHVybiB7IHZhbGlkOiBmYWxzZSwgY29kZTogNDAwLCBkZXNjcmlwdGlvbjogYG9yZGVyLmlkIG1pc21hdGNoOiBwYXlsb2FkIGhhcyAiJHtwYXlsb2FkT3JkZXJJZH0iLCBzZXNzaW9uIGhhcyAiJHtzZXNzaW9uT3JkZXJJZH0iYCB9OwogICAgfQogIH0KCiAgcmV0dXJuIHsgdmFsaWQ6IHRydWUsIGNvZGU6IDIwMCwgZGVzY3JpcHRpb246ICJWYWxpZCByZXF1ZXN0IiB9Owp9
       requirements: LyoqCiAqIENoZWNrcyB0aGF0IHRoZSBzZXNzaW9uIGRhdGEgdGhpcyBzdGVwJ3MgZ2VuZXJhdGUoKSBkZXBlbmRzIG9uCiAqIChwcm92aWRlci9pdGVtL2Z1bGZpbGxtZW50L3F1b3RlL29yZGVyIGlkIGNhcnJ5LWZvcndhcmQpIGlzIHByZXNlbnQKICogYmVmb3JlIHRoaXMgc3RlcCBydW5zLgogKgogKiBAcGFyYW0ge09iamVjdH0gc2Vzc2lvbkRhdGEgLSBEYXRhIGNvbGxlY3RlZCBmcm9tIHByZXZpb3VzIHRyYW5zYWN0aW9uIHN0ZXBzLgogKiBAcmV0dXJucyB7T2JqZWN0fSB7IHZhbGlkOiBib29sZWFuLCBjb2RlOiBudW1iZXIsIGRlc2NyaXB0aW9uOiBzdHJpbmcgfQogKi8KZnVuY3Rpb24gbWVldHNSZXF1aXJlbWVudHMoc2Vzc2lvbkRhdGEpIHsKICBpZiAoIXNlc3Npb25EYXRhLnNlbGVjdGVkX3Byb3ZpZGVyPy5sZW5ndGgpIHsKICAgIHJldHVybiB7IHZhbGlkOiBmYWxzZSwgY29kZTogNDAwLCBkZXNjcmlwdGlvbjogIk1pc3Npbmcgc2VsZWN0ZWRfcHJvdmlkZXIgaW4gc2Vzc2lvbiBkYXRhIiB9OwogIH0KICBpZiAoIXNlc3Npb25EYXRhLnNlbGVjdGVkX2l0ZW1zPy5sZW5ndGgpIHsKICAgIHJldHVybiB7IHZhbGlkOiBmYWxzZSwgY29kZTogNDAwLCBkZXNjcmlwdGlvbjogIk1pc3Npbmcgc2VsZWN0ZWRfaXRlbXMgaW4gc2Vzc2lvbiBkYXRhIiB9OwogIH0KICBpZiAoIXNlc3Npb25EYXRhLnNlbGVjdGVkX2Z1bGZpbGxtZW50cz8ubGVuZ3RoKSB7CiAgICByZXR1cm4geyB2YWxpZDogZmFsc2UsIGNvZGU6IDQwMCwgZGVzY3JpcHRpb246ICJNaXNzaW5nIHNlbGVjdGVkX2Z1bGZpbGxtZW50cyBpbiBzZXNzaW9uIGRhdGEiIH07CiAgfQogIGlmICghc2Vzc2lvbkRhdGEucXVvdGVfaWQ/Lmxlbmd0aCkgewogICAgcmV0dXJuIHsgdmFsaWQ6IGZhbHNlLCBjb2RlOiA0MDAsIGRlc2NyaXB0aW9uOiAiTWlzc2luZyBxdW90ZV9pZCBpbiBzZXNzaW9uIGRhdGEiIH07CiAgfQogIHJldHVybiB7IHZhbGlkOiB0cnVlLCBjb2RlOiAyMDAsIGRlc2NyaXB0aW9uOiAiUmVxdWlyZW1lbnRzIG1ldCIgfTsKfQo=
       defaultPayload:
@@ -1914,7 +1810,7 @@ steps:
           action: on_confirm
         message:
           order:
-            id: mfpp_213adf123af
+            id: mfs_213adf123af
             status: ACCEPTED
             provider:
               id: sellerapp_id
@@ -1935,9 +1831,7 @@ steps:
                       value: "3000"
                       unit: INR
                 fulfillment_ids:
-                  - ff_123
-                payment_ids:
-                  - pmt_123
+                  - ff_789
                 tags:
                   - display: true
                     descriptor:
@@ -1982,26 +1876,66 @@ steps:
                           name: IDCW Option
                           code: IDCW_OPTION
                         value: PAYOUT
+              - id: "15031"
+                parent_item_id: "9773"
+                descriptor:
+                  name: XYZ Liquid Fund - Regular - Growth
+                  code: SCHEME_PLAN
+                fulfillment_ids:
+                  - ff_124
+                tags:
                   - display: true
                     descriptor:
-                      name: Checklists
-                      code: CHECKLISTS
+                      name: Plan Information
+                      code: PLAN_INFORMATION
                     list:
                       - descriptor:
-                          name: Application Form
-                          code: APPLICATION_FORM
-                        value: 6547-7456-7235-4386
+                          name: Consumer Terms & Conditions
+                          code: CONSUMER_TNC
+                        value: https://sellerapp.com/legal/ondc:fis14/consumer_tnc.html
+                  - display: true
+                    descriptor:
+                      name: Plan Identifiers
+                      code: PLAN_IDENTIFIERS
+                    list:
+                      - descriptor:
+                          name: ISIN
+                          code: ISIN
+                        value: IN912757345
+                      - descriptor:
+                          name: RTA Identifier
+                          code: RTA_IDENTIFIER
+                        value: 14BZ
+                      - descriptor:
+                          name: AMFI Identifier
+                          code: AMFI_IDENTIFIER
+                        value: "975342"
+                  - display: true
+                    descriptor:
+                      name: Plan Options
+                      code: PLAN_OPTIONS
+                    list:
+                      - descriptor:
+                          name: Plan
+                          code: PLAN
+                        value: REGULAR
+                      - descriptor:
+                          name: Option
+                          code: OPTION
+                        value: GROWTH
             fulfillments:
-              - id: ff_123
-                type: SIP
+              - id: ff_789
+                type: SWITCH_OUT
                 state:
                   descriptor:
-                    name: Pending
-                    code: PENDING
+                    name: Initiated
+                    code: INITIATED
                 customer:
                   person:
                     id: pan:arrpp7771n
                     creds:
+                      - id: 78953432/32
+                        type: FOLIO
                       - id: 115.245.207.90
                         type: IP_ADDRESS
                   contact:
@@ -2015,10 +1949,6 @@ steps:
                         type: ARN
                       - id: ARN-123456
                         type: SUB_BROKER_ARN
-                stops:
-                  - time:
-                      schedule:
-                        frequency: R6/2024-05-15/P1M
                 tags:
                   - display: true
                     descriptor:
@@ -2026,91 +1956,91 @@ steps:
                       code: THRESHOLDS
                     list:
                       - descriptor:
-                          name: Frequency
-                          code: FREQUENCY
-                        value: P1M
-                      - descriptor:
-                          name: Frequency Dates
-                          code: FREQUENCY_DATES
-                        value: 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28
-                      - descriptor:
                           name: Amount Minimum
                           code: AMOUNT_MIN
-                        value: "5000"
+                        value: "1000"
                       - descriptor:
                           name: Amount Maximum
                           code: AMOUNT_MAX
-                        value: "50000"
+                        value: "10000"
                       - descriptor:
                           name: Amount Multiples
                           code: AMOUNT_MULTIPLES
                         value: "1"
                       - descriptor:
-                          name: Installments Count Minimum
-                          code: INSTALMENTS_COUNT_MIN
-                        value: "6"
+                          name: Units Minimum
+                          code: UNITS_MIN
+                        value: "1"
                       - descriptor:
-                          name: Installments Count Maximum
-                          code: INSTALMENTS_COUNT_MAX
-                        value: "12"
+                          name: Units Maximum
+                          code: UNITS_MAX
+                        value: "500"
                       - descriptor:
-                          name: Cumulative Amount Minimum
-                          code: CUMULATIVE_AMOUNT_MIN
-                        value: "30000"
-            xinput:
-              form:
-                id: form_1
-              form_response:
-                status: SUCCESS
-                submission_id: 6547-7456-7235-4386
-            payments:
-              - id: pmt_123
-                collected_by: BPP
-                status: NOT-PAID
-                url: https://api.sellerapp.com/payment?k=abdafaf
-                params:
-                  amount: "0"
-                  currency: INR
-                  source_bank_code: bnk10000047
-                  source_bank_account_number: "004701563111"
-                  source_bank_account_name: harish gupta
-                type: PRE_FULFILLMENT
+                          name: Units Multiples
+                          code: UNITS_MULTIPLES
+                        value: "1"
+                  - display: true
+                    descriptor:
+                      name: External Refs
+                      code: EXTERNAL_REFS
+                    list:
+                      - descriptor:
+                          name: RTA Source Ref
+                          code: RTA_SOURCE_REF
+                        value: "21432432"
+              - id: ff_124
+                type: SWITCH_IN
+                state:
+                  descriptor:
+                    name: Initiated
+                    code: INITIATED
+                customer:
+                  person:
+                    id: pan:arrpp7771n
+                    creds:
+                      - id: 78953432/32
+                        type: FOLIO
+                      - id: 115.245.207.90
+                        type: IP_ADDRESS
+                  contact:
+                    phone: "9916599123"
+                agent:
+                  person:
+                    id: euin:E52432
+                  organization:
+                    creds:
+                      - id: ARN-124567
+                        type: ARN
+                      - id: ARN-123456
+                        type: SUB_BROKER_ARN
                 tags:
-                  - descriptor:
-                      name: Source bank account
-                      code: SOURCE_BANK_ACCOUNT
+                  - display: true
+                    descriptor:
+                      name: Thresholds
+                      code: THRESHOLDS
                     list:
                       - descriptor:
-                          name: Account Type
-                          code: ACCOUNT_TYPE
-                        value: SAVINGS
-                  - descriptor:
-                      name: Payment Method
-                      code: PAYMENT_METHOD
+                          name: Amount Minimum
+                          code: AMOUNT_MIN
+                        value: "1000"
+                      - descriptor:
+                          name: Amount Maximum
+                          code: AMOUNT_MAX
+                        value: "10000"
+                      - descriptor:
+                          name: Amount Multiples
+                          code: AMOUNT_MULTIPLES
+                        value: "1"
+                  - display: true
+                    descriptor:
+                      name: External Refs
+                      code: EXTERNAL_REFS
                     list:
                       - descriptor:
-                          code: MODE
-                        value: NACH
-                      - descriptor:
-                          code: AUTH
-                        value: NETBANKING
-                      - descriptor:
-                          code: MANDATE_LIMIT
-                        value: "50000"
+                          name: RTA Source Ref
+                          code: RTA_SOURCE_REF
+                        value: "21432432"
             tags:
-              - display: false
-                descriptor:
-                  name: BAP Terms of Engagement
-                  code: BAP_TERMS
-                list:
-                  - descriptor:
-                      name: Static Terms (Transaction Level)
-                      code: STATIC_TERMS
-                    value: https://buyerapp.com/legal/ondc:fis14/static_terms?v=0.1
-                  - descriptor:
-                      name: Offline Contract
-                      code: OFFLINE_CONTRACT
-                    value: "true"
               - display: false
                 descriptor:
                   name: BPP Terms of Engagement
@@ -2124,11 +2054,6 @@ steps:
                       name: Offline Contract
                       code: OFFLINE_CONTRACT
                     value: "true"
-            cancellation_terms:
-              - reason_required: true
-                external_ref:
-                  url: https://api.sellerapp.com/cterms?id=214werw3w4
-                  mimetype: text/html
             quote:
               id: q1
               price:
@@ -2138,13 +2063,35 @@ steps:
                 - item:
                     id: "12391"
                     fulfillment_ids:
-                      - ff_123
-                  title: SIP
+                      - ff_789
+                  title: SWITCH_OUT
                   price:
                     currency: INR
-                    value: "0"
-            created_at: 2023-05-25T05:23:03.443Z
-            updated_at: 2023-05-25T05:23:03.443Z
+                    value: "-3000"
+                - item:
+                    id: "12391"
+                    fulfillment_ids:
+                      - ff_789
+                  title: SECURITIES_TRANSACTION_TAX
+                  price:
+                    currency: INR
+                    value: "0.75"
+                - item:
+                    id: "15031"
+                    fulfillment_ids:
+                      - ff_124
+                  title: SWITCH_IN
+                  price:
+                    currency: INR
+                    value: "2999.1"
+                - item:
+                    id: "15031"
+                    fulfillment_ids:
+                      - ff_124
+                  title: STAMP_DUTY
+                  price:
+                    currency: INR
+                    value: "0.15"
       saveData:
         order: $.message.order
         item: $.message.order.items[0]
@@ -2185,7 +2132,7 @@ steps:
                 code: "*"
           message:
             order:
-              id: mfpp_213adf123af
+              id: mfs_213adf123af
               status: ACCEPTED
               provider:
                 id: sellerapp_id
@@ -2206,9 +2153,7 @@ steps:
                         value: "3000"
                         unit: INR
                   fulfillment_ids:
-                    - ff_123
-                  payment_ids:
-                    - pmt_123
+                    - ff_789
                   tags:
                     - display: true
                       descriptor:
@@ -2253,26 +2198,66 @@ steps:
                             name: IDCW Option
                             code: IDCW_OPTION
                           value: PAYOUT
+                - id: "15031"
+                  parent_item_id: "9773"
+                  descriptor:
+                    name: XYZ Liquid Fund - Regular - Growth
+                    code: SCHEME_PLAN
+                  fulfillment_ids:
+                    - ff_124
+                  tags:
                     - display: true
                       descriptor:
-                        name: Checklists
-                        code: CHECKLISTS
+                        name: Plan Information
+                        code: PLAN_INFORMATION
                       list:
                         - descriptor:
-                            name: Application Form
-                            code: APPLICATION_FORM
-                          value: 2624e8b3-9ff8-4e3d-ad41-43c7a3fd2dd9
+                            name: Consumer Terms & Conditions
+                            code: CONSUMER_TNC
+                          value: https://sellerapp.com/legal/ondc:fis14/consumer_tnc.html
+                    - display: true
+                      descriptor:
+                        name: Plan Identifiers
+                        code: PLAN_IDENTIFIERS
+                      list:
+                        - descriptor:
+                            name: ISIN
+                            code: ISIN
+                          value: IN912757345
+                        - descriptor:
+                            name: RTA Identifier
+                            code: RTA_IDENTIFIER
+                          value: 14BZ
+                        - descriptor:
+                            name: AMFI Identifier
+                            code: AMFI_IDENTIFIER
+                          value: "975342"
+                    - display: true
+                      descriptor:
+                        name: Plan Options
+                        code: PLAN_OPTIONS
+                      list:
+                        - descriptor:
+                            name: Plan
+                            code: PLAN
+                          value: REGULAR
+                        - descriptor:
+                            name: Option
+                            code: OPTION
+                          value: GROWTH
               fulfillments:
-                - id: ff_123
-                  type: SIP
+                - id: ff_789
+                  type: SWITCH_OUT
                   state:
                     descriptor:
-                      name: Pending
-                      code: PENDING
+                      name: Initiated
+                      code: INITIATED
                   customer:
                     person:
                       id: pan:arrpp7771n
                       creds:
+                        - id: 78953432/32
+                          type: FOLIO
                         - id: 115.245.207.90
                           type: IP_ADDRESS
                     contact:
@@ -2286,10 +2271,6 @@ steps:
                           type: ARN
                         - id: ARN-123456
                           type: SUB_BROKER_ARN
-                  stops:
-                    - time:
-                        schedule:
-                          frequency: R6/2024-05-15/P1M
                   tags:
                     - display: true
                       descriptor:
@@ -2297,91 +2278,91 @@ steps:
                         code: THRESHOLDS
                       list:
                         - descriptor:
-                            name: Frequency
-                            code: FREQUENCY
-                          value: P1M
-                        - descriptor:
-                            name: Frequency Dates
-                            code: FREQUENCY_DATES
-                          value: 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28
-                        - descriptor:
                             name: Amount Minimum
                             code: AMOUNT_MIN
-                          value: "5000"
+                          value: "1000"
                         - descriptor:
                             name: Amount Maximum
                             code: AMOUNT_MAX
-                          value: "50000"
+                          value: "10000"
                         - descriptor:
                             name: Amount Multiples
                             code: AMOUNT_MULTIPLES
                           value: "1"
                         - descriptor:
-                            name: Installments Count Minimum
-                            code: INSTALMENTS_COUNT_MIN
-                          value: "6"
+                            name: Units Minimum
+                            code: UNITS_MIN
+                          value: "1"
                         - descriptor:
-                            name: Installments Count Maximum
-                            code: INSTALMENTS_COUNT_MAX
-                          value: "12"
+                            name: Units Maximum
+                            code: UNITS_MAX
+                          value: "500"
                         - descriptor:
-                            name: Cumulative Amount Minimum
-                            code: CUMULATIVE_AMOUNT_MIN
-                          value: "30000"
-              xinput:
-                form:
-                  id: investor_details_form
-                form_response:
-                  status: SUCCESS
-                  submission_id: 2624e8b3-9ff8-4e3d-ad41-43c7a3fd2dd9
-              payments:
-                - id: pmt_123
-                  collected_by: BPP
-                  status: NOT-PAID
-                  url: undefined/forms/ONDC:FIS14/payment_url_form/?transaction_id=c811550d-effb-435b-a62b-6eb30e355fb7&session_id=undefined&bap_uri=https%3A%2F%2Fbap.example.com
-                  params:
-                    amount: "0"
-                    currency: INR
-                    source_bank_code: bnk10000047
-                    source_bank_account_number: "004701563111"
-                    source_bank_account_name: harish gupta
-                  type: PRE_FULFILLMENT
+                            name: Units Multiples
+                            code: UNITS_MULTIPLES
+                          value: "1"
+                    - display: true
+                      descriptor:
+                        name: External Refs
+                        code: EXTERNAL_REFS
+                      list:
+                        - descriptor:
+                            name: RTA Source Ref
+                            code: RTA_SOURCE_REF
+                          value: "21432432"
+                - id: ff_124
+                  type: SWITCH_IN
+                  state:
+                    descriptor:
+                      name: Initiated
+                      code: INITIATED
+                  customer:
+                    person:
+                      id: pan:arrpp7771n
+                      creds:
+                        - id: 78953432/32
+                          type: FOLIO
+                        - id: 115.245.207.90
+                          type: IP_ADDRESS
+                    contact:
+                      phone: "9916599123"
+                  agent:
+                    person:
+                      id: euin:E52432
+                    organization:
+                      creds:
+                        - id: ARN-124567
+                          type: ARN
+                        - id: ARN-123456
+                          type: SUB_BROKER_ARN
                   tags:
-                    - descriptor:
-                        name: Source bank account
-                        code: SOURCE_BANK_ACCOUNT
+                    - display: true
+                      descriptor:
+                        name: Thresholds
+                        code: THRESHOLDS
                       list:
                         - descriptor:
-                            name: Account Type
-                            code: ACCOUNT_TYPE
-                          value: SAVINGS
-                    - descriptor:
-                        name: Payment Method
-                        code: PAYMENT_METHOD
+                            name: Amount Minimum
+                            code: AMOUNT_MIN
+                          value: "1000"
+                        - descriptor:
+                            name: Amount Maximum
+                            code: AMOUNT_MAX
+                          value: "10000"
+                        - descriptor:
+                            name: Amount Multiples
+                            code: AMOUNT_MULTIPLES
+                          value: "1"
+                    - display: true
+                      descriptor:
+                        name: External Refs
+                        code: EXTERNAL_REFS
                       list:
                         - descriptor:
-                            code: MODE
-                          value: NACH
-                        - descriptor:
-                            code: AUTH
-                          value: NETBANKING
-                        - descriptor:
-                            code: MANDATE_LIMIT
-                          value: "50000"
+                            name: RTA Source Ref
+                            code: RTA_SOURCE_REF
+                          value: "21432432"
               tags:
-                - display: false
-                  descriptor:
-                    name: BAP Terms of Engagement
-                    code: BAP_TERMS
-                  list:
-                    - descriptor:
-                        name: Static Terms (Transaction Level)
-                        code: STATIC_TERMS
-                      value: https://buyerapp.com/legal/ondc:fis14/static_terms?v=0.1
-                    - descriptor:
-                        name: Offline Contract
-                        code: OFFLINE_CONTRACT
-                      value: "true"
                 - display: false
                   descriptor:
                     name: BPP Terms of Engagement
@@ -2395,11 +2376,6 @@ steps:
                         name: Offline Contract
                         code: OFFLINE_CONTRACT
                       value: "true"
-              cancellation_terms:
-                - reason_required: true
-                  external_ref:
-                    url: https://api.sellerapp.com/cterms?id=214werw3w4
-                    mimetype: text/html
               quote:
                 id: q1
                 price:
@@ -2409,13 +2385,35 @@ steps:
                   - item:
                       id: "12391"
                       fulfillment_ids:
-                        - ff_123
-                    title: SIP
+                        - ff_789
+                    title: SWITCH_OUT
                     price:
                       currency: INR
-                      value: "0"
-              created_at: 2026-07-13T06:55:14.327Z
-              updated_at: 2026-07-13T06:55:14.327Z
+                      value: "-3000"
+                  - item:
+                      id: "12391"
+                      fulfillment_ids:
+                        - ff_789
+                    title: SECURITIES_TRANSACTION_TAX
+                    price:
+                      currency: INR
+                      value: "0.75"
+                  - item:
+                      id: "15031"
+                      fulfillment_ids:
+                        - ff_124
+                    title: SWITCH_IN
+                    price:
+                      currency: INR
+                      value: "2999.1"
+                  - item:
+                      id: "15031"
+                      fulfillment_ids:
+                        - ff_124
+                    title: STAMP_DUTY
+                    price:
+                      currency: INR
+                      value: "0.15"
         type: request
         description: please add relevant description
   - api: on_update
@@ -2425,7 +2423,7 @@ steps:
     unsolicited: true
     description: please add relevant description
     mock:
-      generate: YXN5bmMgZnVuY3Rpb24gZ2VuZXJhdGUoCiAgZXhpc3RpbmdQYXlsb2FkLAogIHNlc3Npb25EYXRhCikgewogIGlmIChzZXNzaW9uRGF0YS5vcmRlcl9pZCAmJiBleGlzdGluZ1BheWxvYWQubWVzc2FnZT8ub3JkZXIpIHsKICAgIGV4aXN0aW5nUGF5bG9hZC5tZXNzYWdlLm9yZGVyLmlkID0gc2Vzc2lvbkRhdGEub3JkZXJfaWRbMF0KICB9CgogIGNvbnN0IHNlbGVjdGVkUHJvdmlkZXIgPSBzZXNzaW9uRGF0YS5zZWxlY3RlZF9wcm92aWRlcj8uWzBdIHx8IHNlc3Npb25EYXRhLnByb3ZpZGVyX2lkPy5bMF0KICBpZiAoc2VsZWN0ZWRQcm92aWRlciAmJiBleGlzdGluZ1BheWxvYWQubWVzc2FnZT8ub3JkZXI/LnByb3ZpZGVyKSB7CiAgICBpZiAodHlwZW9mIHNlbGVjdGVkUHJvdmlkZXIgPT09ICJzdHJpbmciKSB7CiAgICAgIGV4aXN0aW5nUGF5bG9hZC5tZXNzYWdlLm9yZGVyLnByb3ZpZGVyLmlkID0gc2VsZWN0ZWRQcm92aWRlcgogICAgfSBlbHNlIGlmIChzZWxlY3RlZFByb3ZpZGVyLmlkKSB7CiAgICAgIGV4aXN0aW5nUGF5bG9hZC5tZXNzYWdlLm9yZGVyLnByb3ZpZGVyLmlkID0gc2VsZWN0ZWRQcm92aWRlci5pZAogICAgfQogIH0KCiAgY29uc3Qgc2lwRnVsZmlsbG1lbnQgPSBzZXNzaW9uRGF0YS5zaXBfZnVsZmlsbG1lbnQ/LlswXSB8fCBzZXNzaW9uRGF0YS5zZWxlY3RlZF9mdWxmaWxsbWVudHM/LlswXQogIGlmIChzaXBGdWxmaWxsbWVudCAmJiBleGlzdGluZ1BheWxvYWQubWVzc2FnZT8ub3JkZXI/LmZ1bGZpbGxtZW50cz8uWzBdKSB7CiAgICBleGlzdGluZ1BheWxvYWQubWVzc2FnZS5vcmRlci5mdWxmaWxsbWVudHNbMF0gPSB7CiAgICAgIC4uLmV4aXN0aW5nUGF5bG9hZC5tZXNzYWdlLm9yZGVyLmZ1bGZpbGxtZW50c1swXSwKICAgICAgLi4uc2lwRnVsZmlsbG1lbnQKICAgIH0KICB9CiAgY29uc3QgYWN0dWFsRnVsZmlsbG1lbnRJZCA9IGV4aXN0aW5nUGF5bG9hZC5tZXNzYWdlPy5vcmRlcj8uZnVsZmlsbG1lbnRzPy5bMF0/LmlkCiAgaWYgKGFjdHVhbEZ1bGZpbGxtZW50SWQgJiYgZXhpc3RpbmdQYXlsb2FkLm1lc3NhZ2U/Lm9yZGVyPy5pdGVtcz8uWzBdKSB7CiAgICBleGlzdGluZ1BheWxvYWQubWVzc2FnZS5vcmRlci5pdGVtc1swXS5mdWxmaWxsbWVudF9pZHMgPSBbYWN0dWFsRnVsZmlsbG1lbnRJZF0KICB9CiAgaWYgKGFjdHVhbEZ1bGZpbGxtZW50SWQgJiYgZXhpc3RpbmdQYXlsb2FkLm1lc3NhZ2U/Lm9yZGVyPy5xdW90ZT8uYnJlYWt1cCkgewogICAgZXhpc3RpbmdQYXlsb2FkLm1lc3NhZ2Uub3JkZXIucXVvdGUuYnJlYWt1cC5mb3JFYWNoKChiKSA9PiB7CiAgICAgIGlmIChiLml0ZW0pIGIuaXRlbS5mdWxmaWxsbWVudF9pZHMgPSBbYWN0dWFsRnVsZmlsbG1lbnRJZF0KICAgIH0pCiAgfQoKICBpZiAoCiAgICBzZXNzaW9uRGF0YS5mb2xpb19udW1iZXI/LlswXSAmJgogICAgZXhpc3RpbmdQYXlsb2FkLm1lc3NhZ2U/Lm9yZGVyPy5pdGVtcz8uWzBdPy50YWdzCiAgKSB7CiAgICBjb25zdCBmb2xpb1RhZyA9IGV4aXN0aW5nUGF5bG9hZC5tZXNzYWdlLm9yZGVyLml0ZW1zWzBdLnRhZ3MuZmluZCgKICAgICAgdGFnID0+IHRhZy5kZXNjcmlwdG9yPy5jb2RlID09PSAiRk9MSU9fSU5GTyIKICAgICkKICAgIGlmIChmb2xpb1RhZyAmJiBmb2xpb1RhZy5saXN0KSB7CiAgICAgIGNvbnN0IGZvbGlvSXRlbSA9IGZvbGlvVGFnLmxpc3QuZmluZCgKICAgICAgICBpdGVtID0+IGl0ZW0uZGVzY3JpcHRvcj8uY29kZSA9PT0gIkZPTElPX05VTUJFUiIKICAgICAgKQogICAgICBpZiAoZm9saW9JdGVtKSB7CiAgICAgICAgZm9saW9JdGVtLnZhbHVlID0gc2Vzc2lvbkRhdGEuZm9saW9fbnVtYmVyWzBdCiAgICAgIH0KICAgIH0KICB9CgogIGNvbnN0IHF1b3RlID0gc2Vzc2lvbkRhdGEucXVvdGU/LlswXQogIGlmIChxdW90ZSAmJiBleGlzdGluZ1BheWxvYWQubWVzc2FnZT8ub3JkZXI/LnF1b3RlKSB7CiAgICBleGlzdGluZ1BheWxvYWQubWVzc2FnZS5vcmRlci5xdW90ZSA9IHsKICAgICAgLi4uZXhpc3RpbmdQYXlsb2FkLm1lc3NhZ2Uub3JkZXIucXVvdGUsCiAgICAgIC4uLnF1b3RlLAogICAgfQogIH0KICBjb25zdCByYXdQYXltZW50cyA9IHNlc3Npb25EYXRhLnBheW1lbnRzPy5bMF0KICBjb25zdCBwYXltZW50cyA9IEFycmF5LmlzQXJyYXkocmF3UGF5bWVudHMpID8gcmF3UGF5bWVudHMgOiBzZXNzaW9uRGF0YS5wYXltZW50cwogIGlmIChBcnJheS5pc0FycmF5KHBheW1lbnRzKSAmJiBwYXltZW50cy5sZW5ndGggJiYgZXhpc3RpbmdQYXlsb2FkLm1lc3NhZ2U/Lm9yZGVyPy5wYXltZW50cykgewogICAgZXhpc3RpbmdQYXlsb2FkLm1lc3NhZ2Uub3JkZXIucGF5bWVudHMgPSBwYXltZW50cwogIH0KICBjb25zdCBpdGVtID0gc2Vzc2lvbkRhdGEuaXRlbT8uWzBdCiAgaWYgKGl0ZW0gJiYgZXhpc3RpbmdQYXlsb2FkLm1lc3NhZ2U/Lm9yZGVyPy5pdGVtcz8uWzBdKSB7CiAgICBleGlzdGluZ1BheWxvYWQubWVzc2FnZS5vcmRlci5pdGVtc1swXSA9IHsKICAgICAgLi4uZXhpc3RpbmdQYXlsb2FkLm1lc3NhZ2Uub3JkZXIuaXRlbXNbMF0sCiAgICAgIC4uLml0ZW0sCiAgICB9CiAgfQoKICBpZiAoZXhpc3RpbmdQYXlsb2FkLm1lc3NhZ2U/Lm9yZGVyKSB7CiAgICBjb25zdCBub3cgPSBuZXcgRGF0ZSgpLnRvSVNPU3RyaW5nKCkKICAgIGV4aXN0aW5nUGF5bG9hZC5tZXNzYWdlLm9yZGVyLmNyZWF0ZWRfYXQgPSBzZXNzaW9uRGF0YS5vcmRlcj8uWzBdPy5jcmVhdGVkX2F0CiAgICBleGlzdGluZ1BheWxvYWQubWVzc2FnZS5vcmRlci51cGRhdGVkX2F0ID0gbm93CiAgfQoKICBpZiAoZXhpc3RpbmdQYXlsb2FkLm1lc3NhZ2U/Lm9yZGVyPy54aW5wdXQ/LmZvcm0pIHsKICAgIGV4aXN0aW5nUGF5bG9hZC5tZXNzYWdlLm9yZGVyLnhpbnB1dC5mb3JtLmlkID0gImludmVzdG9yX2RldGFpbHNfZm9ybSIKICAgIGV4aXN0aW5nUGF5bG9hZC5tZXNzYWdlLm9yZGVyLnhpbnB1dC5mb3JtX3Jlc3BvbnNlLnN1Ym1pc3Npb25faWQgPQogICAgICBzZXNzaW9uRGF0YT8uaW52ZXN0b3JfZGV0YWlsc19mb3JtCiAgfQoKICBjb25zdCB1cGRhdGVzID0gewogICAgQVBQTElDQVRJT05fRk9STTogc2Vzc2lvbkRhdGE/LmludmVzdG9yX2RldGFpbHNfZm9ybSB8fCAiIgogIH0KCiAgY29uc3QgdXBkYXRlZE9yZGVyID0gdXBkYXRlQ2hlY2tsaXN0KGV4aXN0aW5nUGF5bG9hZC5tZXNzYWdlLm9yZGVyLCB1cGRhdGVzKQogIGV4aXN0aW5nUGF5bG9hZC5tZXNzYWdlLm9yZGVyID0gdXBkYXRlZE9yZGVyCgogIGlmIChleGlzdGluZ1BheWxvYWQ/Lm1lc3NhZ2U/Lm9yZGVyPy5wYXltZW50cz8uWzBdKSB7CiAgICBleGlzdGluZ1BheWxvYWQubWVzc2FnZS5vcmRlci5wYXltZW50c1swXS5zdGF0dXMgPSBzZXNzaW9uRGF0YT8uZm9ybV9kYXRhCiAgICAgID8ucGF5bWVudF91cmxfZm9ybT8uaWRUeXBlCiAgICAgID8gc2Vzc2lvbkRhdGE/LmZvcm1fZGF0YT8ucGF5bWVudF91cmxfZm9ybT8uaWRUeXBlCiAgICAgIDogIlBBSUQiCiAgfQogIHJldHVybiBleGlzdGluZ1BheWxvYWQKfQo=
+      generate: YXN5bmMgZnVuY3Rpb24gZ2VuZXJhdGUoZXhpc3RpbmdQYXlsb2FkLCBzZXNzaW9uRGF0YSkgewogIGlmIChzZXNzaW9uRGF0YS5vcmRlcl9pZCAmJiBleGlzdGluZ1BheWxvYWQubWVzc2FnZT8ub3JkZXIpIHsKICAgIGV4aXN0aW5nUGF5bG9hZC5tZXNzYWdlLm9yZGVyLmlkID0gc2Vzc2lvbkRhdGEub3JkZXJfaWRbMF0KICB9CgogIGNvbnN0IHNlbGVjdGVkUHJvdmlkZXIgPSBzZXNzaW9uRGF0YS5zZWxlY3RlZF9wcm92aWRlcj8uWzBdIHx8IHNlc3Npb25EYXRhLnByb3ZpZGVyX2lkPy5bMF0KICBpZiAoc2VsZWN0ZWRQcm92aWRlciAmJiBleGlzdGluZ1BheWxvYWQubWVzc2FnZT8ub3JkZXI/LnByb3ZpZGVyKSB7CiAgICBpZiAodHlwZW9mIHNlbGVjdGVkUHJvdmlkZXIgPT09ICJzdHJpbmciKSB7CiAgICAgIGV4aXN0aW5nUGF5bG9hZC5tZXNzYWdlLm9yZGVyLnByb3ZpZGVyLmlkID0gc2VsZWN0ZWRQcm92aWRlcgogICAgfSBlbHNlIGlmIChzZWxlY3RlZFByb3ZpZGVyLmlkKSB7CiAgICAgIGV4aXN0aW5nUGF5bG9hZC5tZXNzYWdlLm9yZGVyLnByb3ZpZGVyLmlkID0gc2VsZWN0ZWRQcm92aWRlci5pZAogICAgfQogIH0KCiAgaWYgKGV4aXN0aW5nUGF5bG9hZC5tZXNzYWdlPy5vcmRlcikgewogICAgY29uc3Qgbm93ID0gbmV3IERhdGUoKS50b0lTT1N0cmluZygpCiAgICBleGlzdGluZ1BheWxvYWQubWVzc2FnZS5vcmRlci5jcmVhdGVkX2F0ID0gc2Vzc2lvbkRhdGEub3JkZXI/LlswXT8uY3JlYXRlZF9hdAogICAgZXhpc3RpbmdQYXlsb2FkLm1lc3NhZ2Uub3JkZXIudXBkYXRlZF9hdCA9IG5vdwogIH0KCiAgcmV0dXJuIGV4aXN0aW5nUGF5bG9hZAp9Cg==
       validate: LyoqCiAqIFZhbGlkYXRlcyB0aGF0IHByb3ZpZGVyL2l0ZW0vZnVsZmlsbG1lbnQvcXVvdGUvb3JkZXIgaWRzIGluIHRoZQogKiBvdXRnb2luZyBwYXlsb2FkIGFyZSBjb25zaXN0ZW50IHdpdGggd2hhdCBzZXNzaW9uIGRhdGEgaGFzIGFscmVhZHkKICogZXN0YWJsaXNoZWQgZWFybGllciBpbiB0aGlzIHRyYW5zYWN0aW9uLgogKgogKiBAcGFyYW0ge09iamVjdH0gdGFyZ2V0UGF5bG9hZCAtIFRoZSBvdXRnb2luZyByZXF1ZXN0L3Jlc3BvbnNlIHBheWxvYWQuCiAqIEBwYXJhbSB7T2JqZWN0fSBzZXNzaW9uRGF0YSAtIERhdGEgY29sbGVjdGVkIGZyb20gcHJldmlvdXMgdHJhbnNhY3Rpb24gc3RlcHMuCiAqIEByZXR1cm5zIHtPYmplY3R9IHsgdmFsaWQ6IGJvb2xlYW4sIGNvZGU6IG51bWJlciwgZGVzY3JpcHRpb246IHN0cmluZyB9CiAqLwpmdW5jdGlvbiB2YWxpZGF0ZSh0YXJnZXRQYXlsb2FkLCBzZXNzaW9uRGF0YSkgewogIGNvbnN0IG9yZGVyID0gdGFyZ2V0UGF5bG9hZD8ubWVzc2FnZT8ub3JkZXI7CiAgaWYgKCFvcmRlcikgewogICAgcmV0dXJuIHsgdmFsaWQ6IHRydWUsIGNvZGU6IDIwMCwgZGVzY3JpcHRpb246ICJWYWxpZCByZXF1ZXN0IiB9OwogIH0KICBjb25zdCBleHRyYWN0SWQgPSAodikgPT4gKHYgPT0gbnVsbCA/IHVuZGVmaW5lZCA6ICh0eXBlb2YgdiA9PT0gInN0cmluZyIgPyB2IDogdi5pZCkpOwoKICBjb25zdCBzZXNzaW9uUHJvdmlkZXJJZCA9IGV4dHJhY3RJZChzZXNzaW9uRGF0YS5zZWxlY3RlZF9wcm92aWRlcj8uWzBdKSB8fCBzZXNzaW9uRGF0YS5wcm92aWRlcl9pZD8uWzBdOwogIGNvbnN0IHBheWxvYWRQcm92aWRlcklkID0gb3JkZXIucHJvdmlkZXI/LmlkOwogIGlmIChzZXNzaW9uUHJvdmlkZXJJZCkgewogICAgaWYgKHBheWxvYWRQcm92aWRlcklkICE9PSBzZXNzaW9uUHJvdmlkZXJJZCkgewogICAgICByZXR1cm4geyB2YWxpZDogZmFsc2UsIGNvZGU6IDQwMCwgZGVzY3JpcHRpb246IGBwcm92aWRlci5pZCBtaXNtYXRjaDogcGF5bG9hZCBoYXMgIiR7cGF5bG9hZFByb3ZpZGVySWR9Iiwgc2Vzc2lvbiBoYXMgIiR7c2Vzc2lvblByb3ZpZGVySWR9ImAgfTsKICAgIH0KICB9CgogIGNvbnN0IHNlc3Npb25JdGVtSWQgPSBleHRyYWN0SWQoc2Vzc2lvbkRhdGEuc2VsZWN0ZWRfaXRlbV9pZD8uWzBdKSB8fCBleHRyYWN0SWQoc2Vzc2lvbkRhdGEuc2VsZWN0ZWRfaXRlbXM/LlswXSkgfHwgZXh0cmFjdElkKHNlc3Npb25EYXRhLml0ZW0/LlswXSk7CiAgY29uc3QgcGF5bG9hZEl0ZW1JZCA9IG9yZGVyLml0ZW1zPy5bMF0/LmlkOwogIGlmIChzZXNzaW9uSXRlbUlkKSB7CiAgICBpZiAocGF5bG9hZEl0ZW1JZCAhPT0gc2Vzc2lvbkl0ZW1JZCkgewogICAgICByZXR1cm4geyB2YWxpZDogZmFsc2UsIGNvZGU6IDQwMCwgZGVzY3JpcHRpb246IGBpdGVtc1swXS5pZCBtaXNtYXRjaDogcGF5bG9hZCBoYXMgIiR7cGF5bG9hZEl0ZW1JZH0iLCBzZXNzaW9uIGhhcyAiJHtzZXNzaW9uSXRlbUlkfSJgIH07CiAgICB9CiAgfQoKICBjb25zdCBzZXNzaW9uRnVsZmlsbG1lbnRJZCA9IGV4dHJhY3RJZChzZXNzaW9uRGF0YS5zaXBfZnVsZmlsbG1lbnQ/LlswXSkgfHwgZXh0cmFjdElkKHNlc3Npb25EYXRhLnJlZGVtcHRpb25fZnVsZmlsbG1lbnQ/LlswXSkgfHwgZXh0cmFjdElkKHNlc3Npb25EYXRhLnNlbGVjdGVkX2Z1bGZpbGxtZW50cz8uWzBdKSB8fCBleHRyYWN0SWQoc2Vzc2lvbkRhdGEuZnVsZmlsbG1lbnQ/LlswXSk7CiAgY29uc3QgcGF5bG9hZEZ1bGZpbGxtZW50SWQgPSBvcmRlci5mdWxmaWxsbWVudHM/LlswXT8uaWQ7CiAgaWYgKHNlc3Npb25GdWxmaWxsbWVudElkICYmIG9yZGVyLmZ1bGZpbGxtZW50cz8ubGVuZ3RoID09PSAxKSB7CiAgICBpZiAocGF5bG9hZEZ1bGZpbGxtZW50SWQgIT09IHNlc3Npb25GdWxmaWxsbWVudElkKSB7CiAgICAgIHJldHVybiB7IHZhbGlkOiBmYWxzZSwgY29kZTogNDAwLCBkZXNjcmlwdGlvbjogYGZ1bGZpbGxtZW50c1swXS5pZCBtaXNtYXRjaDogcGF5bG9hZCBoYXMgIiR7cGF5bG9hZEZ1bGZpbGxtZW50SWR9Iiwgc2Vzc2lvbiBoYXMgIiR7c2Vzc2lvbkZ1bGZpbGxtZW50SWR9ImAgfTsKICAgIH0KICB9CgogIGNvbnN0IHBheWxvYWRGdWxmaWxsbWVudElkcyA9IChvcmRlci5mdWxmaWxsbWVudHMgfHwgW10pLm1hcCgoZikgPT4gZj8uaWQpLmZpbHRlcihCb29sZWFuKTsKICBpZiAocGF5bG9hZEZ1bGZpbGxtZW50SWRzLmxlbmd0aCkgewogICAgZm9yIChjb25zdCBpdCBvZiBvcmRlci5pdGVtcyB8fCBbXSkgewogICAgICBpZiAoaXQ/LmZ1bGZpbGxtZW50X2lkcyAmJiAhaXQuZnVsZmlsbG1lbnRfaWRzLnNvbWUoKGZpZCkgPT4gcGF5bG9hZEZ1bGZpbGxtZW50SWRzLmluY2x1ZGVzKGZpZCkpKSB7CiAgICAgICAgcmV0dXJuIHsgdmFsaWQ6IGZhbHNlLCBjb2RlOiA0MDAsIGRlc2NyaXB0aW9uOiBgaXRlbXNbJHtvcmRlci5pdGVtcy5pbmRleE9mKGl0KX1dLmZ1bGZpbGxtZW50X2lkcyAke0pTT04uc3RyaW5naWZ5KGl0LmZ1bGZpbGxtZW50X2lkcyl9IGRvZXMgbm90IG1hdGNoIGFueSBvZiB0aGlzIG9yZGVyJ3MgZnVsZmlsbG1lbnRzICR7SlNPTi5zdHJpbmdpZnkocGF5bG9hZEZ1bGZpbGxtZW50SWRzKX1gIH07CiAgICAgIH0KICAgIH0KICAgIGlmIChvcmRlci5xdW90ZT8uYnJlYWt1cCkgewogICAgICBmb3IgKGNvbnN0IGIgb2Ygb3JkZXIucXVvdGUuYnJlYWt1cCkgewogICAgICAgIGlmIChiLml0ZW0/LmZ1bGZpbGxtZW50X2lkcyAmJiAhYi5pdGVtLmZ1bGZpbGxtZW50X2lkcy5zb21lKChmaWQpID0+IHBheWxvYWRGdWxmaWxsbWVudElkcy5pbmNsdWRlcyhmaWQpKSkgewogICAgICAgICAgcmV0dXJuIHsgdmFsaWQ6IGZhbHNlLCBjb2RlOiA0MDAsIGRlc2NyaXB0aW9uOiBgcXVvdGUuYnJlYWt1cCBpdGVtLmZ1bGZpbGxtZW50X2lkcyAke0pTT04uc3RyaW5naWZ5KGIuaXRlbS5mdWxmaWxsbWVudF9pZHMpfSBkb2VzIG5vdCBtYXRjaCBhbnkgb2YgdGhpcyBvcmRlcidzIGZ1bGZpbGxtZW50cyAke0pTT04uc3RyaW5naWZ5KHBheWxvYWRGdWxmaWxsbWVudElkcyl9YCB9OwogICAgICAgIH0KICAgICAgfQogICAgfQogIH0KCiAgaWYgKG9yZGVyLnF1b3RlICYmIChvcmRlci5xdW90ZS5icmVha3VwPy5sZW5ndGggPz8gMSkgPT09IDEpIHsKICAgIGNvbnN0IHNlc3Npb25RdW90ZUlkID0gc2Vzc2lvbkRhdGEucXVvdGVfaWQ/LlswXSB8fCBleHRyYWN0SWQoc2Vzc2lvbkRhdGEucXVvdGU/LlswXSk7CiAgICBjb25zdCBwYXlsb2FkUXVvdGVJZCA9IG9yZGVyLnF1b3RlLmlkOwogICAgaWYgKHNlc3Npb25RdW90ZUlkKSB7CiAgICAgIGlmIChwYXlsb2FkUXVvdGVJZCAhPT0gc2Vzc2lvblF1b3RlSWQpIHsKICAgICAgICByZXR1cm4geyB2YWxpZDogZmFsc2UsIGNvZGU6IDQwMCwgZGVzY3JpcHRpb246IGBxdW90ZS5pZCBtaXNtYXRjaDogcGF5bG9hZCBoYXMgIiR7cGF5bG9hZFF1b3RlSWR9Iiwgc2Vzc2lvbiBoYXMgIiR7c2Vzc2lvblF1b3RlSWR9ImAgfTsKICAgICAgfQogICAgfQogIH0KCiAgY29uc3Qgc2Vzc2lvbk9yZGVySWQgPSBzZXNzaW9uRGF0YS5vcmRlcl9pZD8uWzBdOwogIGNvbnN0IHBheWxvYWRPcmRlcklkID0gb3JkZXIuaWQ7CiAgaWYgKHNlc3Npb25PcmRlcklkKSB7CiAgICBpZiAocGF5bG9hZE9yZGVySWQgIT09IHNlc3Npb25PcmRlcklkKSB7CiAgICAgIHJldHVybiB7IHZhbGlkOiBmYWxzZSwgY29kZTogNDAwLCBkZXNjcmlwdGlvbjogYG9yZGVyLmlkIG1pc21hdGNoOiBwYXlsb2FkIGhhcyAiJHtwYXlsb2FkT3JkZXJJZH0iLCBzZXNzaW9uIGhhcyAiJHtzZXNzaW9uT3JkZXJJZH0iYCB9OwogICAgfQogIH0KCiAgcmV0dXJuIHsgdmFsaWQ6IHRydWUsIGNvZGU6IDIwMCwgZGVzY3JpcHRpb246ICJWYWxpZCByZXF1ZXN0IiB9Owp9
       requirements: LyoqCiAqIENoZWNrcyB0aGF0IHRoZSBzZXNzaW9uIGRhdGEgdGhpcyBzdGVwJ3MgZ2VuZXJhdGUoKSBkZXBlbmRzIG9uCiAqIChwcm92aWRlci9pdGVtL2Z1bGZpbGxtZW50L3F1b3RlL29yZGVyIGlkIGNhcnJ5LWZvcndhcmQpIGlzIHByZXNlbnQKICogYmVmb3JlIHRoaXMgc3RlcCBydW5zLgogKgogKiBAcGFyYW0ge09iamVjdH0gc2Vzc2lvbkRhdGEgLSBEYXRhIGNvbGxlY3RlZCBmcm9tIHByZXZpb3VzIHRyYW5zYWN0aW9uIHN0ZXBzLgogKiBAcmV0dXJucyB7T2JqZWN0fSB7IHZhbGlkOiBib29sZWFuLCBjb2RlOiBudW1iZXIsIGRlc2NyaXB0aW9uOiBzdHJpbmcgfQogKi8KZnVuY3Rpb24gbWVldHNSZXF1aXJlbWVudHMoc2Vzc2lvbkRhdGEpIHsKICBpZiAoIXNlc3Npb25EYXRhLnNlbGVjdGVkX3Byb3ZpZGVyPy5sZW5ndGggJiYgIXNlc3Npb25EYXRhLnByb3ZpZGVyX2lkPy5sZW5ndGgpIHsKICAgIHJldHVybiB7IHZhbGlkOiBmYWxzZSwgY29kZTogNDAwLCBkZXNjcmlwdGlvbjogIk1pc3Npbmcgc2VsZWN0ZWRfcHJvdmlkZXIvcHJvdmlkZXJfaWQgaW4gc2Vzc2lvbiBkYXRhIiB9OwogIH0KICBpZiAoIXNlc3Npb25EYXRhLml0ZW0/Lmxlbmd0aCkgewogICAgcmV0dXJuIHsgdmFsaWQ6IGZhbHNlLCBjb2RlOiA0MDAsIGRlc2NyaXB0aW9uOiAiTWlzc2luZyBpdGVtIGluIHNlc3Npb24gZGF0YSIgfTsKICB9CiAgaWYgKCFzZXNzaW9uRGF0YS5zZWxlY3RlZF9mdWxmaWxsbWVudHM/Lmxlbmd0aCkgewogICAgcmV0dXJuIHsgdmFsaWQ6IGZhbHNlLCBjb2RlOiA0MDAsIGRlc2NyaXB0aW9uOiAiTWlzc2luZyBzZWxlY3RlZF9mdWxmaWxsbWVudHMgaW4gc2Vzc2lvbiBkYXRhIiB9OwogIH0KICBpZiAoIXNlc3Npb25EYXRhLnF1b3RlPy5sZW5ndGgpIHsKICAgIHJldHVybiB7IHZhbGlkOiBmYWxzZSwgY29kZTogNDAwLCBkZXNjcmlwdGlvbjogIk1pc3NpbmcgcXVvdGUgaW4gc2Vzc2lvbiBkYXRhIiB9OwogIH0KICBpZiAoIXNlc3Npb25EYXRhLm9yZGVyX2lkPy5sZW5ndGgpIHsKICAgIHJldHVybiB7IHZhbGlkOiBmYWxzZSwgY29kZTogNDAwLCBkZXNjcmlwdGlvbjogIk1pc3Npbmcgb3JkZXJfaWQgaW4gc2Vzc2lvbiBkYXRhIiB9OwogIH0KICByZXR1cm4geyB2YWxpZDogdHJ1ZSwgY29kZTogMjAwLCBkZXNjcmlwdGlvbjogIlJlcXVpcmVtZW50cyBtZXQiIH07Cn0K
       defaultPayload:
@@ -2448,8 +2446,8 @@ steps:
           action: on_update
         message:
           order:
-            id: mfpp_213adf123af
-            status: ACCEPTED
+            id: mfs_213adf123af
+            status: COMPLETED
             provider:
               id: sellerapp_id
               descriptor:
@@ -2468,10 +2466,12 @@ steps:
                     measure:
                       value: "3000"
                       unit: INR
+                  allocated:
+                    measure:
+                      value: "150.0000"
+                      unit: MF_UNITS
                 fulfillment_ids:
                   - ff_789
-                payment_ids:
-                  - pmt_123
                 tags:
                   - display: true
                     descriptor:
@@ -2516,26 +2516,81 @@ steps:
                           name: IDCW Option
                           code: IDCW_OPTION
                         value: PAYOUT
+                price:
+                  currency: INR
+                  value: "20.0000"
+                  listed_value: "20.2500"
+                time:
+                  label: NAV Date
+                  timestamp: "2024-07-23T00:00:00+05:30"
+              - id: "15031"
+                parent_item_id: "9773"
+                descriptor:
+                  name: XYZ Liquid Fund - Regular - Growth
+                  code: SCHEME_PLAN
+                quantity:
+                  allocated:
+                    measure:
+                      value: "149.9925"
+                      unit: MF_UNITS
+                fulfillment_ids:
+                  - ff_124
+                tags:
                   - display: true
                     descriptor:
-                      name: Checklists
-                      code: CHECKLISTS
+                      name: Plan Information
+                      code: PLAN_INFORMATION
                     list:
                       - descriptor:
-                          name: Application Form
-                          code: APPLICATION_FORM
-                        value: 6547-7456-7235-4386
+                          name: Consumer Terms & Conditions
+                          code: CONSUMER_TNC
+                        value: https://sellerapp.com/legal/ondc:fis14/consumer_tnc.html
+                  - display: true
+                    descriptor:
+                      name: Plan Identifiers
+                      code: PLAN_IDENTIFIERS
+                    list:
+                      - descriptor:
+                          name: ISIN
+                          code: ISIN
+                        value: IN912757345
+                      - descriptor:
+                          name: RTA Identifier
+                          code: RTA_IDENTIFIER
+                        value: 14BZ
+                      - descriptor:
+                          name: AMFI Identifier
+                          code: AMFI_IDENTIFIER
+                        value: "975342"
+                  - display: true
+                    descriptor:
+                      name: Plan Options
+                      code: PLAN_OPTIONS
+                    list:
+                      - descriptor:
+                          name: Plan
+                          code: PLAN
+                        value: REGULAR
+                      - descriptor:
+                          name: Option
+                          code: OPTION
+                        value: GROWTH
+                price:
+                  currency: INR
+                  value: "20.0000"
+                  listed_value: "20.0000"
+                time:
+                  label: NAV Date
+                  timestamp: "2024-07-23T00:00:00+05:30"
             fulfillments:
-              - id: ff_123
-                type: SIP
-                state:
-                  descriptor:
-                    name: Ongoing
-                    code: ONGOING
+              - id: ff_789
+                type: SWITCH_OUT
                 customer:
                   person:
                     id: pan:arrpp7771n
                     creds:
+                      - id: 78953432/32
+                        type: FOLIO
                       - id: 115.245.207.90
                         type: IP_ADDRESS
                   contact:
@@ -2549,10 +2604,10 @@ steps:
                         type: ARN
                       - id: ARN-123456
                         type: SUB_BROKER_ARN
-                stops:
-                  - time:
-                      schedule:
-                        frequency: R6/2024-05-15/P1M
+                state:
+                  descriptor:
+                    name: Successful
+                    code: SUCCESSFUL
                 tags:
                   - display: true
                     descriptor:
@@ -2560,130 +2615,91 @@ steps:
                       code: THRESHOLDS
                     list:
                       - descriptor:
-                          name: Frequency
-                          code: FREQUENCY
-                        value: P1M
-                      - descriptor:
-                          name: Frequency Dates
-                          code: FREQUENCY_DATES
-                        value: 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28
-                      - descriptor:
                           name: Amount Minimum
                           code: AMOUNT_MIN
-                        value: "5000"
+                        value: "1000"
                       - descriptor:
                           name: Amount Maximum
                           code: AMOUNT_MAX
-                        value: "50000"
+                        value: "10000"
                       - descriptor:
                           name: Amount Multiples
                           code: AMOUNT_MULTIPLES
                         value: "1"
                       - descriptor:
-                          name: Installments Count Minimum
-                          code: INSTALMENTS_COUNT_MIN
-                        value: "6"
+                          name: Units Minimum
+                          code: UNITS_MIN
+                        value: "1"
                       - descriptor:
-                          name: Installments Count Maximum
-                          code: INSTALMENTS_COUNT_MAX
-                        value: "12"
+                          name: Units Maximum
+                          code: UNITS_MAX
+                        value: "500"
                       - descriptor:
-                          name: Cumulative Amount Minimum
-                          code: CUMULATIVE_AMOUNT_MIN
-                        value: "30000"
+                          name: Units Multiples
+                          code: UNITS_MULTIPLES
+                        value: "1"
                   - display: true
                     descriptor:
-                      name: Information
-                      code: INFORMATION
+                      name: External Refs
+                      code: EXTERNAL_REFS
                     list:
                       - descriptor:
-                          name: Next Instalment Date
-                          code: NEXT_INSTALMENT_DATE
-                        value: 15/05/2024
-                      - descriptor:
-                          name: Remaining Instalments
-                          code: REMAINING_INSTALMENTS
-                        value: "6"
-            xinput:
-              form:
-                id: form_1
-              form_response:
-                status: SUCCESS
-                submission_id: 6547-7456-7235-4386
-            payments:
-              - id: pmt_123
-                collected_by: BPP
-                status: PAID
-                params:
-                  amount: "0"
-                  currency: INR
-                  source_bank_code: bnk10000047
-                  source_bank_account_number: "004701563111"
-                  source_bank_account_name: harish gupta
-                  transaction_id: "243423324"
-                type: PRE_FULFILLMENT
+                          name: RTA Source Ref
+                          code: RTA_SOURCE_REF
+                        value: "21432432"
+              - id: ff_124
+                type: SWITCH_IN
+                customer:
+                  person:
+                    id: pan:arrpp7771n
+                    creds:
+                      - id: 78953432/32
+                        type: FOLIO
+                      - id: 115.245.207.90
+                        type: IP_ADDRESS
+                  contact:
+                    phone: "9916599123"
+                agent:
+                  person:
+                    id: euin:E52432
+                  organization:
+                    creds:
+                      - id: ARN-124567
+                        type: ARN
+                      - id: ARN-123456
+                        type: SUB_BROKER_ARN
+                state:
+                  descriptor:
+                    name: Successful
+                    code: SUCCESSFUL
                 tags:
-                  - descriptor:
-                      name: Source bank account
-                      code: SOURCE_BANK_ACCOUNT
+                  - display: true
+                    descriptor:
+                      name: Thresholds
+                      code: THRESHOLDS
                     list:
                       - descriptor:
-                          name: Account Type
-                          code: ACCOUNT_TYPE
-                        value: SAVINGS
-                  - descriptor:
-                      name: Payment Method
-                      code: PAYMENT_METHOD
+                          name: Amount Minimum
+                          code: AMOUNT_MIN
+                        value: "1000"
+                      - descriptor:
+                          name: Amount Maximum
+                          code: AMOUNT_MAX
+                        value: "10000"
+                      - descriptor:
+                          name: Amount Multiples
+                          code: AMOUNT_MULTIPLES
+                        value: "1"
+                  - display: true
+                    descriptor:
+                      name: External Refs
+                      code: EXTERNAL_REFS
                     list:
                       - descriptor:
-                          code: MODE
-                        value: NACH
-                      - descriptor:
-                          code: AUTH
-                        value: NETBANKING
-                      - descriptor:
-                          code: MANDATE_LIMIT
-                        value: "50000"
-                      - descriptor:
-                          code: MANDATE_IDENTIFIER
-                        value: "125487"
-                      - descriptor:
-                          code: MASKED_BANK_ACCOUNT_NUMBER
-                        value: "********3111"
-                      - descriptor:
-                          code: BANK_ACCOUNT_NAME
-                        value: Harish Gupta
-                      - descriptor:
-                          code: BANK_NAME
-                        value: Bank 1
-            quote:
-              id: q1
-              price:
-                currency: INR
-                value: "0"
-              breakup:
-                - item:
-                    id: "12391"
-                    fulfillment_ids:
-                      - ff_789
-                  title: SIP
-                  price:
-                    currency: INR
-                    value: "0"
+                          name: RTA Source Ref
+                          code: RTA_SOURCE_REF
+                        value: "21432432"
             tags:
-              - display: false
-                descriptor:
-                  name: BAP Terms of Engagement
-                  code: BAP_TERMS
-                list:
-                  - descriptor:
-                      name: Static Terms (Transaction Level)
-                      code: STATIC_TERMS
-                    value: https://buyerapp.com/legal/ondc:fis14/static_terms?v=0.1
-                  - descriptor:
-                      name: Offline Contract
-                      code: OFFLINE_CONTRACT
-                    value: "true"
               - display: false
                 descriptor:
                   name: BPP Terms of Engagement
@@ -2697,13 +2713,44 @@ steps:
                       name: Offline Contract
                       code: OFFLINE_CONTRACT
                     value: "true"
-            cancellation_terms:
-              - reason_required: true
-                external_ref:
-                  url: https://api.sellerapp.com/cterms?id=214werw3w4
-                  mimetype: text/html
-            created_at: 2023-05-25T05:23:03.443Z
-            updated_at: 2023-05-25T05:23:03.443Z
+            quote:
+              id: q1
+              price:
+                currency: INR
+                value: "0"
+              breakup:
+                - item:
+                    id: "12391"
+                    fulfillment_ids:
+                      - ff_789
+                  title: SWITCH_OUT
+                  price:
+                    currency: INR
+                    value: "-3000"
+                - item:
+                    id: "12391"
+                    fulfillment_ids:
+                      - ff_789
+                  title: SECURITIES_TRANSACTION_TAX
+                  price:
+                    currency: INR
+                    value: "0.75"
+                - item:
+                    id: "15031"
+                    fulfillment_ids:
+                      - ff_124
+                  title: SWITCH_IN
+                  price:
+                    currency: INR
+                    value: "2999.1"
+                - item:
+                    id: "15031"
+                    fulfillment_ids:
+                      - ff_124
+                  title: STAMP_DUTY
+                  price:
+                    currency: INR
+                    value: "0.15"
       saveData:
         message_id: $.context.message_id
       inputs: {}
@@ -2729,8 +2776,8 @@ steps:
                 code: "*"
           message:
             order:
-              id: mfpp_213adf123af
-              status: ACCEPTED
+              id: mfs_213adf123af
+              status: COMPLETED
               provider:
                 id: sellerapp_id
                 descriptor:
@@ -2749,10 +2796,12 @@ steps:
                       measure:
                         value: "3000"
                         unit: INR
+                    allocated:
+                      measure:
+                        value: "150.0000"
+                        unit: MF_UNITS
                   fulfillment_ids:
                     - ff_789
-                  payment_ids:
-                    - pmt_123
                   tags:
                     - display: true
                       descriptor:
@@ -2797,26 +2846,81 @@ steps:
                             name: IDCW Option
                             code: IDCW_OPTION
                           value: PAYOUT
+                  price:
+                    currency: INR
+                    value: "20.0000"
+                    listed_value: "20.2500"
+                  time:
+                    label: NAV Date
+                    timestamp: "2024-07-23T00:00:00+05:30"
+                - id: "15031"
+                  parent_item_id: "9773"
+                  descriptor:
+                    name: XYZ Liquid Fund - Regular - Growth
+                    code: SCHEME_PLAN
+                  quantity:
+                    allocated:
+                      measure:
+                        value: "149.9925"
+                        unit: MF_UNITS
+                  fulfillment_ids:
+                    - ff_124
+                  tags:
                     - display: true
                       descriptor:
-                        name: Checklists
-                        code: CHECKLISTS
+                        name: Plan Information
+                        code: PLAN_INFORMATION
                       list:
                         - descriptor:
-                            name: Application Form
-                            code: APPLICATION_FORM
-                          value: 460db903-690f-4cd7-a300-d085977c4e60
+                            name: Consumer Terms & Conditions
+                            code: CONSUMER_TNC
+                          value: https://sellerapp.com/legal/ondc:fis14/consumer_tnc.html
+                    - display: true
+                      descriptor:
+                        name: Plan Identifiers
+                        code: PLAN_IDENTIFIERS
+                      list:
+                        - descriptor:
+                            name: ISIN
+                            code: ISIN
+                          value: IN912757345
+                        - descriptor:
+                            name: RTA Identifier
+                            code: RTA_IDENTIFIER
+                          value: 14BZ
+                        - descriptor:
+                            name: AMFI Identifier
+                            code: AMFI_IDENTIFIER
+                          value: "975342"
+                    - display: true
+                      descriptor:
+                        name: Plan Options
+                        code: PLAN_OPTIONS
+                      list:
+                        - descriptor:
+                            name: Plan
+                            code: PLAN
+                          value: REGULAR
+                        - descriptor:
+                            name: Option
+                            code: OPTION
+                          value: GROWTH
+                  price:
+                    currency: INR
+                    value: "20.0000"
+                    listed_value: "20.0000"
+                  time:
+                    label: NAV Date
+                    timestamp: "2024-07-23T00:00:00+05:30"
               fulfillments:
-                - id: ff_123
-                  type: SIP
-                  state:
-                    descriptor:
-                      name: Ongoing
-                      code: ONGOING
+                - id: ff_789
+                  type: SWITCH_OUT
                   customer:
                     person:
                       id: pan:arrpp7771n
                       creds:
+                        - id: 78953432/32
+                          type: FOLIO
                         - id: 115.245.207.90
                           type: IP_ADDRESS
                     contact:
@@ -2830,10 +2934,10 @@ steps:
                           type: ARN
                         - id: ARN-123456
                           type: SUB_BROKER_ARN
-                  stops:
-                    - time:
-                        schedule:
-                          frequency: R6/2024-05-15/P1M
+                  state:
+                    descriptor:
+                      name: Successful
+                      code: SUCCESSFUL
                   tags:
                     - display: true
                       descriptor:
@@ -2841,130 +2945,91 @@ steps:
                         code: THRESHOLDS
                       list:
                         - descriptor:
-                            name: Frequency
-                            code: FREQUENCY
-                          value: P1M
-                        - descriptor:
-                            name: Frequency Dates
-                            code: FREQUENCY_DATES
-                          value: 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28
-                        - descriptor:
                             name: Amount Minimum
                             code: AMOUNT_MIN
-                          value: "5000"
+                          value: "1000"
                         - descriptor:
                             name: Amount Maximum
                             code: AMOUNT_MAX
-                          value: "50000"
+                          value: "10000"
                         - descriptor:
                             name: Amount Multiples
                             code: AMOUNT_MULTIPLES
                           value: "1"
                         - descriptor:
-                            name: Installments Count Minimum
-                            code: INSTALMENTS_COUNT_MIN
-                          value: "6"
+                            name: Units Minimum
+                            code: UNITS_MIN
+                          value: "1"
                         - descriptor:
-                            name: Installments Count Maximum
-                            code: INSTALMENTS_COUNT_MAX
-                          value: "12"
+                            name: Units Maximum
+                            code: UNITS_MAX
+                          value: "500"
                         - descriptor:
-                            name: Cumulative Amount Minimum
-                            code: CUMULATIVE_AMOUNT_MIN
-                          value: "30000"
+                            name: Units Multiples
+                            code: UNITS_MULTIPLES
+                          value: "1"
                     - display: true
                       descriptor:
-                        name: Information
-                        code: INFORMATION
+                        name: External Refs
+                        code: EXTERNAL_REFS
                       list:
                         - descriptor:
-                            name: Next Instalment Date
-                            code: NEXT_INSTALMENT_DATE
-                          value: 15/05/2024
-                        - descriptor:
-                            name: Remaining Instalments
-                            code: REMAINING_INSTALMENTS
-                          value: "6"
-              xinput:
-                form:
-                  id: investor_details_form
-                form_response:
-                  status: SUCCESS
-                  submission_id: 460db903-690f-4cd7-a300-d085977c4e60
-              payments:
-                - id: pmt_123
-                  collected_by: BPP
-                  status: PAID
-                  params:
-                    amount: "0"
-                    currency: INR
-                    source_bank_code: bnk10000047
-                    source_bank_account_number: "004701563111"
-                    source_bank_account_name: harish gupta
-                    transaction_id: "243423324"
-                  type: PRE_FULFILLMENT
+                            name: RTA Source Ref
+                            code: RTA_SOURCE_REF
+                          value: "21432432"
+                - id: ff_124
+                  type: SWITCH_IN
+                  customer:
+                    person:
+                      id: pan:arrpp7771n
+                      creds:
+                        - id: 78953432/32
+                          type: FOLIO
+                        - id: 115.245.207.90
+                          type: IP_ADDRESS
+                    contact:
+                      phone: "9916599123"
+                  agent:
+                    person:
+                      id: euin:E52432
+                    organization:
+                      creds:
+                        - id: ARN-124567
+                          type: ARN
+                        - id: ARN-123456
+                          type: SUB_BROKER_ARN
+                  state:
+                    descriptor:
+                      name: Successful
+                      code: SUCCESSFUL
                   tags:
-                    - descriptor:
-                        name: Source bank account
-                        code: SOURCE_BANK_ACCOUNT
+                    - display: true
+                      descriptor:
+                        name: Thresholds
+                        code: THRESHOLDS
                       list:
                         - descriptor:
-                            name: Account Type
-                            code: ACCOUNT_TYPE
-                          value: SAVINGS
-                    - descriptor:
-                        name: Payment Method
-                        code: PAYMENT_METHOD
+                            name: Amount Minimum
+                            code: AMOUNT_MIN
+                          value: "1000"
+                        - descriptor:
+                            name: Amount Maximum
+                            code: AMOUNT_MAX
+                          value: "10000"
+                        - descriptor:
+                            name: Amount Multiples
+                            code: AMOUNT_MULTIPLES
+                          value: "1"
+                    - display: true
+                      descriptor:
+                        name: External Refs
+                        code: EXTERNAL_REFS
                       list:
                         - descriptor:
-                            code: MODE
-                          value: NACH
-                        - descriptor:
-                            code: AUTH
-                          value: NETBANKING
-                        - descriptor:
-                            code: MANDATE_LIMIT
-                          value: "50000"
-                        - descriptor:
-                            code: MANDATE_IDENTIFIER
-                          value: "125487"
-                        - descriptor:
-                            code: MASKED_BANK_ACCOUNT_NUMBER
-                          value: "********3111"
-                        - descriptor:
-                            code: BANK_ACCOUNT_NAME
-                          value: Harish Gupta
-                        - descriptor:
-                            code: BANK_NAME
-                          value: Bank 1
-              quote:
-                id: q1
-                price:
-                  currency: INR
-                  value: "0"
-                breakup:
-                  - item:
-                      id: "12391"
-                      fulfillment_ids:
-                        - ff_789
-                    title: SIP
-                    price:
-                      currency: INR
-                      value: "0"
+                            name: RTA Source Ref
+                            code: RTA_SOURCE_REF
+                          value: "21432432"
               tags:
-                - display: false
-                  descriptor:
-                    name: BAP Terms of Engagement
-                    code: BAP_TERMS
-                  list:
-                    - descriptor:
-                        name: Static Terms (Transaction Level)
-                        code: STATIC_TERMS
-                      value: https://buyerapp.com/legal/ondc:fis14/static_terms?v=0.1
-                    - descriptor:
-                        name: Offline Contract
-                        code: OFFLINE_CONTRACT
-                      value: "true"
                 - display: false
                   descriptor:
                     name: BPP Terms of Engagement
@@ -2978,12 +3043,44 @@ steps:
                         name: Offline Contract
                         code: OFFLINE_CONTRACT
                       value: "true"
-              cancellation_terms:
-                - reason_required: true
-                  external_ref:
-                    url: https://api.sellerapp.com/cterms?id=214werw3w4
-                    mimetype: text/html
-              updated_at: 2026-07-13T06:55:16.629Z
+              quote:
+                id: q1
+                price:
+                  currency: INR
+                  value: "0"
+                breakup:
+                  - item:
+                      id: "12391"
+                      fulfillment_ids:
+                        - ff_789
+                    title: SWITCH_OUT
+                    price:
+                      currency: INR
+                      value: "-3000"
+                  - item:
+                      id: "12391"
+                      fulfillment_ids:
+                        - ff_789
+                    title: SECURITIES_TRANSACTION_TAX
+                    price:
+                      currency: INR
+                      value: "0.75"
+                  - item:
+                      id: "15031"
+                      fulfillment_ids:
+                        - ff_124
+                    title: SWITCH_IN
+                    price:
+                      currency: INR
+                      value: "2999.1"
+                  - item:
+                      id: "15031"
+                      fulfillment_ids:
+                        - ff_124
+                    title: STAMP_DUTY
+                    price:
+                      currency: INR
+                      value: "0.15"
         type: request
         description: please add relevant description
 transaction_history: []

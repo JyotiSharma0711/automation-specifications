@@ -306,6 +306,104 @@ steps:
                               name: IDCW Option
                               code: IDCW_OPTION
                             value: PAYOUT
+                  - id: "139"
+                    descriptor:
+                      name: XYZ Liquid Fund
+                      code: SCHEME
+                    category_ids:
+                      - "1101"
+                    creator:
+                      descriptor:
+                        name: XYZ Mutual Fund
+                    matched: true
+                    tags:
+                      - display: true
+                        descriptor:
+                          name: Scheme Information
+                          code: SCHEME_INFORMATION
+                        list:
+                          - descriptor:
+                              name: Status
+                              code: STATUS
+                            value: active
+                          - descriptor:
+                              name: Lockin Period (days)
+                              code: LOCKIN_PERIOD_IN_DAYS
+                            value: "0"
+                          - descriptor:
+                              name: Entry Load
+                              code: ENTRY_LOAD
+                            value: no entry load
+                          - descriptor:
+                              name: Exit Load
+                              code: EXIT_LOAD
+                            value: no exit load
+                          - descriptor:
+                              name: Scheme Offer Documents
+                              code: OFFER_DOCUMENTS
+                            value: https://sellerapp.com/docs/scheme-offer.pdf
+                          - descriptor:
+                              name: Investor Allow List
+                              code: INVESTOR_ALLOW_LIST
+                            value: ""
+                          - descriptor:
+                              name: Investor Black List
+                              code: INVESTOR_BLACK_LIST
+                            value: ""
+                  - id: "15031"
+                    descriptor:
+                      name: XYZ Liquid Fund - Regular - Growth
+                      code: SCHEME_PLAN
+                    creator:
+                      descriptor:
+                        name: XYZ Mutual Fund
+                    category_ids:
+                      - "1101"
+                    parent_item_id: "139"
+                    fulfillment_ids:
+                      - ff_122
+                      - ff_124
+                    matched: true
+                    tags:
+                      - display: true
+                        descriptor:
+                          name: Plan Information
+                          code: PLAN_INFORMATION
+                        list:
+                          - descriptor:
+                              name: Consumer Terms & Conditions
+                              code: CONSUMER_TNC
+                            value: https://sellerapp.com/legal/ondc:fis14/consumer_tnc.html
+                      - display: true
+                        descriptor:
+                          name: Plan Identifiers
+                          code: PLAN_IDENTIFIERS
+                        list:
+                          - descriptor:
+                              name: ISIN
+                              code: ISIN
+                            value: IN912757345
+                          - descriptor:
+                              name: RTA Identifier
+                              code: RTA_IDENTIFIER
+                            value: 14BZ
+                          - descriptor:
+                              name: AMFI Identifier
+                              code: AMFI_IDENTIFIER
+                            value: "975342"
+                      - display: true
+                        descriptor:
+                          name: Plan Options
+                          code: PLAN_OPTIONS
+                        list:
+                          - descriptor:
+                              name: Plan
+                              code: PLAN
+                            value: REGULAR
+                          - descriptor:
+                              name: Option
+                              code: OPTION
+                            value: GROWTH
                 fulfillments:
                   - id: ff_122
                     type: LUMPSUM
