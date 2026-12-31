@@ -261,6 +261,11 @@ steps:
                       - ff_123
                       - ff_124
                       - ff_125
+                      - ff_789
+                      - ff_023
+                      - ff_790
+                      - ff_791
+                      - ff_792
                     matched: true
                     tags:
                       - display: true
@@ -363,6 +368,8 @@ steps:
                     fulfillment_ids:
                       - ff_122
                       - ff_124
+                      - ff_126
+                      - ff_127
                     matched: true
                     tags:
                       - display: true
@@ -593,7 +600,7 @@ steps:
                               name: Amount Maximum
                               code: AMOUNT_MAX
                             value: "50000"
-                  - id: ff_789
+                  - id: ff_790
                     type: SWITCH_OUT
                     tags:
                       - display: true
@@ -625,7 +632,7 @@ steps:
                               name: Units Multiples
                               code: UNITS_MULTIPLES
                             value: "1"
-                  - id: ff_124
+                  - id: ff_126
                     type: SWITCH_IN
                     tags:
                       - display: true
@@ -645,7 +652,7 @@ steps:
                               name: Amount Multiples
                               code: AMOUNT_MULTIPLES
                             value: "1"
-                  - id: ff_789
+                  - id: ff_791
                     type: SWP
                     tags:
                       - display: true
@@ -677,7 +684,7 @@ steps:
                               name: Installments Count Minimum
                               code: INSTALMENTS_COUNT_MIN
                             value: "6"
-                  - id: ff_789
+                  - id: ff_792
                     type: STP_OUT
                     tags:
                       - display: true
@@ -717,7 +724,7 @@ steps:
                               name: Units Multiples
                               code: UNITS_MULTIPLES
                             value: "1"
-                  - id: ff_124
+                  - id: ff_127
                     type: STP_IN
                     tags:
                       - display: true
