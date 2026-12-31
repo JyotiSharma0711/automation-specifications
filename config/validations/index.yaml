@@ -538,12 +538,30 @@ _TESTS_:
         - _NAME_: REQUIRED_ITEM_QUANTITY
           _RETURN_:
             - _NAME_: REQUIRED_QUANTITY_SELECTED_MEASURE_VALUE
+              fulfillmentTypes: $.message.order.fulfillments[*].type
+              transferFulfillmentTypes: &a18
+                - SWP
+                - SWP_INSTALMENT
+                - STP
+                - SWITCH_OUT
+                - SWITCH_IN
+                - STP_OUT
+                - STP_IN
+                - STP_OUT_INSTALMENT
+                - STP_IN_INSTALMENT
+              _CONTINUE_: (fulfillmentTypes any in transferFulfillmentTypes)
               attr: $.message.order.items[*].quantity.selected.measure.value
               _RETURN_: attr are present
             - _NAME_: REQUIRED_QUANTITY_SELECTED_MEASURE_UNIT
+              fulfillmentTypes: $.message.order.fulfillments[*].type
+              transferFulfillmentTypes: *a18
+              _CONTINUE_: (fulfillmentTypes any in transferFulfillmentTypes)
               attr: $.message.order.items[*].quantity.selected.measure.unit
               _RETURN_: attr are present
             - _NAME_: VALID_QUANTITY_UNIT_ENUM
+              fulfillmentTypes: $.message.order.fulfillments[*].type
+              transferFulfillmentTypes: *a18
+              _CONTINUE_: (fulfillmentTypes any in transferFulfillmentTypes)
               attr: $.message.order.items[*].quantity.selected.measure.unit
               enumList: &a10
                 - INR
@@ -654,6 +672,9 @@ _TESTS_:
           attr: $.message.order.items[*].fulfillment_ids[*]
           _RETURN_: attr are present
         - _NAME_: REQUIRED_ITEM_QUANTITY
+          fulfillmentTypes: $.message.order.fulfillments[*].type
+          transferFulfillmentTypes: *a18
+          _CONTINUE_: (fulfillmentTypes any in transferFulfillmentTypes)
           attr: $.message.order.items[*].quantity.selected.measure.value
           _RETURN_: attr are present
     - _NAME_: ON_SELECT_ITEMS_TAGS
@@ -785,6 +806,9 @@ _TESTS_:
           attr: $.message.order.items[*].id
           _RETURN_: attr are present
         - _NAME_: REQUIRED_ITEM_QUANTITY
+          fulfillmentTypes: $.message.order.fulfillments[*].type
+          transferFulfillmentTypes: *a18
+          _CONTINUE_: (fulfillmentTypes any in transferFulfillmentTypes)
           attr: $.message.order.items[*].quantity.selected.measure.value
           _RETURN_: attr are present
     - _NAME_: INIT_FULFILLMENTS
@@ -914,6 +938,9 @@ _TESTS_:
           _CONTINUE_: "!(attr are present)"
           _RETURN_: attr are present
         - _NAME_: REQUIRED_ITEM_QUANTITY
+          fulfillmentTypes: $.message.order.fulfillments[*].type
+          transferFulfillmentTypes: *a18
+          _CONTINUE_: (fulfillmentTypes any in transferFulfillmentTypes)
           attr: $.message.order.items[*].quantity.selected.measure.value
           _RETURN_: attr are present
     - _NAME_: ON_INIT_FULFILLMENTS
@@ -998,6 +1025,9 @@ _TESTS_:
           attr: $.message.order.items[*].id
           _RETURN_: attr are present
         - _NAME_: REQUIRED_ITEM_QUANTITY
+          fulfillmentTypes: $.message.order.fulfillments[*].type
+          transferFulfillmentTypes: *a18
+          _CONTINUE_: (fulfillmentTypes any in transferFulfillmentTypes)
           attr: $.message.order.items[*].quantity.selected.measure.value
           _RETURN_: attr are present
         - _NAME_: REQUIRED_ITEM_FULFILLMENT_IDS
@@ -1076,6 +1106,9 @@ _TESTS_:
           enumList: *a11
           _RETURN_: attr all in enumList
         - _NAME_: REQUIRED_ITEM_QUANTITY
+          fulfillmentTypes: $.message.order.fulfillments[*].type
+          transferFulfillmentTypes: *a18
+          _CONTINUE_: (fulfillmentTypes any in transferFulfillmentTypes)
           attr: $.message.order.items[*].quantity.selected.measure.value
           _RETURN_: attr are present
         - _NAME_: REQUIRED_ITEM_FULFILLMENT_IDS
