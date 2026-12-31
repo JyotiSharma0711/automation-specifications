@@ -538,13 +538,13 @@ _TESTS_:
         - _NAME_: REQUIRED_ITEM_QUANTITY
           _RETURN_:
             - _NAME_: REQUIRED_QUANTITY_SELECTED_MEASURE_VALUE
-              attr: $.message.order.items[0].quantity.selected.measure.value
+              attr: $.message.order.items[*].quantity.selected.measure.value
               _RETURN_: attr are present
             - _NAME_: REQUIRED_QUANTITY_SELECTED_MEASURE_UNIT
-              attr: $.message.order.items[0].quantity.selected.measure.unit
+              attr: $.message.order.items[*].quantity.selected.measure.unit
               _RETURN_: attr are present
             - _NAME_: VALID_QUANTITY_UNIT_ENUM
-              attr: $.message.order.items[0].quantity.selected.measure.unit
+              attr: $.message.order.items[*].quantity.selected.measure.unit
               enumList: &a10
                 - INR
                 - MF_UNITS
@@ -654,7 +654,7 @@ _TESTS_:
           attr: $.message.order.items[*].fulfillment_ids[*]
           _RETURN_: attr are present
         - _NAME_: REQUIRED_ITEM_QUANTITY
-          attr: $.message.order.items[0].quantity.selected.measure.value
+          attr: $.message.order.items[*].quantity.selected.measure.value
           _RETURN_: attr are present
     - _NAME_: ON_SELECT_ITEMS_TAGS
       _RETURN_:
@@ -785,7 +785,7 @@ _TESTS_:
           attr: $.message.order.items[*].id
           _RETURN_: attr are present
         - _NAME_: REQUIRED_ITEM_QUANTITY
-          attr: $.message.order.items[0].quantity.selected.measure.value
+          attr: $.message.order.items[*].quantity.selected.measure.value
           _RETURN_: attr are present
     - _NAME_: INIT_FULFILLMENTS
       _RETURN_:
@@ -914,7 +914,7 @@ _TESTS_:
           _CONTINUE_: "!(attr are present)"
           _RETURN_: attr are present
         - _NAME_: REQUIRED_ITEM_QUANTITY
-          attr: $.message.order.items[0].quantity.selected.measure.value
+          attr: $.message.order.items[*].quantity.selected.measure.value
           _RETURN_: attr are present
     - _NAME_: ON_INIT_FULFILLMENTS
       _RETURN_:
@@ -998,7 +998,7 @@ _TESTS_:
           attr: $.message.order.items[*].id
           _RETURN_: attr are present
         - _NAME_: REQUIRED_ITEM_QUANTITY
-          attr: $.message.order.items[0].quantity.selected.measure.value
+          attr: $.message.order.items[*].quantity.selected.measure.value
           _RETURN_: attr are present
         - _NAME_: REQUIRED_ITEM_FULFILLMENT_IDS
           attr: $.message.order.items[*].fulfillment_ids[*]
@@ -1076,7 +1076,7 @@ _TESTS_:
           enumList: *a11
           _RETURN_: attr all in enumList
         - _NAME_: REQUIRED_ITEM_QUANTITY
-          attr: $.message.order.items[0].quantity.selected.measure.value
+          attr: $.message.order.items[*].quantity.selected.measure.value
           _RETURN_: attr are present
         - _NAME_: REQUIRED_ITEM_FULFILLMENT_IDS
           attr: $.message.order.items[*].fulfillment_ids[*]
